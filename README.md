@@ -104,3 +104,19 @@ for d in 2D视频 3D 3D视频 前端 写作; do echo "$d $(find "$d" -mindepth 2
 ## 文档版本
 
 本 README 的统计基于 2026-11-28 的文件状态。目录会增长，数量以 `find` 实测为准。
+
+## 感谢说明
+
+使用了以下开源仓库：
+Awesome-Design-Md:[仓库链接](https://github.com/VoltAgent/awesome-design-md)
+Design-Md:[仓库链接](https://github.com/VoltAgent/awesome-design-md)
+Humanizer-Zh:[仓库链接](https://github.com/op7418/Humanizer-zh)
+Frontend-Design:[仓库链接](https://github.com/anthropics/claude-plugins-official/tree/0fbfda5a91f4adc311daca25acc99132f40f0b6e/plugins/frontend-design)
+间接使用（提炼其设计原理）：
+Open-Design:[仓库链接](https://github.com/nexu-io/open-design)
+Taste-Skill:[仓库链接](https://github.com/Leonxlnx/taste-skill)
+Ui-Ux-Pro-Max-Skill:[仓库链接](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+
+## 联系方式
+
+邮箱：3751385729@qq.com
