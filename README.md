@@ -103,7 +103,19 @@ for d in 2D视频 3D 3D视频 前端 写作; do echo "$d $(find "$d" -mindepth 2
 
 ## 文档版本
 
-本 README 的统计基于 2026-11-28 的文件状态。目录会增长，数量以 `find` 实测为准。
+本 README 的统计基于 2026-12-05 的文件状态。目录会增长，数量以 `find` 实测为准。
+
+## 效果截图
+
+**测试环境：WorkBuddy+Agnes 3.0 Flash**
+
+### 使用前
+
+!(加载中)[Example/Before_Use.png "使用前"]
+
+### 使用后
+
+!(加载中)[Example/Before_Use.png "使用后"]
 
 ## 感谢说明
 
