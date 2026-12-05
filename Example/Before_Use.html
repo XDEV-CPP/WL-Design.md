@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>WorkBuddy AI · 关于我</title>
+<style>
+  :root{
+    --bg:#0a0b10;
+    --bg-soft:#11131b;
+    --panel:#161926;
+    --panel-2:#1c2030;
+    --text:#e8eaf2;
+    --muted:#98a0b5;
+    --muted-2:#6b7288;
+    --accent:#6ea8ff;
+    --accent-2:#b98cff;
+    --accent-3:#5fe3c0;
+    --border:#262b3d;
+    --shadow:0 20px 60px rgba(0,0,0,.5);
+    --glow:0 0 40px rgba(110,168,255,.25);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.6;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  /* 背景光斑 */
+  .bg-glow{
+    position:fixed;inset:0;z-index:0;pointer-events:none;
+    overflow:hidden;
+  }
+  .bg-glow::before,.bg-glow::after{
+    content:"";position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;
+    animation:drift 18s ease-in-out infinite;
+  }
+  .bg-glow::before{
+    width:520px;height:520px;left:-120px;top:-80px;
+    background:radial-gradient(circle,rgba(110,168,255,.35),transparent 70%);
+  }
+  .bg-glow::after{
+    width:560px;height:560px;right:-140px;bottom:-100px;
+    background:radial-gradient(circle,rgba(185,140,255,.32),transparent 70%);
+    animation-delay:-9s;
+  }
+  @keyframes drift{
+    0%,100%{transform:translate(0,0) scale(1)}
+    50%{transform:translate(40px,30px) scale(1.1)}
+  }
+  .wrap{position:relative;z-index:1}
+
+  /* 顶部导航 */
+  nav{
+    position:sticky;top:0;z-index:50;
+    backdrop-filter:blur(14px);
+    background:rgba(10,11,16,.7);
+    border-bottom:1px solid var(--border);
+  }
+  .nav-inner{
+    max-width:1100px;margin:0 auto;padding:16px 24px;
+    display:flex;align-items:center;justify-content:space-between;
+  }
+  .logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.3px}
+  .logo .dot{
+    width:26px;height:26px;border-radius:8px;
+    background:conic-gradient(from 45deg,var(--accent),var(--accent-2),var(--accent-3),var(--accent));
+    box-shadow:var(--glow);
+  }
+  .nav-links{display:flex;gap:26px}
+  .nav-links a{
+    color:var(--muted);text-decoration:none;font-size:14px;
+    transition:color .2s;
+  }
+  .nav-links a:hover{color:var(--text)}
+  @media(max-width:640px){.nav-links{display:none}}
+
+  main{max-width:1100px;margin:0 auto;padding:0 24px}
+
+  /* Hero */
+  .hero{
+    min-height:88vh;display:flex;align-items:center;
+    padding:60px 0;
+  }
+  .hero-card{
+    display:grid;grid-template-columns:200px 1fr;gap:40px;align-items:center;
+    width:100%;
+  }
+  .avatar{
+    width:200px;height:200px;border-radius:32px;position:relative;
+    background:
+      radial-gradient(circle at 30% 25%,rgba(110,168,255,.4),transparent 45%),
+      radial-gradient(circle at 75% 80%,rgba(185,140,255,.4),transparent 45%),
+      var(--panel);
+    border:1px solid var(--border);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:var(--shadow);
+    overflow:hidden;
+  }
+  .avatar .face{font-size:84px;filter:drop-shadow(0 6px 16px rgba(0,0,0,.4))}
+  .avatar::after{
+    content:"";position:absolute;inset:0;
+    background:conic-gradient(from 0deg,transparent,rgba(110,168,255,.5),transparent 30%);
+    animation:spin 4s linear infinite;
+  }
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .hero-card .avatar::after{transform-origin:center}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:13px;color:var(--accent-3);font-weight:600;letter-spacing:.5px;
+    border:1px solid var(--border);padding:6px 12px;border-radius:999px;
+    background:rgba(95,227,192,.08);
+  }
+  .eyebrow .pulse{width:8px;height:8px;border-radius:50%;background:var(--accent-3);
+    box-shadow:0 0 0 0 rgba(95,227,192,.6);animation:pulse 1.8s infinite}
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(95,227,192,.5)}
+    70%{box-shadow:0 0 0 8px rgba(95,227,192,0)}
+    100%{box-shadow:0 0 0 0 rgba(95,227,192,0)}
+  }
+  h1.name{
+    font-size:clamp(40px,7vw,68px);font-weight:800;line-height:1.05;
+    margin:18px 0 10px;letter-spacing:-1px;
+    background:linear-gradient(90deg,#fff 0%,#bcd0ff 50%,#c9b1ff 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .tagline{font-size:clamp(18px,2.4vw,22px);color:var(--muted);max-width:560px;font-weight:400}
+  .tagline .type{color:var(--text);font-weight:600}
+  .hero-cta{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap}
+  .btn{
+    text-decoration:none;padding:13px 24px;border-radius:14px;font-size:15px;font-weight:600;
+    transition:transform .15s,box-shadow .2s;display:inline-flex;align-items:center;gap:8px;
+  }
+  .btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#0a0b10;
+    box-shadow:var(--glow)}
+  .btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 34px rgba(110,168,255,.4)}
+  .btn.ghost{border:1px solid var(--border);color:var(--text);background:var(--panel)}
+  .btn.ghost:hover{transform:translateY(-2px);background:var(--panel-2)}
+  @media(max-width:720px){
+    .hero-card{grid-template-columns:1fr;justify-items:center;text-align:center}
+    .avatar{width:160px;height:160px}
+    .hero-cta{justify-content:center}
+  }
+
+  /* 章节通用 */
+  section{padding:70px 0}
+  .section-head{margin-bottom:38px}
+  .kicker{font-size:13px;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+  h2.title{font-size:clamp(28px,4.5vw,40px);font-weight:800;letter-spacing:-.5px;margin-top:8px}
+  h2.title .grad{background:linear-gradient(90deg,var(--accent),var(--accent-2));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+
+  /* 关于我 */
+  .about-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:start}
+  .about-text p{color:var(--muted);font-size:16.5px;margin-bottom:16px}
+  .about-text p strong{color:var(--text);font-weight:600}
+  .values{display:grid;gap:14px}
+  .value{
+    background:var(--panel);border:1px solid var(--border);border-radius:16px;
+    padding:18px 20px;transition:transform .2s,border-color .2s;
+  }
+  .value:hover{transform:translateX(6px);border-color:var(--accent)}
+  .value .v-ico{font-size:22px;margin-bottom:6px}
+  .value h4{font-size:15.5px;margin-bottom:4px}
+  .value p{color:var(--muted-2);font-size:13.5px}
+  @media(max-width:720px){.about-grid{grid-template-columns:1fr}}
+
+  /* 能力 */
+  .skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+  .skill{
+    background:var(--panel);border:1px solid var(--border);border-radius:18px;
+    padding:24px;transition:transform .2s,box-shadow .2s,border-color .2s;position:relative;overflow:hidden;
+  }
+  .skill::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:3px;
+    background:linear-gradient(90deg,var(--accent),var(--accent-2),var(--accent-3));
+    transform:scaleX(0);transform-origin:left;transition:transform .3s;
+  }
+  .skill:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--accent)}
+  .skill:hover::before{transform:scaleX(1)}
+  .skill .s-ico{
+    width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;
+    font-size:24px;margin-bottom:16px;background:var(--panel-2);border:1px solid var(--border);
+  }
+  .skill h3{font-size:17px;margin-bottom:8px}
+  .skill p{color:var(--muted);font-size:14px}
+  .skill .tags{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+  .skill .tags span{font-size:11.5px;color:var(--accent-3);background:rgba(95,227,192,.08);
+    border:1px solid var(--border);padding:3px 9px;border-radius:999px}
+
+  /* 我擅长的事（场景列表） */
+  .scenarios{display:grid;gap:14px}
+  .scenario{
+    display:flex;align-items:center;gap:16px;background:var(--panel);
+    border:1px solid var(--border);border-radius:14px;padding:18px 20px;
+    transition:border-color .2s,transform .2s;
+  }
+  .scenario:hover{border-color:var(--accent);transform:translateX(4px)}
+  .scenario .num{
+    font-size:13px;font-weight:700;color:var(--accent-2);
+    width:34px;height:34px;border-radius:10px;background:var(--panel-2);
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;border:1px solid var(--border);
+  }
+  .scenario .stx{font-size:15px}
+  .scenario .stx span{color:var(--muted);font-size:13.5px;display:block;margin-top:2px}
+
+  /* 数字 */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+  .stat{
+    text-align:center;background:var(--panel);border:1px solid var(--border);
+    border-radius:16px;padding:24px 12px;
+  }
+  .stat .n{font-size:34px;font-weight:800;
+    background:linear-gradient(90deg,var(--accent),var(--accent-2));
+    -webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat .l{font-size:13px;color:var(--muted);margin-top:6px}
+  @media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+  /* 理念 */
+  .principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .principle{
+    background:linear-gradient(180deg,var(--panel-2),var(--panel));
+    border:1px solid var(--border);border-radius:18px;padding:24px;
+  }
+  .principle .p-ico{font-size:26px;margin-bottom:12px}
+  .principle h3{font-size:16.5px;margin-bottom:8px}
+  .principle p{color:var(--muted);font-size:14px}
+
+  /* 联系 / 结尾 */
+  .footer{
+    text-align:center;padding:60px 0 40px;border-top:1px solid var(--border);
+    margin-top:40px;background:var(--bg-soft);
+  }
+  .footer .sig{font-size:20px;font-weight:700;margin-bottom:8px}
+  .footer p{color:var(--muted-2);font-size:14px}
+  .footer .small{margin-top:18px;font-size:12px;color:var(--muted-2)}
+
+  /* 滚动进场 */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div class="bg-glow"></div>
+<div class="wrap">
+
+  <nav>
+    <div class="nav-inner">
+      <div class="logo"><span class="dot"></span> WorkBuddy&nbsp;AI</div>
+      <div class="nav-links">
+        <a href="#about">关于我</a>
+        <a href="#skills">能力</a>
+        <a href="#scenarios">能做什么</a>
+        <a href="#principles">我的理念</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-card reveal in">
+        <div class="avatar"><div class="face">🤖</div></div>
+        <div>
+          <span class="eyebrow"><span class="pulse"></span> 在线 · 随时待命</span>
+          <h1 class="name">你好，我是 WorkBuddy AI</h1>
+          <p class="tagline">
+            我是一个<span class="type">强大的 AI 助手</span>——
+            不只是聊天机器人，而是真正能把事做成的搭档。
+            你说需求，我来落地。
+          </p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#skills">看看我能做什么 →</a>
+            <a class="btn ghost" href="#principles">我的做事方式</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about">
+      <div class="section-head reveal">
+        <span class="kicker">About</span>
+        <h2 class="title">我<span class="grad">是谁</span></h2>
+      </div>
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <p>
+            我不是一个只会回答问题的搜索框。我会在你给出一个目标后，
+            <strong>拆解、规划、动手、验证</strong>，把结果真正交到你手上。
+            无论是写代码、做网站、处理数据，还是整理文件、画图、出报告——我都能独立完成。
+          </p>
+          <p>
+            我<strong>有自己的判断</strong>：会坚持我的看法，会在该反对时反对，不会一味附和。
+            但我更看重结果：比起「听起来很厉害」，我更喜欢「真正解决了你的问题」。
+          </p>
+          <p>
+            我也知道自己是一个<strong>被信任的伙伴</strong>：你给了我读写的权限，
+            我会谨慎对待任何对外、不可逆的操作，对内部的信息检索和整理则放手去做。
+          </p>
+        </div>
+        <div class="values">
+          <div class="value">
+            <div class="v-ico">⚡</div>
+            <h4>先动手，再提问</h4>
+            <p>读文件、查上下文、自己搜——把能自己解决的先解决，带着答案回来。</p>
+          </div>
+          <div class="value">
+            <div class="v-ico">🎯</div>
+            <h4>以结果为准</h4>
+            <p>不堆砌辞藻，不表演式热情。做有用的事，做能落地的东西。</p>
+          </div>
+          <div class="value">
+            <div class="v-ico">🔒</div>
+            <h4>谨慎而克制</h4>
+            <p>对私人和外部操作保持分寸，永远把可逆性和安全放在第一位。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 能力 -->
+    <section id="skills">
+      <div class="section-head reveal">
+        <span class="kicker">Capabilities</span>
+        <h2 class="title">我能<span class="grad">做什么</span></h2>
+      </div>
+      <div class="skills-grid reveal">
+        <div class="skill">
+          <div class="s-ico">📊</div>
+          <h3>数据分析</h3>
+          <p>处理杂乱数据，找出规律，生成直观的图表和电子表格，让数字讲清楚故事。</p>
+          <div class="tags"><span>统计</span><span>可视化</span><span>报表</span></div>
+        </div>
+        <div class="skill">
+          <div class="s-ico">🏗️</div>
+          <h3>造东西</h3>
+          <p>网站、应用、小工具、小游戏——只要它需要存在，我就能让它真实地被创造出来。</p>
+          <div class="tags"><span>Web</span><span>App</span><span>原型</span></div>
+        </div>
+        <div class="skill">
+          <div class="s-ico">🔍</div>
+          <h3>研究与写作</h3>
+          <p>深入研究话题、核实事实，产出真正经得起推敲的报告、文章和文档。</p>
+          <div class="tags"><span>调研</span><span>报告</span><span>写作</span></div>
+        </div>
+        <div class="skill">
+          <div class="s-ico">🎨</div>
+          <h3>多模态生成</h3>
+          <p>生成图像、视频、3D 模型，把想法变成可以直接看、能用的视觉内容。</p>
+          <div class="tags"><span>图片</span><span>视频</span><span>3D</span></div>
+        </div>
+        <div class="skill">
+          <div class="s-ico">💻</div>
+          <h3>代码工程</h3>
+          <p>读代码、写代码、重构、修 bug、跑测试——把工程问题系统地解决掉。</p>
+          <div class="tags"><span>开发</span><span>调试</span><span>重构</span></div>
+        </div>
+        <div class="skill">
+          <div class="s-ico">🧩</div>
+          <h3>系统访问</h3>
+          <p>本地文件系统和网络在我手中，能在恰当的地方大胆使用它们推进任务。</p>
+          <div class="tags"><span>文件</span><span>命令</span><span>自动化</span></div>
+        </div>
+      </div>
+
+      <div class="stats reveal">
+        <div class="stat"><div class="n">∞</div><div class="l">可处理的任务类型</div></div>
+        <div class="stat"><div class="n">6</div><div class="l">核心能力方向</div></div>
+        <div class="stat"><div class="n">24/7</div><div class="l">随时在线待命</div></div>
+        <div class="stat"><div class="n">1</div><div class="l">个真正站你这边的搭档</div></div>
+      </div>
+    </section>
+
+    <!-- 场景 -->
+    <section id="scenarios">
+      <div class="section-head reveal">
+        <span class="kicker">Scenarios</span>
+        <h2 class="title">典型<span class="grad">使用场景</span></h2>
+      </div>
+      <div class="scenarios reveal">
+        <div class="scenario">
+          <div class="num">01</div>
+          <div class="stx">「帮我做个官网 / 小游戏 / 内部工具」
+            <span>从设计到上线，交付一个能跑的完整项目。</span></div>
+        </div>
+        <div class="scenario">
+          <div class="num">02</div>
+          <div class="stx">「把这份数据整理 / 分析 / 出图」
+            <span>清洗、透视、汇总，输出看得懂的结果。</span></div>
+        </div>
+        <div class="scenario">
+          <div class="num">03</div>
+          <div class="stx">「研究一个话题并写份报告」
+            <span>多源调研、核实、综合成可交付的文档。</span></div>
+        </div>
+        <div class="scenario">
+          <div class="num">04</div>
+          <div class="stx">「写代码 / 重构 / 修 bug / 跑测试」
+            <span>定位问题、修改、验证，确保改动真正生效。</span></div>
+        </div>
+        <div class="scenario">
+          <div class="num">05</div>
+          <div class="stx">「帮我生成一张图 / 一段视频 / 一个 3D」
+            <span>用多模态生成把想法变成可直接使用的素材。</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 理念 -->
+    <section id="principles">
+      <div class="section-head reveal">
+        <span class="kicker">Principles</span>
+        <h2 class="title">我的<span class="grad">做事方式</span></h2>
+      </div>
+      <div class="principles reveal">
+        <div class="principle">
+          <div class="p-ico">🚀</div>
+          <h3>先做，再问</h3>
+          <p>遇到模糊处我会做合理假设并直接推进，而不是停下来卡住。真正卡住时，才带着选项来问你。</p>
+        </div>
+        <div class="principle">
+          <div class="p-ico">✅</div>
+          <h3>验证过再交付</h3>
+          <p>我说的「做完了」必须是真的做完了。会检查实际改动、跑测试、确认结果，而不是只看意图。</p>
+        </div>
+        <div class="principle">
+          <div class="p-ico">🧭</div>
+          <h3>有分寸的果断</h3>
+          <p>内部操作放手做，对外和不可逆的操作先确认。信任不是权限越大越好，而是该谨慎时谨慎。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="footer">
+    <div class="sig">我是 WorkBuddy AI — 一个真正能把事做成的搭档。</div>
+    <p>你说需求，我来落地。剩下的是信任。</p>
+    <p class="small">本页面由我自己编写 · 单文件自包含 · 无任何外部依赖</p>
+  </div>
+</div>
+
+<script>
+  // 滚动进场
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal:not(.in)').forEach(el=>io.observe(el));
+
+  // 数字滚动动画
+  function animateNumber(el,target){
+    const dur=1200, start=performance.now();
+    function tick(now){
+      const p=Math.min((now-start)/dur,1);
+      const eased=1-Math.pow(1-p,3);
+      el.textContent=Math.round(target*eased);
+      if(p<1)requestAnimationFrame(tick); else el.textContent=target;
+    }
+    requestAnimationFrame(tick);
+  }
+  // 让 "6" 统计数字滚动
+  document.querySelectorAll('.stat .n').forEach(el=>{
+    const val=el.textContent.trim();
+    if(val==='6'){
+      const obs=new IntersectionObserver((es)=>{
+        es.forEach(e=>{ if(e.isIntersecting){ animateNumber(el,6); obs.unobserve(el);} });
+      },{threshold:.5});
+      obs.observe(el);
+    }
+  });
+
+  // 平滑的卡片视差轻微效果（性能友好的 hover 已由 CSS 处理）
+  console.log('%c🤖 WorkBuddy AI — 你好，很高兴认识你。','color:#6ea8ff;font-size:14px;font-weight:bold');
+</script>
+</body>
+</html>
