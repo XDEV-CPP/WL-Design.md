@@ -111,11 +111,11 @@ for d in 2D视频 3D 3D视频 前端 写作; do echo "$d $(find "$d" -mindepth 2
 
 ### 使用前
 
-!(加载中)[Example/Before_Use.png "使用前"]
+!(image)[./Example/Before_Use.png]
 
 ### 使用后
 
-!(加载中)[Example/Before_Use.png "使用后"]
+!(image)[./Example/Before_Use.png]
 
 ## 感谢说明
 
