@@ -5,7 +5,7 @@ description: 本仓库的文档路由表。任务涉及 2D 网页视频、3D 资
 
 # 设计文档路由
 
-本仓库是**双层结构**：每个领域一份基础方法论文档（思维方式、工作流程、自我批判），外加每个风格一份 `DESIGN.md`（可执行参数）。任何设计或写作输出都要同时读这两层，少一层就算没读规范。
+本仓库是**双层结构**：每个领域一份基础方法论文档（思维方式、工作流程、自我批判），外加每个风格一份 `DESIGN.md`（可执行参数）。任何设计或写作输出都要同时读这两层，少一层就算没读规范。前端例外，是四级：基础文档再按场景拆了一层（见第一节）。
 
 不要凭记忆作答，也不要自行发明色值、字体、时长、面数或风格编号。所有参数都必须能追回某份 `DESIGN.md` 的具体条目。
 
@@ -16,10 +16,12 @@ description: 本仓库的文档路由表。任务涉及 2D 网页视频、3D 资
 | 网页里的 2D 动态视频、动效排版、Canvas/SVG 动画 | 2D 视频 | `2D视频/2D-Video-Design.md` | `2D视频/<风格名>/DESIGN.md` |
 | 3D 模型、材质、灯光、资产 | 3D 资产 | `3D/3D-Design.md` | `3D/<英文slug>/DESIGN.md` |
 | 3D 视频、分镜、剪辑、声音 | 3D 视频 | `3D视频/3D-Video-Design.md` | `3D视频/<风格名>/DESIGN.md` |
-| 网页/App 界面、落地页、组件、游戏 UI | 前端 | `前端/Frontend-design.md` | `前端/<风格名>/DESIGN.md` |
+| 网页/App 界面、落地页、组件、游戏 UI | 前端 | `前端/Frontend-design.md` → `前端/场景/<场景>.md` | `前端/<风格名>/DESIGN.md` |
 | 中文文本改写、润色、风格仿写 | 写作 | `写作/Humanizer-zh.md` | `写作/<风格名>/DESIGN.md` |
 
 领域必须先定，再找风格。同名风格在不同领域下并存（`包豪斯`、`赛博朋克` 同时存在于 `2D视频/` 与 `前端/`），选错领域等于选错整套规范。
+
+前端比其他领域多一级：`前端/Frontend-design.md`（协议与唯一规范值）先按任务指向 `前端/场景/` 下四份之一（营销落地页 / 应用界面 / 内容与文档站 / 游戏界面），再进 `前端/<风格名>/DESIGN.md` 取参数。只读当前场景那一份，不要把四份都加载。
 
 基础文档正文里有旧文件名（`Skill.md`、`2D-video-design.md`、`3D-design.md`），实际路径以上表为准。
 
@@ -60,7 +62,7 @@ for d in 2D视频 3D 3D视频 前端 写作; do echo "$d $(find "$d" -mindepth 2
 | 2D 视频 | 中文 Markdown + 表格 | `文档信息` 表（编号 `2DV-xxx`、风格分组、关键词、基准帧率） | 色彩系统、动效时长、字体、间距各章 |
 | 3D 资产 | YAML front matter + 速读 | 文末 `速读`（中文摘要，7 行内看完） | `geometry` `materials` `dimensions` `animation` `export` `constraints` |
 | 3D 视频 | 中文规格书，十四节 | ST 组：`0. 概览` 表 + 一句话定位；纯数字组：`0. 风格速览` | ST 组汇总在 `10. 参数速查`、禁用项在 `12. 禁止事项`；纯数字组参数散在 `0. 风格速览` 与各章、禁用项在 `11. 禁忌与常见误区` |
-| 前端 | YAML design tokens + 正文表格 | front matter 的 `name` `description`，再看正文 `定位` | front matter：`colors` `typography` `rounded` `spacing` `components`；正文表格已把 token 展开成具体值 |
+| 前端 | YAML design tokens + 正文表格 | 先读 `场景/` 对应文档，再看 front matter 的 `name` `description` 与正文 `定位` | front matter：`colors` `typography` `rounded` `spacing` `components`；正文表格已把 token 展开成具体值 |
 | 写作 | 中文规则卡 | `一句话内核` | 全文即规则：`必须` `禁止` `要点` `注意事项` `结构统一`，无量化参数 |
 
 3D 视频和前端两类的规范书都很长（前者十四节，后者正文四百行以上）。按需跳章节，不要整份塞进上下文。
