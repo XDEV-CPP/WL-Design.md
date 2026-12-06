@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Tidalpunk"
-description: "Tidalpunk visual system, translated from the Claude Artisan catalog for use in digital products. Ocean tech: wave/tidal energy, kelp, coral; Blues, teals, salvaged materials"
+description: "潮汐朋克：深色界面，画布 #0a3d3f，主色 #22b8a3，正文色 #e8f6f3，标题字体 'Space Grotesk', 'Poppins', sans-serif，卡片圆角 22px。"
 colors:
   primary: "#22b8a3"
   background: "#0a3d3f"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Tidalpunk visual system, translated from the Claude Artisan catalog for use in digital products. Ocean tech: wave/tidal energy, kelp, coral; Blues, teals, salvaged materials
+# 潮汐朋克 · Tidalpunk
 
-- **Category:** retrofuturism
-- **Era:** 2019–present
-- **Origin:** Ocean-focused optimistic offshoot of solarpunk.
-- **Reference:** Tidalpunk art community.
-- **Structural base:** superfície material com conteúdo em camadas
+## 颜色
 
-**Defining traits:**
-- Ocean tech: wave/tidal energy, kelp, coral
-- Blues, teals, salvaged materials
-- Sustainable seafaring future
-- Hopeful, aquatic, resourceful
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #22b8a3 |  |
+| background | #0a3d3f |  |
+| surface | #0f4d4f |  |
+| text | #e8f6f3 |  |
+| accent | #d9a441 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #0a3d3f
-- **surface** — #0f4d4f
-- **surface-strong** — #145e60
-- **border** — #2f8b83
-- **text** — #e8f6f3
-- **text-muted** — #a9d6cf
-- **primary** — #22b8a3
-- **accent** — #d9a441
-- **kelp** — #3f7d4a
+字体族：'Space Grotesk', 'Poppins', sans-serif、'Space Grotesk', 'Inter', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Space Grotesk', 'Poppins', sans-serif
-- Body: 'Space Grotesk', 'Inter', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- superfície material com conteúdo em camadas
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Ocean tech: wave/tidal energy, kelp, coral; Blues, teals, salvaged materials; Sustainable seafaring future; Hopeful, aquatic, resourceful; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 8px |  |
+| md | 14px |  |
+| lg | 22px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 8px, 14px, 22px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #22b8a3 | #000000 |  | 14px | 16px |  |  |
+| button-secondary | #d9a441 | #000000 |  | 14px | 16px |  |  |
+| card | #0f4d4f | #FFFFFF |  | 22px | 24px |  |  |
+| page | #0a3d3f | #e8f6f3 |  |  | 16px |  |  |

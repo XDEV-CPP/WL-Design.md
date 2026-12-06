@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: 1win Analysis
-description: An analysis of 1win's design language — a near-black crypto casino and sportsbook built on Inter at heavy weights, where a vivid green action color and an electric blue secondary carry every CTA across dense, full-bleed game-tile rails, promo cards, and live betting panels on a flat dark-grey surface ladder.
+description: "深色电竞风：深色界面，画布 #141415，主色 #00b24b，正文色 #f0f2f5，标题字体 Inter，卡片圆角 10px。"
 
 colors:
   primary: "#00b24b"
@@ -221,243 +221,127 @@ components:
     rounded: "{rounded.card}"
     padding: "{spacing.md} {spacing.lg}"
     typography: "{typography.body}"
-
 ---
 
+# 深色电竞风 · 1win Analysis
 
-## Overview
+**定位**：Near-black #141415 foundation with；Two-signal action system: green；Inter at heavy weights only
 
-1win is a crypto casino and sportsbook that runs almost entirely on a near-black canvas (`{colors.canvas}` — #141415), a flat, slightly cool dark field that lets thousands of vibrant game thumbnails do the shouting. The chrome around the content is deliberately quiet: dark-grey surfaces (`{colors.surface}` — #2e3035), faint translucent hairlines, and off-white text (`{colors.ink}` — #f0f2f5). Against that restraint, two action colors carry the entire interactive layer — a vivid green (`{colors.primary}` — #00b24b) on the "Registration" CTA and every primary confirm, and an electric blue (`{colors.secondary}` — #0075ff) on "Log In", links, the "Show more" pill, active tabs, and bet highlights.
+## 颜色
 
-The layout is a high-density product surface, not a marketing page. A fixed left icon rail holds category navigation; the main column is a long stack of horizontally-scrolling rails — "Top games", "Slots", "Originals", game providers — each a row of full-bleed, brightly-illustrated `game-tile` thumbnails. Promotional bonuses ride in gradient-rich `hero-banner` cards at the top, and the sportsbook adds match rows with `bet-odds-button` chips and a right-hand `betslip-panel`. Typography is Inter set at heavy weights only (600 and 800) — even body copy is semibold — which gives the dense UI a punchy, app-like confidence rather than an editorial calm.
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #00b24b | "Registration" CTA, primary confirms, betslip place-bet, and… |
+| secondary | #0075ff | "Log In", text links, the "Show more" pill, active tabs… |
+| on-primary | #ffffff | White text/icons on the green and blue fills |
+| canvas | #141415 | page background and the fill of the nav and sidebar-rail |
+| surface | #2e3035 | Cards, game tiles, promo cards, betslip panels, utility… |
+| hairline | #2d2f33 | faint 1px divider/card border, a translucent cool-grey edge… |
+| ink | #f0f2f5 | Primary text, the wordmark, and headings |
+| muted | #9aa1b1 | Secondary labels, inactive nav glyphs, footer text |
+| faint | #53575f | Tertiary/placeholder text and disabled labels |
+| black | #000000 | Maximum-contrast text used on the brightest accent fills and… |
 
-Color discipline is the key to reading this brand correctly: the loud purples, reds, ambers, and violets that fill the screen all live *inside* game artwork and bonus-card illustrations — they are content, not chrome. The system itself is monochrome dark plus exactly two signals: green for "go / win / register" and blue for "secondary / navigate / live". Everything structural is built from the dark surface ladder and those two accents.
+## 字体
 
-**Key Characteristics:**
-- Near-black `{colors.canvas}` foundation with a flat `{colors.surface}` card/tile ladder — depth comes from surface shifts and faint `{colors.hairline}` borders, not heavy shadow.
-- Two-signal action system: green `{colors.primary}` for primary CTAs (Registration, confirm) and blue `{colors.secondary}` for secondary actions, links, and live/betting highlights.
-- Inter at heavy weights only (600 / 800) — even `{typography.body}` is semibold, giving the dense UI an app-like punch.
-- Content-forward game rails — full-bleed `game-tile` artwork supplies all the saturation; the surrounding frame stays monochrome dark.
-- Pill language for badges and status (`{rounded.full}`), modest `{rounded.lg}`–`{rounded.xl}` on buttons, and `{rounded.card}` (16px) on tiles, promo cards, and panels.
-- A left icon `sidebar-rail` + dense horizontally-scrolling rails define the shell, closer to a native app than a website.
+字体族：Inter
 
-## Colors
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| display | 33px | 800 | 1.1 | 0 | Hero / page headlines (bonus figures, "Promotions") |
+| heading | 20px | 800 | 1.2 | 0 | Section + card titles |
+| title | 16px | 600 | 1.3 | 0 | Game titles, row headers, outlined pills |
+| body | 14px | 600 | 1.4 | 0 | Default body, button labels |
+| ui | 13px | 600 | 1.3 | 0 | Inline UI text, odds, metadata |
+| caption | 12px | 600 | 1.3 | 0 | Badges, chips, micro-labels |
 
-> Source pages analyzed: home, promotions, betting, vip-club.
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-### Brand & Accent
-- **Action Green** (`{colors.primary}` — #00b24b): The primary action color — the "Registration" CTA, primary confirms, betslip place-bet, and section accent icons. The brand's "go / win" signal.
-- **Electric Blue** (`{colors.secondary}` — #0075ff): The secondary action — "Log In", text links, the "Show more" pill, active tabs, badges, and live/betting highlights.
-- **On Primary** (`{colors.on-primary}` — #ffffff): White text/icons on the green and blue fills.
+## 间距与布局
 
-### Surface
-- **Canvas** (`{colors.canvas}` — #141415): The page background and the fill of the nav and `sidebar-rail` — a flat near-black.
-- **Surface** (`{colors.surface}` — #2e3035): Cards, game tiles, promo cards, betslip panels, utility buttons, and input fields — the single elevated dark step.
-- **Hairline** (`{colors.hairline}` — #2d2f33): The faint 1px divider/card border, a translucent cool-grey edge that reads against both canvas and surface.
+间距阶梯：2px / 4px / 8px / 12px / 16px / 20px / 24px / 32px
 
-### Text
-- **Ink** (`{colors.ink}` — #f0f2f5): Primary text, the wordmark, and headings — a soft off-white.
-- **Muted** (`{colors.muted}` — #9aa1b1): Secondary labels, inactive nav glyphs, footer text.
-- **Faint** (`{colors.faint}` — #53575f): Tertiary/placeholder text and disabled labels.
-- **Black** (`{colors.black}` — #000000): Maximum-contrast text used on the brightest accent fills and light promo surfaces.
+- Base unit: 8px.
+- Controls run tight — 8px×12px (8×12px) is the recurring button padding; cards and panels use 16px–24px (16–24px) interiors.
 
-## Typography
+## 圆角
 
-### Font Family
-The entire system is set in **Inter** (`Inter, sans-serif`), and only at heavy weights — **600 (semibold)** and **800 (extrabold)**. There is no regular-weight body text; even running copy is semibold, which is what gives the dense, data-heavy interface its punchy, native-app feel. Headlines and bonus figures use 800; everything functional uses 600.
+| token | 值 | 用途 |
+| --- | --- | --- |
+| xs | 4px | Small chips, inner elements |
+| sm | 6px | Compact cards, small media |
+| md | 8px | Inputs, odds buttons, medium elements |
+| lg | 10px | Primary / secondary / ghost buttons |
+| xl | 12px | Utility buttons |
+| card | 16px | Game tiles, promo cards, hero banners, panels |
+| full | 999px | Pills, badges, avatars, circular controls |
 
-### Hierarchy
+## 阴影与层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
-|---|---|---|---|---|---|
-| `{typography.display}` | 33px | 800 | 1.1 | 0 | Hero / page headlines (bonus figures, "Promotions") |
-| `{typography.heading}` | 20px | 800 | 1.2 | 0 | Section + card titles |
-| `{typography.title}` | 16px | 600 | 1.3 | 0 | Game titles, row headers, outlined pills |
-| `{typography.body}` | 14px | 600 | 1.4 | 0 | Default body, button labels |
-| `{typography.ui}` | 13px | 600 | 1.3 | 0 | Inline UI text, odds, metadata |
-| `{typography.caption}` | 12px | 600 | 1.3 | 0 | Badges, chips, micro-labels |
-
-### Principles
-Hierarchy is built from size and the 600↔800 weight jump, never from a light/regular contrast. The heavy floor keeps small UI text legible against the dark, busy backdrop and matches the high-energy gambling context.
-
-### Note on Font Substitutes
-Inter is an open-source Google Font, so no substitution is needed. If a fallback is required, any grotesque with a strong semibold (e.g. Manrope, Geist) preserves the heavy-weight character; keep body at 600+ to retain the app-like density.
-
-## Layout
-
-### Spacing System
-- **Base unit**: 8px.
-- **Tokens (front matter)**: `{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.lg}` 16px · `{spacing.xl}` 20px · `{spacing.xxl}` 24px · `{spacing.xxxl}` 32px
-- Controls run tight — `{spacing.sm}`×`{spacing.md}` (8×12px) is the recurring button padding; cards and panels use `{spacing.lg}`–`{spacing.xxl}` (16–24px) interiors.
-
-### Grid & Container
-The shell is a fixed left icon `sidebar-rail` plus a fluid content column. Discovery uses horizontally-scrolling rails (carousels) of `game-tile` thumbnails rather than wrapping grids; the promotions page uses a 2-up card grid, and the sportsbook uses full-width match rows with a docked right-hand `betslip-panel`.
-
-### Whitespace Philosophy
-Density is the point — tiles pack close together to maximize the number of games in view, and the dark canvas itself does the separating between rails. Vertical gaps between labeled rails are modest; the brightness step between a tile and the canvas, plus a faint `{colors.hairline}`, supplies most of the structure.
-
-### Responsive Strategy
-
-#### Breakpoints
-| Name | Width | Key Changes |
+| Level | Treatment | Use |
 |---|---|---|
+| 0 | `#141415` flat | Page background, nav, sidebar rail |
+| 1 | `#2e3035` + `#2d2f33` border | Cards, tiles, promo cards, betslip, buttons, inputs |
+| Floating | `#2e3035` + soft `rgba(0,0,0,0.4)` shadow | Modals, dropdowns, the docked betslip lifted above content |
+
+## 组件
+
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #00b24b | #ffffff | 14px | 10px | 8px 12px |  | the green "Registration" / primary-confirm CTA, the… |
+| button-secondary | #0075ff | #ffffff | 14px | 10px | 8px 12px |  | the blue "Log In" / secondary action and the "Show more" pill |
+| button-tertiary | #2e3035 | #f0f2f5 | 14px | 12px | 8px 12px |  | the dark-grey utility button ("More events", "Read more") |
+| button-ghost | #2e3035 | #f0f2f5 | 14px | 10px | 0px 8px |  | a low-emphasis grey control on dense rows |
+| pill-badge | #0075ff | #ffffff | 12px | 999px | 0px 4px |  | the solid blue status/count badge |
+| pill-outline |  | #f0f2f5 | 16px | 999px | 0px 8px | 8px, with a #2d2f33 border | the bordered filter/category pill |
+| top-nav | #141415 | #f0f2f5 |  |  | 8px 16px |  | the sticky header carrying the 1win wordmark, search, balance, and… |
+| sidebar-rail | #141415 | #9aa1b1 |  |  | 8px |  | the fixed left icon rail (Casino, Sports, categories) |
+| game-tile | #2e3035 |  |  | 16px |  |  | the core discovery unit: a full-bleed game thumbnail |
+| hero-banner | #2e3035 | #f0f2f5 |  | 16px | 24px |  | the top welcome-bonus / promo banner |
+| promo-card | #2e3035 | #f0f2f5 |  | 16px | 16px |  | a promotions-page card (full-bleed photo + title + chips) |
+| feature-card | #2e3035 | #f0f2f5 |  | 16px | 16px |  | generic dark content card |
+| feature-card-elevated | #2e3035 | #f0f2f5 |  | 16px | 16px |  | a feature card lifted above the page (floating shadow), base for… |
+| bet-odds-button | #2e3035 | #f0f2f5 | 13px | 8px | 8px 12px |  | the odds chip in sportsbook match rows |
+| betslip-panel | #2e3035 | #f0f2f5 |  | 16px | 16px |  | the docked sportsbook betslip / wheel-of-fortune panel |
+| text-input | #2e3035 | #f0f2f5 | 14px | 8px | 8px 12px |  | search and betslip amount fields |
+| footer | #141415 | #9aa1b1 |  |  | 24px |  | the page footer (support, information, categories columns) |
+| ex-pricing-tier | #2e3035 | #f0f2f5 |  | 16px | 16px |  | Re-uses feature-card chrome with brand canvas-soft surface |
+| ex-pricing-tier-featured | #f0f2f5 | #ffffff |  | 16px | 16px |  | Featured/highlighted tier — polarity-flipped surface (dark fill +… |
+| ex-product-selector | #2e3035 |  |  | 16px | 16px |  | What's Included summary card — re-purposed for SaaS / B2B verticals… |
+| ex-cart-drawer | #2e3035 |  |  | 16px | 16px |  | Subscription summary — re-purposed for SaaS / B2B (line items per… |
+| ex-app-shell-row | #141415 |  |  | 6px | 8px 12px |  | Sidebar nav row inside the App Shell example |
+| ex-data-table-cell |  |  |  |  |  |  | Default data-table th + td chrome |
+| ex-auth-form-card | #2e3035 |  |  | 16px | 16px |  | Re-uses feature-card chrome with text-input primitives inside |
+| ex-modal-card | #2e3035 |  |  | 16px | 16px |  | Modal dialog surface — same chrome as feature-card with elevated… |
+| ex-empty-state-card | #2e3035 |  |  | 16px | 24px |  | Empty-state illustration frame |
+| ex-toast | #2e3035 |  | 14px | 16px | 12px 16px |  | Toast notification surface — feature-card shape + medium shadow |
+
+## 必须
+
+- Reserve #00b24b (green) for primary actions
+- Build depth with the surface ladder (#141415 → #2e3035) plus a faint…
+- Set every label in Inter 600+ (14px / 12px); use the 800 weight for…
+- Let game and promo artwork supply the color
+- Use 10px–12px on buttons, 16px (16px) on tiles/cards/panels, and…
+- Pair accent fills with #ffffff (white) text for legibility
+
+## 禁止
+
+- Don't promote game-tile or bonus-banner gradient colors (the purples, reds, violets, ambers) into…
+- Don't add a third structural accent; the system is green + blue only
+- Don't use pure-regular weights
+- Don't pad game tiles
+- Don't rely on drop shadows for elevation; the surface brightness step is the elevation language
+
+## 响应式
+
+| 断点 | 宽度 | 变化 |
+| --- | --- | --- |
 | Mobile | < 768px | Left rail collapses to a bottom/hamburger nav; rails shorten; betslip becomes a bottom sheet |
 | Tablet | 768–1023px | Condensed rail; fewer tiles per rail; 2-up promo grid retained |
 | Laptop | 1024–1439px | Full rail + multi-tile rails |
 | Desktop | ≥ 1440px (up to 1920px) | Widest rails + persistent betslip panel |
 
-#### Touch Targets
-Buttons carry `{spacing.sm}`×`{spacing.md}` padding and pills clear comfortable tap sizes; the green `button-primary` is the largest, highest-priority tap surface. Aim for 44×44px minimum on the dense rails.
+## 其他参数
 
-#### Collapsing Strategy
-The left `sidebar-rail` collapses first (to a hamburger or bottom bar). Category tab strips and `bet-odds-button` rows become horizontally scrollable rather than wrapping. Game rails keep their carousel behavior at every width, simply showing fewer tiles. The `betslip-panel` docks to the right on desktop and becomes a bottom sheet on mobile.
-
-#### Image Behavior
-Game thumbnails are full-bleed inside `{rounded.card}` corners (no internal padding) in portrait-leaning and square ratios; the artwork supplies all the color. Promo cards carry edge-to-edge photography behind an `{colors.ink}` title. Tiles lazy-load as rails scroll into view, with the `{colors.surface}` tile color as the placeholder.
-
-## Elevation & Depth
-
-Depth is mostly tonal — a flat two-step surface ladder rather than layered shadows.
-
-| Level | Treatment | Use |
-|---|---|---|
-| 0 | `{colors.canvas}` flat | Page background, nav, sidebar rail |
-| 1 | `{colors.surface}` + `{colors.hairline}` border | Cards, tiles, promo cards, betslip, buttons, inputs |
-| Floating | `{colors.surface}` + soft `rgba(0,0,0,0.4)` shadow | Modals, dropdowns, the docked betslip lifted above content |
-
-### Decorative Depth
-The brand's visual richness comes from the game and promo artwork (radial-gradient bonus banners, illustrated tiles) layered on the flat dark canvas — not from UI shadows. Selected/active states use the green or blue accent as a glow-like emphasis rather than elevation.
-
-## Shapes
-
-### Border Radius Scale
-
-| Token | Value | Use |
-|---|---|---|
-| `{rounded.xs}` | 4px | Small chips, inner elements |
-| `{rounded.sm}` | 6px | Compact cards, small media |
-| `{rounded.md}` | 8px | Inputs, odds buttons, medium elements |
-| `{rounded.lg}` | 10px | Primary / secondary / ghost buttons |
-| `{rounded.xl}` | 12px | Utility buttons |
-| `{rounded.card}` | 16px | Game tiles, promo cards, hero banners, panels |
-| `{rounded.full}` | 999px | Pills, badges, avatars, circular controls |
-
-### Photography Geometry
-Game artwork is framed at `{rounded.card}` (16px) and runs full-bleed inside the tile. Promo cards use the same 16px frame with edge-to-edge imagery. Avatars, status badges, and provider chips use `{rounded.full}`. There is no exposed photography outside the gaming/promo content — the structural chrome stays geometric and flat.
-
-## Components
-
-> **No hover states documented.** Each spec covers Default and Active/Pressed only. Variants live as separate `components:` entries.
-
-### Buttons
-
-**`button-primary`** — the green "Registration" / primary-confirm CTA, the highest-visibility control.
-- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.body}`, rounded `{rounded.lg}`, padding `{spacing.sm}` `{spacing.md}` (8×12px).
-
-**`button-secondary`** — the blue "Log In" / secondary action and the "Show more" pill.
-- Background `{colors.secondary}`, text `{colors.on-primary}`, type `{typography.body}`, rounded `{rounded.lg}`, padding 8×12px.
-
-**`button-tertiary`** — the dark-grey utility button ("More events", "Read more").
-- Background `{colors.surface}`, text `{colors.ink}`, type `{typography.body}`, rounded `{rounded.xl}`, padding 8×12px.
-
-**`button-ghost`** — a low-emphasis grey control on dense rows.
-- Background `{colors.surface}`, text `{colors.ink}`, type `{typography.body}`, rounded `{rounded.lg}`, padding `0` `{spacing.sm}` (0×8px).
-
-### Navigation
-
-**`top-nav`** — the sticky header carrying the 1win wordmark, search, balance, and the green Registration + blue Log In CTAs.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding 8×16px, with a `{colors.hairline}` base edge.
-
-**`sidebar-rail`** — the fixed left icon rail (Casino, Sports, categories).
-- Background `{colors.canvas}`, glyphs `{colors.muted}`, padding `{spacing.sm}`. Active item marked in `{colors.primary}`.
-
-### Inputs & Forms
-
-**`text-input`** — search and betslip amount fields.
-- Background `{colors.surface}`, text `{colors.ink}`, placeholder `{colors.faint}`, border `{colors.hairline}`, type `{typography.body}`, rounded `{rounded.md}`, padding 8×12px.
-
-**`bet-odds-button`** — the odds chip in sportsbook match rows.
-- Background `{colors.surface}`, text `{colors.ink}`, type `{typography.ui}`, rounded `{rounded.md}`, padding 8×12px. Selected state highlights in `{colors.secondary}`.
-
-### Pills & Badges
-
-**`pill-badge`** — the solid blue status/count badge.
-- Background `{colors.secondary}`, text `{colors.on-primary}`, type `{typography.caption}`, rounded `{rounded.full}`, padding `0` `{spacing.xs}` (0×4px).
-
-**`pill-outline`** — the bordered filter/category pill.
-- Text `{colors.ink}`, type `{typography.title}`, rounded `{rounded.full}`, padding 0×8px, with a `{colors.hairline}` border.
-
-### Cards & Containers
-
-**`game-tile`** — the core discovery unit: a full-bleed game thumbnail.
-- Background `{colors.surface}` (placeholder), rounded `{rounded.card}`. Artwork fills edge-to-edge with no padding.
-
-**`hero-banner`** — the top welcome-bonus / promo banner.
-- Background `{colors.surface}` with edge-to-edge gradient imagery, headline `{colors.ink}` in `{typography.display}`, rounded `{rounded.card}`, padding `{spacing.xxl}`.
-
-**`promo-card`** — a promotions-page card (full-bleed photo + title + chips).
-- Background `{colors.surface}`, title `{colors.ink}`, rounded `{rounded.card}`, padding `{spacing.lg}`.
-
-**`feature-card`** — generic dark content card.
-- Background `{colors.surface}`, text `{colors.ink}`, border `{colors.hairline}`, rounded `{rounded.card}`, padding `{spacing.lg}`.
-
-**`feature-card-elevated`** — a feature card lifted above the page (floating shadow), base for modal/toast surfaces.
-- Background `{colors.surface}`, text `{colors.ink}`, rounded `{rounded.card}`, padding `{spacing.lg}`, soft `rgba(0,0,0,0.4)` shadow.
-
-**`betslip-panel`** — the docked sportsbook betslip / wheel-of-fortune panel.
-- Background `{colors.surface}`, text `{colors.ink}`, rounded `{rounded.card}`, padding `{spacing.lg}`. Confirm action uses `button-primary`.
-
-**`footer`** — the page footer (support, information, categories columns).
-- Background `{colors.canvas}`, text `{colors.muted}`, headings `{colors.ink}`, padding `{spacing.xxl}`.
-
-### Examples (illustrative)
-
-> Kit-mirror demonstration surfaces. Each `ex-*` entry references 1win's brand-native primitives (`{colors.surface}`, `{colors.primary}`, `{rounded.card}`, the spacing scale) so downstream consumers re-skin the same 10 illustrative surfaces consistently. These are not extracted brand components.
-
-**`ex-pricing-tier`** — Default Pricing tier card. Re-uses feature-card chrome with brand canvas-soft surface.
-- Properties: `backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
-
-**`ex-pricing-tier-featured`** — Featured/highlighted tier — polarity-flipped surface (dark fill + light text in light mode, light fill + dark text in dark mode).
-- Properties: `backgroundColor`, `textColor`, `rounded`, `padding`
-
-**`ex-product-selector`** — What's Included summary card — re-purposed for SaaS / B2B verticals (NOT a literal product gallery).
-- Properties: `backgroundColor`, `rounded`, `padding`
-
-**`ex-cart-drawer`** — Subscription summary — re-purposed for SaaS / B2B (line items per add-on, not literal cart).
-- Properties: `backgroundColor`, `rounded`, `padding`, `item-divider`
-
-**`ex-app-shell-row`** — Sidebar nav row inside the App Shell example. Active state uses brand primary as the indicator.
-- Properties: `backgroundColor`, `activeIndicator`, `rounded`, `padding`
-
-**`ex-data-table-cell`** — Default data-table th + td chrome. Header uses mono-caps eyebrow typography; body uses body-sm.
-- Properties: `headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
-
-**`ex-auth-form-card`** — Sign-in / sign-up card. Re-uses feature-card chrome with text-input primitives inside.
-- Properties: `backgroundColor`, `rounded`, `padding`
-
-**`ex-modal-card`** — Modal dialog surface — same chrome as feature-card with elevated shadow.
-- Properties: `backgroundColor`, `rounded`, `padding`
-
-**`ex-empty-state-card`** — Empty-state illustration frame.
-- Properties: `backgroundColor`, `rounded`, `padding`, `captionTypography`
-
-**`ex-toast`** — Toast notification surface — feature-card shape + medium shadow.
-- Properties: `backgroundColor`, `rounded`, `padding`, `typography`
-
-
-## Do's and Don'ts
-
-### Do
-- Reserve `{colors.primary}` (green) for primary actions — Registration, confirm, place-bet — and `{colors.secondary}` (blue) for secondary actions, links, and live/betting highlights.
-- Build depth with the surface ladder (`{colors.canvas}` → `{colors.surface}`) plus a faint `{colors.hairline}` edge; avoid heavy shadows.
-- Set every label in Inter 600+ (`{typography.body}` / `{typography.caption}`); use the 800 weight for headlines and bonus figures.
-- Let game and promo artwork supply the color — keep the surrounding chrome monochrome dark.
-- Use `{rounded.lg}`–`{rounded.xl}` on buttons, `{rounded.card}` (16px) on tiles/cards/panels, and `{rounded.full}` on pills and badges.
-- Pair accent fills with `{colors.on-primary}` (white) text for legibility.
-
-### Don't
-- Don't promote game-tile or bonus-banner gradient colors (the purples, reds, violets, ambers) into the UI palette — they are content, not chrome.
-- Don't add a third structural accent; the system is green + blue only.
-- Don't use pure-regular weights — there is no Inter 400 here; body copy is semibold.
-- Don't pad game tiles — artwork is full-bleed inside `{rounded.card}` corners.
-- Don't rely on drop shadows for elevation; the surface brightness step is the elevation language.
+- Aim for 44×44px minimum on the dense rails.

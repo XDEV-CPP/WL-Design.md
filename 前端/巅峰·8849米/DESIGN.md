@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "SUMMIT — 8,849 m"
-description: "Glassmorphism style with Flexbox and Backdrop Filter."
+description: "巅峰·8849米：，主色 #0c1420，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#0c1420"
   secondary: "#e8eef8"
@@ -25,44 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 巅峰·8849米 · SUMMIT — 8,849 m
 
-SUMMIT — 8,849 m - Glassmorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0c1420 |  |
+| secondary | #e8eef8 |  |
+| tertiary | #8fa4c4 |  |
 
-- **Style:** Glassmorphism
-- **Keywords:** altitude, parallax, peak
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#0c1420**
-- **#e8eef8**
-- **#8fa4c4**
-- **#ffd9a0**
-- **#a9bcd8**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Border Radius, Writing Mode
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glow
 - Glass Effect
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Glassmorphism apps, Landing pages, Experimental projects.

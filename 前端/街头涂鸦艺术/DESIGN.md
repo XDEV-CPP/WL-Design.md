@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Street Art / Graffiti"
-description: "Street Art / Graffiti visual system, translated from the Claude Artisan catalog for use in digital products. Bold interlocking outlined 'bubble' or 'wildstyle' letterforms; Drip and spray-can grain texture"
+description: "街头涂鸦艺术：深色界面，画布 #2b2b2b，主色 #ff3b3b，正文色 #f5f5f0，标题字体 'Titan One', 'Archivo Black', 'Impact', sans-serif，卡片圆角 18px。"
 colors:
   primary: "#ff3b3b"
   background: "#2b2b2b"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Street Art / Graffiti visual system, translated from the Claude Artisan catalog for use in digital products. Bold interlocking outlined 'bubble' or 'wildstyle' letterforms; Drip and spray-can grain texture
+# 街头涂鸦艺术 · Street Art / Graffiti
 
-- **Category:** niche
-- **Era:** 1970s–present
-- **Origin:** Spray-can wall art and wildstyle lettering culture, born on New York City subway cars and handball courts in the 1970s, spreading into a global writer culture of tags, throw-ups, and burners.
-- **Reference:** NYC subway car pieces of the 1970s–80s; contemporary legal wall 'burners' and yard productions.
-- **Structural base:** superfície material com conteúdo em camadas
+## 颜色
 
-**Defining traits:**
-- Bold interlocking outlined 'bubble' or 'wildstyle' letterforms
-- Drip and spray-can grain texture
-- High-contrast fill colors with hard black keyline outlines
-- Energetic, tagging-inspired composition on a concrete-grey ground
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #ff3b3b |  |
+| background | #2b2b2b |  |
+| surface | #383838 |  |
+| text | #f5f5f0 |  |
+| accent | #ffd400 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #2b2b2b
-- **surface** — #383838
-- **surface-2** — #454545
-- **text** — #f5f5f0
-- **text-muted** — #b8b8b0
-- **primary** — #ff3b3b
-- **accent** — #ffd400
-- **cyan** — #26c6da
-- **keyline** — #0a0a0a
+字体族：'Titan One', 'Archivo Black', 'Impact', sans-serif、'Archivo Black', 'Helvetica Neue', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Titan One', 'Archivo Black', 'Impact', sans-serif
-- Body: 'Archivo Black', 'Helvetica Neue', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- superfície material com conteúdo em camadas
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Bold interlocking outlined 'bubble' or 'wildstyle' letterforms; Drip and spray-can grain texture; High-contrast fill colors with hard black keyline outlines; Energetic, tagging-inspired composition on a concrete-grey ground; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 8px |  |
+| lg | 18px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 8px, 18px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #ff3b3b | #000000 |  | 8px | 16px |  |  |
+| button-secondary | #ffd400 | #000000 |  | 8px | 16px |  |  |
+| card | #383838 | #FFFFFF |  | 18px | 24px |  |  |
+| page | #2b2b2b | #f5f5f0 |  |  | 16px |  |  |

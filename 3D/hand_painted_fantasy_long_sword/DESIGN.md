@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C02"
 ---
+
+## 速读
+
+- 资产：M011 长剑（Long Sword），类别 PROPS，用途 MELEE_WEAPON_PROP，风格 HAND_PAINTED_FANTASY
+- 几何：MANIFOLD_HARD_SURFACE，1800 三角面，1170 顶点，2 级 LOD
+- 材质：3 槽，主色 #B9C0C7，贴图 1024×1024
+- 尺寸：0.12 × 1.1 × 0.06 m
+- 动画：2 段（DRAW_ONCE 0-24 帧 @30fps；SWING_01 25-48 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `long_sword`
+- 限制：≤2250 三角面，≤1024 贴图，≤3 材质槽

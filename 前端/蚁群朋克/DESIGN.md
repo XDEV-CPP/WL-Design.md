@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Formicapunk"
-description: "Formicapunk visual system, translated from the Claude Artisan catalog for use in digital products. Formica, neon, geometric 80s corporate style; Miami-Vice pastels + chrome"
+description: "蚁群朋克：深色界面，画布 #170f2e，主色 #ff5fa2，正文色 #f4eefe，标题字体 'Eurostile Extended', 'Bank Gothic', 'Arial Narrow', sans-serif，卡片圆角 8px。"
 colors:
   primary: "#ff5fa2"
   background: "#170f2e"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Formicapunk visual system, translated from the Claude Artisan catalog for use in digital products. Formica, neon, geometric 80s corporate style; Miami-Vice pastels + chrome
+# 蚁群朋克 · Formicapunk
 
-- **Category:** retrofuturism
-- **Era:** 2010s (evokes 1980s)
-- **Origin:** Neon-lit 1980s corporate/consumer futurism.
-- **Reference:** Miami Vice; 80s corporate design.
-- **Structural base:** grade modular responsiva
+## 颜色
 
-**Defining traits:**
-- Formica, neon, geometric 80s corporate style
-- Miami-Vice pastels + chrome
-- Grid patterns, glass towers
-- Optimistic 80s consumer future
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #ff5fa2 |  |
+| background | #170f2e |  |
+| surface | #241a44 |  |
+| text | #f4eefe |  |
+| accent | #2fe6d8 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #170f2e
-- **surface** — #241a44
-- **surface-strong** — #2e2158
-- **border** — #5b4b96
-- **text** — #f4eefe
-- **text-muted** — #b6a7dd
-- **primary** — #ff5fa2
-- **accent** — #2fe6d8
-- **chrome** — #c9c3e0
+字体族：'Eurostile Extended', 'Bank Gothic', 'Arial Narrow', sans-serif、'Eurostile', 'Avenir Next', 'Century Gothic', sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Eurostile Extended', 'Bank Gothic', 'Arial Narrow', sans-serif
-- Body: 'Eurostile', 'Avenir Next', 'Century Gothic', sans-serif
-- Mono: 'Space Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- grade modular responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Formica, neon, geometric 80s corporate style; Miami-Vice pastels + chrome; Grid patterns, glass towers; Optimistic 80s consumer future; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 4px |  |
+| lg | 8px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 4px, 8px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #ff5fa2 | #000000 |  | 4px | 16px |  |  |
+| button-secondary | #2fe6d8 | #000000 |  | 4px | 16px |  |  |
+| card | #241a44 | #FFFFFF |  | 8px | 24px |  |  |
+| page | #170f2e | #f4eefe |  |  | 16px |  |  |

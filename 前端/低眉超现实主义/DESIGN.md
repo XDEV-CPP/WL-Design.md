@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Lowbrow / Pop Surrealism"
-description: "Lowbrow / Pop Surrealism visual system, translated from the Claude Artisan catalog for use in digital products. Hyper-detailed cartoon-surrealist illustration with glossy airbrushed rendering; Playful-but-unsettling juxtapositions (cute rendering, uncanny subject)"
+description: "低眉超现实主义：深色界面，画布 #17151f，主色 #ff5fa2，正文色 #f4eefc，标题字体 'Bungee', 'Baloo 2', 'Arial Rounded MT Bold', sans-serif，卡片圆角 32px。"
 colors:
   primary: "#ff5fa2"
   background: "#17151f"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Lowbrow / Pop Surrealism visual system, translated from the Claude Artisan catalog for use in digital products. Hyper-detailed cartoon-surrealist illustration with glossy airbrushed rendering; Playful-but-unsettling juxtapositions (cute rendering, uncanny subject)
+# 低眉超现实主义 · Lowbrow / Pop Surrealism
 
-- **Category:** niche
-- **Era:** Late 20th century–present
-- **Origin:** Late-20th-century Southern California gallery art movement (the Robert Williams / Mark Ryden circle) fusing hot-rod kustom-kulture linework, underground comix, and cartoon-surrealist illustration into fine-art gallery painting.
-- **Reference:** Robert Williams' 'Juxtapoz'-era hot-rod paintings; Mark Ryden's candy-bright porcelain-doll surrealism.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Hyper-detailed cartoon-surrealist illustration with glossy airbrushed rendering
-- Playful-but-unsettling juxtapositions (cute rendering, uncanny subject)
-- Candy-bright palette against a dark or muted ground
-- Kustom-kulture/hot-rod-adjacent thick black linework (keyline)
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #ff5fa2 |  |
+| background | #17151f |  |
+| surface | #201c2c |  |
+| text | #f4eefc |  |
+| accent | #4fd8e0 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #17151f
-- **surface** — #201c2c
-- **surface-2** — #2c2740
-- **text** — #f4eefc
-- **text-muted** — #b8aed0
-- **primary** — #ff5fa2
-- **accent** — #4fd8e0
-- **gold** — #ffcc33
-- **lineweight** — #0e0c14
+字体族：'Bungee', 'Baloo 2', 'Arial Rounded MT Bold', sans-serif、'Baloo 2', 'Nunito', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Bungee', 'Baloo 2', 'Arial Rounded MT Bold', sans-serif
-- Body: 'Baloo 2', 'Nunito', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Hyper-detailed cartoon-surrealist illustration with glossy airbrushed rendering; Playful-but-unsettling juxtapositions (cute rendering, uncanny subject); Candy-bright palette against a dark or muted ground; Kustom-kulture/hot-rod-adjacent thick black linework (keyline); sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 6px |  |
+| md | 16px |  |
+| lg | 32px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 6px, 16px, 32px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #ff5fa2 | #000000 |  | 16px | 16px |  |  |
+| button-secondary | #4fd8e0 | #000000 |  | 16px | 16px |  |  |
+| card | #201c2c | #FFFFFF |  | 32px | 24px |  |  |
+| page | #17151f | #f4eefc |  |  | 16px |  |  |

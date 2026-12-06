@@ -1,7 +1,7 @@
 ---
 version: 1.0
 name: 工业风-design-analysis
-description: "空间生活语境下的 工业风：保留砖墙、混凝土、管道和金属骨架，把工厂的粗粝转化为居住美学。以主色 #2B2B2B、辅色 #B33A2A 与 Bebas Neue 建立界面骨架。"
+description: "工业风：浅色界面，画布 #E8E6E1，主色 #2B2B2B，正文色 #141414，标题字体 Bebas Neue, Oswald, Noto Sans SC, PingFang SC, sans-serif，卡片圆角 10px。"
 
 colors:
   primary: "#2B2B2B"
@@ -211,118 +211,57 @@ components:
     padding: "10px 14px"
 ---
 
-## Overview
+# 工业风 · 工业风-design-analysis
 
-工业风 把界面当作一间可居住的房间：光线、材质、家具尺度和人的动线决定一切。保留砖墙、混凝土、管道和金属骨架，把工厂的粗粝转化为居住美学。
+**定位**：温暖中性色与天然材质；宽松留白与柔和阴影；生活方式摄影
 
-数字界面通过温暖中性色、天然材质、宽松留白、柔和阴影和生活方式摄影来实现；它让人先感到“想住进去”，再读信息。
+## 颜色
 
-**Key Characteristics:**
-- 温暖中性色与天然材质
-- 宽松留白与柔和阴影
-- 生活方式摄影
-- 家具/器物尺度
-- 低对比、高触感
-- 动线与停留感
-- 代表色：主色 `{colors.primary}`（#2B2B2B），辅色 `{colors.secondary}`（#B33A2A）。
-- 标题使用 `{typography.display}`，正文使用 `{typography.body}`。
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #2B2B2B | #2B2B2B 是木材、陶土、植物或纺织品的颜色，#B33A2A… |
+| secondary | #B33A2A | 用于次级结构、强调条与对比块面，保持与主色同一温度体系；只作图形层，不承载正文 |
+| on-primary | #FFFFFF | 用于主色底上的文字与图标；对比度 14.16:1，满足 WCAG 正文 4.5:1 阈值 |
+| canvas | #E8E6E1 | #E8E6E1 是墙面/纸色，#F5F3EE… |
+| surface | #F5F3EE | 抬起一层的卡片、面板与输入框底色；与 canvas 保持 1.12:1 的视觉分层 |
+| hairline | #858381 | 分隔线、边框与结构线；与 surface 对比度 3.41:1，满足 3:1 非文本边界要求 |
+| ink | #141414 | #141414 是深色文字，#4B4B4A 是说明，#686766… |
+| muted | #4B4B4A | 次级说明、注释与导航非当前项；与 canvas 对比度 7.00:1 |
+| faint | #686766 | 占位、元数据与不可用状态；与 surface 对比度 5.09:1 |
+| black | #080808 | 最深色，用于页脚、深色区块或焦墨式文字 |
 
-## Colors
+## 字体
 
-本页为示意性风格分析：色值与字体由公开风格特征重建，不引用具体作品、品牌规范或外部来源。
+字体族：Bebas Neue, Oswald, Noto Sans SC, PingFang SC, sans-serif、Roboto Condensed, Arial, Noto Sans SC, PingFang SC, sans-serif
 
-### Brand & Accent
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| display | 88px | 400 | 1.05 | 0.06em | 首屏/封面标题 |
+| heading | 55px | 500 | 1.12 | 0.06em | 章节标题 |
+| title | 35px | 500 | 1.22 | 0.01em | 卡片/区块标题 |
+| body | 17px | 400 | 1.6 | 0.01em | 正文段落 |
+| ui | 14px | 600 | 1.2 | 0.08em | 按钮、导航与标签 |
+| caption | 12px | 400 | 1.45 | 0.04em | 注释、图注与元数据 |
 
-- **主色** (`{colors.primary}` — #2B2B2B): `{colors.primary}` 是木材、陶土、植物或纺织品的颜色，`{colors.secondary}` 是更深的自然色；强调色温和，不刺眼。
-- **辅色** (`{colors.secondary}` — #B33A2A): 用于次级结构、强调条与对比块面，保持与主色同一温度体系；只作图形层，不承载正文。
-- **反差文字** (`{colors.on-primary}` — #FFFFFF): 用于主色底上的文字与图标；对比度 14.16:1，满足 WCAG 正文 4.5:1 阈值。
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-### Surface
+## 间距与布局
 
-- **canvas** (`{colors.canvas}` — #E8E6E1): `{colors.canvas}` 是墙面/纸色，`{colors.surface}` 是家具/织物面；`{colors.hairline}` 是接缝，`{colors.black}` 是深木/金属。
-- **surface** (`{colors.surface}` — #F5F3EE): 抬起一层的卡片、面板与输入框底色；与 canvas 保持 1.12:1 的视觉分层。
-- **hairline** (`{colors.hairline}` — #858381): 分隔线、边框与结构线；与 surface 对比度 3.41:1，满足 3:1 非文本边界要求。
-- **black** (`{colors.black}` — #080808): 最深色，用于页脚、深色区块或焦墨式文字。
+间距阶梯：2px / 4px / 6px / 10px / 14px / 20px / 28px / 40px
 
-### Text
+## 圆角
 
-- **ink** (`{colors.ink}` — #141414): `{colors.ink}` 是深色文字，`{colors.muted}` 是说明，`{colors.faint}` 是元数据。文字像房间里的标签，安静但清晰。 与 canvas 对比度 14.77:1。
-- **muted** (`{colors.muted}` — #4B4B4A): 次级说明、注释与导航非当前项；与 canvas 对比度 7.00:1。
-- **faint** (`{colors.faint}` — #686766): 占位、元数据与不可用状态；与 surface 对比度 5.09:1。
-- **对比度说明**: WCAG 1.4.11 的 3:1 用于控件边界与状态指示；surface/canvas 的装饰性底色分层通过 3:1 的 hairline 边界表达，而不是把卡片底压成中灰。
+| token | 值 | 用途 |
+| --- | --- | --- |
+| xs | 2px | 小标签 |
+| sm | 4px | 按钮 |
+| md | 6px | 输入框 |
+| lg | 10px | 卡片、图像框 |
+| xl | 14px | 大面板 |
+| card | 12px | 标准卡片 |
+| full | 9999px | 刻度上限；本风格组件不使用整圆 |
 
-## Typography
-
-### Font Family
-
-- **Display**: `Bebas Neue, Oswald, Noto Sans SC, PingFang SC, sans-serif`
-- **Body / UI**: `Roboto Condensed, Arial, Noto Sans SC, PingFang SC, sans-serif`
-- **OpenType features**: 数字使用表格数字或等宽数字；小号全大写标签启用字距展开。
-
-### Hierarchy
-
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
-|---|---|---|---|---|---|
-| {typography.display} | 88px | 400 | 1.05 | 0.06em | 首屏/封面标题 |
-| {typography.heading} | 55px | 500 | 1.12 | 0.06em | 章节标题 |
-| {typography.title} | 35px | 500 | 1.22 | 0.01em | 卡片/区块标题 |
-| {typography.body} | 17px | 400 | 1.6 | 0.01em | 正文段落 |
-| {typography.ui} | 14px | 600 | 1.2 | 0.08em | 按钮、导航与标签 |
-| {typography.caption} | 12px | 400 | 1.45 | 0.04em | 注释、图注与元数据 |
-
-### Principles
-
-- 标题温和、字距略开。
-- 正文 16–18px，行高 1.7–1.8。
-- 强调用颜色和材质，不用粗体。
-- 标签像家具铭牌：小、清晰。
-- 允许手写或有机字形作为点缀。
-
-### Note on Font Substitutes
-
-展示字体首选 `Bebas Neue`，回退链为 `Oswald, Noto Sans SC, PingFang SC, sans-serif`；正文/UI 首选 `Roboto Condensed`，回退链为 `Arial, Noto Sans SC, PingFang SC, sans-serif`。回退链已内置中文兜底（Noto Serif SC / Noto Sans SC / PingFang SC 等），无需再手动追加。若首选字体缺失，按 CSS font-family 顺序依次替换；替换时保持字距、字重与行高关系不变，避免只换字体而破坏节奏。展示行高下限为 1.05，防止中文大字被裁切。
-
-## Layout
-
-### Spacing System
-
-Spacing base: 2px（由八个 spacing token 的最大公约数推导；不使用家族级固定基准）。
-Tokens (front matter): `{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm}` 6px · `{spacing.md}` 10px · `{spacing.lg}` 14px · `{spacing.xl}` 20px · `{spacing.xxl}` 28px · `{spacing.xxxl}` 40px.
-
-宽松：卡片内边距 24–40px，章节 80–128px；元素之间像家具一样留出通道。
-
-### Grid & Container
-
-12 栏网格，允许 5:7 的居住式分栏；最大宽度 1200–1440px。
-
-### Whitespace Philosophy
-
-留白是房间的空气和动线；不要用家具填满每个角落。
-
-### Responsive Strategy
-
-#### Breakpoints
-
-| Name | Width | Key Changes |
-|---|---|---|
-| Mobile | < 640px | 单栏，图像全宽，标题 36–44px |
-| Tablet | 640–1023px | 双栏，图像与文字错落 |
-| Laptop | 1024–1439px | 完整空间布局 |
-| Desktop | ≥ 1440px | 内容锁定 1360px |
-
-#### Touch Targets
-
-触摸目标 44px；移动端主要操作 48px。 组件层以 `minHeight` / `minWidth` = 48px 明确落地，导航链接与图标按钮不再只靠内边距撑高。
-
-#### Collapsing Strategy
-
-先折叠侧栏图像，再折叠双栏，最后单列；导航收为简洁菜单。
-
-#### Image Behavior
-
-生活方式摄影：自然光、真实空间、织物/木材/植物；允许柔和阴影和温暖色调。
-
-## Elevation & Depth
+## 阴影与层级
 
 | Level | Treatment | Use |
 |---|---|---|
@@ -330,119 +269,63 @@ Tokens (front matter): `{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm
 | 1 | 柔和暖阴影 | 卡片、家具块 |
 | Floating | 较大扩散阴影 | 模态、悬浮面板 |
 
-**Shadow philosophy.** 阴影的目标不是“浮起来”，而是说明层级关系。墙面、背景保持无阴影，靠材质和色差；只有模态、悬浮面板才使用较大扩散阴影。投影颜色由 `{colors.ink}` 调配透明度，而不是纯黑，避免在 `{colors.canvas}` 上显脏。
+## 组件
 
-### Decorative Depth
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #2B2B2B | #FFFFFF | 14px | 4px | 6px 14px |  |  |
+| button-secondary | #F5F3EE | #141414 | 14px | 4px | 6px 14px |  |  |
+| button-ghost | transparent | #141414 | 14px | 4px | 6px 14px |  |  |
+| icon-button | #F5F3EE | #141414 |  | 4px |  |  |  |
+| nav-bar | #E8E6E1 | #141414 | 14px |  | 0 20px |  |  |
+| nav-link | transparent | #4B4B4A | 14px |  | 4px 6px |  |  |
+| section-header | #E8E6E1 | #141414 | 55px |  | 10px 0 |  |  |
+| accent-strip | #B33A2A |  |  | 4px | 4px |  |  |
+| input-field | #F5F3EE | #141414 | 17px | 6px | 6px 10px |  |  |
+| badge | #2B2B2B | #FFFFFF | 12px | 2px | 2px 4px |  |  |
+| tag | #F5F3EE | #4B4B4A | 12px | 4px | 2px 4px |  |  |
+| card-base | #F5F3EE | #141414 | 17px | 12px | 14px |  |  |
+| card-feature | #E8E6E1 | #141414 | 35px | 12px | 20px |  |  |
+| hero-panel | #E8E6E1 | #141414 | 88px | 10px | 40px 28px |  |  |
+| footer | #080808 | #E8E6E1 | 12px |  | 40px 20px |  |  |
+| divider | #858381 |  |  |  | 1px |  |  |
+| ex-hero-stage | #E8E6E1 | #141414 |  | 10px | 28px |  |  |
+| ex-gallery-card | #F5F3EE | #141414 |  | 12px | 14px |  |  |
+| ex-editorial-spread | #E8E6E1 | #141414 |  | 6px | 20px |  |  |
+| ex-control-strip | #F5F3EE | #141414 |  | 4px | 10px 14px |  |  |
 
-装饰是材质、植物、织物纹理和柔和光影；不要用霓虹和硬边几何。
+## 必须
 
-## Shapes
+- 用 #E8E6E1 的暖中性色建立空间
+- 保持宽松留白和柔和阴影
+- 标题使用温和衬线或温暖无衬线
+- 让摄影承担氛围
+- 用 #2B2B2B 做材质式强调
+- 保持移动端触控舒适
+- 可交互元素统一使用 48px 的最小高度与最小宽度
+- 用 #858381 的 3:1 边界表达层级，再辅以 #F5F3EE 与 #E8E6E1 的轻微明度差
 
-### Border Radius Scale
+## 禁止
 
-| Token | Value | Use |
-|---|---|---|
-| {rounded.xs} | 2px | 小标签 |
-| {rounded.sm} | 4px | 按钮 |
-| {rounded.md} | 6px | 输入框 |
-| {rounded.lg} | 10px | 卡片、图像框 |
-| {rounded.xl} | 14px | 大面板 |
-| {rounded.card} | 12px | 标准卡片 |
-| {rounded.full} | 9999px | 刻度上限；本风格组件不使用整圆 |
+- 不要用冷硬的霓虹色
+- 不要让阴影过重
+- 不要用密集网格填满空间
+- 不要用过多字体
+- 不要让装饰压过摄影
+- 不要用过度滤镜制造假生活
+- 不要把 4px 换成与该风格形状体系冲突的胶囊或直角
+- 不要在 #B33A2A 强调条上直接排正文；强调条只承担图形层
 
-### Photography Geometry
+## 响应式
 
-自然光、真实空间、生活场景；强调材质和人的痕迹，避免过度摆拍。
+| 断点 | 宽度 | 变化 |
+| --- | --- | --- |
+| Mobile | < 640px | 单栏，图像全宽，标题 36–44px |
+| Tablet | 640–1023px | 双栏，图像与文字错落 |
+| Laptop | 1024–1439px | 完整空间布局 |
+| Desktop | ≥ 1440px | 内容锁定 1360px |
 
-## Components
+## 其他参数
 
-### Buttons
-
-`button-primary` — 主按钮是温暖实色胶囊；次级按钮是细边；图标按钮是圆形。
-Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.ui}`, rounded `{rounded.sm}`, padding 6px 14px, min-height/min-width 48px.
-
-`button-secondary` — 次级操作，保留边界但不与主按钮争夺注意力。
-Background `{colors.surface}`, text `{colors.ink}`, border `{colors.hairline}`, type `{typography.ui}`, rounded `{rounded.sm}`, padding 6px 14px, min-height/min-width 48px.
-
-`button-ghost` — 低优先级操作，只保留文字与状态。
-Background transparent, text `{colors.ink}`, type `{typography.ui}`, rounded `{rounded.sm}`, padding 6px 14px, min-height/min-width 48px.
-
-`icon-button` — 图标操作，48px×48pxpx，背景 `{colors.surface}`，图标 `{colors.ink}`，rounded `{rounded.sm}`。
-
-### Navigation
-
-`nav-bar` — 导航安静、半透明或暖色底，链接字距略开。
-Background `{colors.canvas}`, text `{colors.ink}`, padding 0 20px, height 64px, with a `{colors.hairline}` base edge.
-
-`nav-link` — 非当前项使用 `{colors.muted}`，当前项使用 `{colors.ink}` 与字重变化；padding 4px 6px，min-height/min-width 48px。
-
-### Section Header & Accent
-
-`section-header` — 章节标题带，背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.heading}`，底部边界 `{colors.hairline}`，上下内边距 10px，min-height 48px。
-
-`accent-strip` — 辅色强调条，背景 `{colors.secondary}`，高度 4px，rounded `{rounded.sm}`；只作图形层，不在其上排正文。
-
-### Inputs & Forms
-
-`input-field` — 输入框浅色、柔和边界、温暖文字。
-Background `{colors.surface}`, text `{colors.ink}`, placeholder `{colors.faint}`, border `{colors.hairline}`, type `{typography.body}`, rounded `{rounded.md}`, padding 6px 10px, min-height 48px.
-
-### Pills & Badges
-
-`badge` — 标签像家具标签：小、低对比。
-Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.caption}`, rounded `{rounded.xs}`, padding 2px 4px.
-
-`tag` — 低对比标签。Background `{colors.surface}`, text `{colors.muted}`, border `{colors.hairline}`, type `{typography.caption}`, rounded `{rounded.sm}`, padding 2px 4px。
-
-### Cards & Containers
-
-`card-base` — 卡片是房间一角：大图、标题、材质说明。
-Background `{colors.surface}`, text `{colors.ink}`, border `{colors.hairline}`, type `{typography.body}`, rounded `{rounded.card}`, padding 14px.
-
-`card-feature` — 重点卡片，背景 `{colors.canvas}`，标题 `{typography.title}`，rounded `{rounded.card}`，padding 20px。
-
-`hero-panel` — 首屏/章节主面板，背景 `{colors.canvas}`，标题 `{typography.display}`，rounded `{rounded.lg}`，padding 40px 28px。
-
-### Footer & Dividers
-
-`footer` — 页脚，背景 `{colors.black}`，文字 `{colors.canvas}`，字体 `{typography.caption}`，padding 40px 20px。
-
-`divider` — 1px 分隔线，背景 `{colors.hairline}`，不承担装饰。
-
-### Examples (illustrative)
-
-Kit-mirror demonstration surfaces. Each `ex-*` entry references the brand-native primitives above so downstream consumers re-skin the same illustrative surfaces consistently.
-
-`ex-hero-stage` — 空间首屏：大图 + 左下标题 + 一个按钮。
-Properties: `{colors.canvas}`, `{colors.ink}`, `{colors.hairline}`, `{rounded.lg}`, `{spacing.xxl}`.
-
-`ex-gallery-card` — 房间卡：图像、材质、尺寸。
-Properties: `{colors.surface}`, `{colors.ink}`, `{colors.hairline}`, `{rounded.card}`, `{spacing.lg}`.
-
-`ex-editorial-spread` — 生活方式长文：窄栏 + 大图。
-Properties: `{colors.canvas}`, `{colors.ink}`, `{colors.hairline}`, `{rounded.md}`, `{spacing.xl}`.
-
-`ex-control-strip` — 底部工具条：收藏、分享、主按钮。
-Properties: `{colors.surface}`, `{colors.ink}`, `{colors.hairline}`, `{rounded.sm}`, `{spacing.md} {spacing.lg}`.
-
-## Do's and Don'ts
-
-### Do
-- 用 `{colors.canvas}` 的暖中性色建立空间。
-- 保持宽松留白和柔和阴影。
-- 标题使用温和衬线或温暖无衬线。
-- 让摄影承担氛围。
-- 用 `{colors.primary}` 做材质式强调。
-- 保持移动端触控舒适。
-- 可交互元素统一使用 48px 的最小高度与最小宽度。
-- 用 `{colors.hairline}` 的 3:1 边界表达层级，再辅以 `{colors.surface}` 与 `{colors.canvas}` 的轻微明度差。
-
-### Don't
-- 不要用冷硬的霓虹色。
-- 不要让阴影过重。
-- 不要用密集网格填满空间。
-- 不要用过多字体。
-- 不要让装饰压过摄影。
-- 不要用过度滤镜制造假生活。
-- 不要把 `{rounded.sm}` 换成与该风格形状体系冲突的胶囊或直角。
-- 不要在 `{colors.secondary}` 强调条上直接排正文；强调条只承担图形层。
+- 正文 16–18px，行高 1.7–1.8
+- 宽松：卡片内边距 24–40px，章节 80–128px

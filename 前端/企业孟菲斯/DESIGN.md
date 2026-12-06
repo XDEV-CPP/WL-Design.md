@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Corporate Memphis"
-description: "Corporate Memphis visual system, translated from the Claude Artisan catalog for use in digital products. Flat vector people with tiny heads, long bendy limbs; Simple geometric bodies, bold flat colors"
+description: "企业孟菲斯：浅色界面，画布 #ffffff，主色 #6c5ce7，正文色 #1f2233，标题字体 'Poppins', system-ui, sans-serif，卡片圆角 24px。"
 colors:
   primary: "#6c5ce7"
   background: "#ffffff"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Corporate Memphis visual system, translated from the Claude Artisan catalog for use in digital products. Flat vector people with tiny heads, long bendy limbs; Simple geometric bodies, bold flat colors
+# 企业孟菲斯 · Corporate Memphis
 
-- **Category:** minimal-organic
-- **Era:** 2017–present
-- **Origin:** Named after Facebook's 'Alegria' illustration style; ubiquitous big-tech look.
-- **Reference:** Facebook 'Alegria'; Google/Slack/startup illustrations.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Flat vector people with tiny heads, long bendy limbs
-- Simple geometric bodies, bold flat colors
-- Friendly, inclusive, generic illustration
-- Soft rounded UI around it
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #6c5ce7 |  |
+| background | #ffffff |  |
+| surface | #f7f5ff |  |
+| text | #1f2233 |  |
+| accent | #ff7a8a |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #ffffff
-- **surface** — #f7f5ff
-- **surface-2** — #eef0ff
-- **text** — #1f2233
-- **text-muted** — #5b607a
-- **primary** — #6c5ce7
-- **accent** — #ff7a8a
-- **secondary** — #00b894
-- **yellow** — #ffd166
+字体族：'Poppins', system-ui, sans-serif、'Poppins', 'Circular', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Poppins', system-ui, sans-serif
-- Body: 'Poppins', 'Circular', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Flat vector people with tiny heads, long bendy limbs; Simple geometric bodies, bold flat colors; Friendly, inclusive, generic illustration; Soft rounded UI around it; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 8px |  |
+| md | 16px |  |
+| lg | 24px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 8px, 16px, 24px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #6c5ce7 | #FFFFFF |  | 16px | 16px |  |  |
+| button-secondary | #ff7a8a | #000000 |  | 16px | 16px |  |  |
+| card | #f7f5ff | #000000 |  | 24px | 24px |  |  |
+| page | #ffffff | #1f2233 |  |  | 16px |  |  |

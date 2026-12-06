@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C02"
 ---
+
+## 速读
+
+- 资产：M013 木质宝箱（Wooden Chest），类别 PROPS，用途 LOOT_CONTAINER，风格 HAND_PAINTED_FANTASY
+- 几何：MANIFOLD_HARD_SURFACE，2600 三角面，1690 顶点，2 级 LOD
+- 材质：3 槽，主色 #6B482A，贴图 1024×1024
+- 尺寸：0.9 × 0.6 × 0.6 m
+- 动画：2 段（OPEN_ONCE 0-36 帧 @30fps；CLOSE_ONCE 37-70 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `wooden_chest`
+- 限制：≤3250 三角面，≤1024 贴图，≤3 材质槽

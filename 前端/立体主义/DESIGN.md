@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Cubism"
-description: "Cubism visual system, translated from the Claude Artisan catalog for use in digital products. Fragmented, overlapping geometric planes viewed from multiple simultaneous perspectives; Muted earthy ground (ochre, umber, black) punctuated by bolder collage color (sienna, blue)"
+description: "立体主义：浅色界面，画布 #e8dcc3，主色 #b5451f，正文色 #1c1610，标题字体 Georgia, Times New Roman, serif，卡片圆角 4px。"
 colors:
   primary: "#b5451f"
   background: "#e8dcc3"
@@ -56,61 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Cubism visual system, translated from the Claude Artisan catalog for use in digital products. Fragmented, overlapping geometric planes viewed from multiple simultaneous perspectives; Muted earthy ground (ochre, umber, black) punctuated by bolder collage color (sienna, blue)
+# 立体主义 · Cubism
 
-- **Category:** historical
-- **Era:** 1907–1920s
-- **Origin:** Paris, Pablo Picasso and Georges Braque, developing from analytic cubism's monochrome fracturing into synthetic cubism's collaged, multi-colored planes.
-- **Reference:** Picasso's Three Musicians and Still Life with Chair Caning; Braque's papier collé compositions.
-- **Structural base:** shell de aplicação com navegação e cartões
+## 颜色
 
-**Defining traits:**
-- Fragmented, overlapping geometric planes viewed from multiple simultaneous perspectives
-- Muted earthy ground (ochre, umber, black) punctuated by bolder collage color (sienna, blue)
-- Thin black contour lines separating each plane, planes overlapping at odd angles
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #b5451f |  |
+| background | #e8dcc3 |  |
+| surface | #f2e9d8 |  |
+| text | #1c1610 |  |
+| accent | #2b4c6f |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #e8dcc3
-- **surface** — #f2e9d8
-- **surface-2** — #d9c9a3
-- **text** — #1c1610
-- **text-muted** — #5c4f3a
-- **primary** — #b5451f
-- **accent** — #2b4c6f
-- **ochre** — #c68a2e
-- **ink** — #16130f
+字体族：Georgia, Times New Roman, serif、Arial, Helvetica Neue, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: Georgia, Times New Roman, serif
-- Body: Arial, Helvetica Neue, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- shell de aplicação com navegação e cartões
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Fragmented, overlapping geometric planes viewed from multiple simultaneous perspectives; Muted earthy ground (ochre, umber, black) punctuated by bolder collage color (sienna, blue); Thin black contour lines separating each plane, planes overlapping at odd angles; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 0px |  |
+| md | 2px |  |
+| lg | 4px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 0px, 2px, 4px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #b5451f | #FFFFFF |  | 2px | 16px |  |  |
+| button-secondary | #2b4c6f | #FFFFFF |  | 2px | 16px |  |  |
+| card | #f2e9d8 | #000000 |  | 4px | 24px |  |  |
+| page | #e8dcc3 | #1c1610 |  |  | 16px |  |  |

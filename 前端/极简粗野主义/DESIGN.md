@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Brutalist Minimalism"
-description: "Brutalist Minimalism visual system, translated from the Claude Artisan catalog for use in digital products. Big type, hairline rules, monospace accents; Lots of whitespace, few colors"
+description: "极简粗野主义：浅色界面，画布 #ffffff，主色 #0a0a0a，正文色 #0a0a0a，标题字体 'Helvetica Neue', 'Arial', sans-serif，卡片圆角 0px。"
 colors:
   primary: "#0a0a0a"
   background: "#ffffff"
@@ -56,61 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Brutalist Minimalism visual system, translated from the Claude Artisan catalog for use in digital products. Big type, hairline rules, monospace accents; Lots of whitespace, few colors
+# 极简粗野主义 · Brutalist Minimalism
 
-- **Category:** minimal-organic
-- **Era:** 2018–present
-- **Origin:** Cross of brutalism's honesty with minimalism's restraint.
-- **Reference:** Fashion/agency portfolios; type-foundry sites.
-- **Structural base:** composição editorial com grade tipográfica
+## 颜色
 
-**Defining traits:**
-- Big type, hairline rules, monospace accents
-- Lots of whitespace, few colors
-- Exposed structure without decoration
-- Cold, confident, editorial
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0a0a0a |  |
+| background | #ffffff |  |
+| surface | #ffffff |  |
+| text | #0a0a0a |  |
+| accent | #ff3b1f |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #ffffff
-- **surface** — #ffffff
-- **surface-strong** — #f2f2f0
-- **border** — #111111
-- **text** — #0a0a0a
-- **text-muted** — #6b6b6b
-- **primary** — #0a0a0a
-- **accent** — #ff3b1f
+字体族：'Helvetica Neue', 'Arial', sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Helvetica Neue', 'Arial', sans-serif
-- Body: 'Helvetica Neue', 'Arial', sans-serif
-- Mono: 'IBM Plex Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- composição editorial com grade tipográfica
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 40px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Big type, hairline rules, monospace accents; Lots of whitespace, few colors; Exposed structure without decoration; Cold, confident, editorial; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 0px |  |
+| md | 0px |  |
+| lg | 0px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 0px, 0px, 0px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #0a0a0a | #FFFFFF |  | 0px | 16px |  |  |
+| button-secondary | #ff3b1f | #000000 |  | 0px | 16px |  |  |
+| card | #ffffff | #000000 |  | 0px | 24px |  |  |
+| page | #ffffff | #0a0a0a |  |  | 16px |  |  |

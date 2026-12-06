@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "WARMING STRIPES — 1880→2025"
-description: "Interactive/Animated style with Flexbox and Keyframe Animations."
+description: "气候变暖条纹：，主色 #0d1117，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#0d1117"
   secondary: "#d8dee9"
@@ -25,41 +25,40 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 气候变暖条纹 · WARMING STRIPES — 1880→2025
 
-WARMING STRIPES — 1880→2025 - Interactive/Animated style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0d1117 |  |
+| secondary | #d8dee9 |  |
+| tertiary | #7a8699 |  |
 
-- **Style:** Interactive/Animated
-- **Keywords:** warming, stripes
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#0d1117**
-- **#d8dee9**
-- **#7a8699**
-- **#ff8a5c**
-- **#9aa7bb**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Interactive/Animated apps, Landing pages, Experimental projects.

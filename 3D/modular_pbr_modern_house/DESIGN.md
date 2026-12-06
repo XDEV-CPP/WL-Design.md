@@ -114,3 +114,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C04"
 ---
+
+## 速读
+
+- 资产：M032 现代住宅（Modern House），类别 ARCHITECTURE，用途 RESIDENTIAL_VILLA_MODULE，风格 MODULAR_PBR
+- 几何：MANIFOLD_GRID_ALIGNED，22000 三角面，14300 顶点，4 级 LOD
+- 材质：3 槽，主色 #B8B6AE，贴图 2048×2048
+- 尺寸：12 × 7.5 × 10 m
+- 动画：1 段（SLIDING_DOOR 0-45 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `modern_house`
+- 限制：≤27500 三角面，≤2048 贴图，≤3 材质槽

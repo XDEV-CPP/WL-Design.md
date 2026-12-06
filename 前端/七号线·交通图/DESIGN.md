@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "LINE 7 — TRANSIT"
-description: "Interactive/Animated style with CSS Grid and Flexbox."
+description: "七号线·交通图：，主色 #efe9dc，标题字体 Helvetica Neue，卡片圆角 16px。"
 colors:
   primary: "#efe9dc"
   secondary: "#e4dcc9"
@@ -25,39 +25,39 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 七号线·交通图 · LINE 7 — TRANSIT
 
-LINE 7 — TRANSIT - Interactive/Animated style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #efe9dc |  |
+| secondary | #e4dcc9 |  |
+| tertiary | #26221c |  |
 
-- **Style:** Interactive/Animated
-- **Keywords:** transit, map, journey
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Helvetica Neue
 
-- **#efe9dc**
-- **#e4dcc9**
-- **#26221c**
-- **#d94f3d**
-- **#1e9e6a**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Helvetica Neue**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Gradients
-
-## Use Case
-
-Interactive/Animated apps, Landing pages, Experimental projects.

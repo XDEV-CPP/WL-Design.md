@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "KEY — a wire to nowhere"
-description: "Vintage/Nostalgic style with Flexbox and CSS Filters."
+description: "电键·无处可去的线：，主色 #241a10，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#241a10"
   secondary: "#170f08"
@@ -25,45 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 电键·无处可去的线 · KEY — a wire to nowhere
 
-KEY — a wire to nowhere - Vintage/Nostalgic style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #241a10 |  |
+| secondary | #170f08 |  |
+| tertiary | #e8dcc8 |  |
 
-- **Style:** Vintage/Nostalgic
-- **Keywords:** morse, telegraph, key
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#241a10**
-- **#170f08**
-- **#e8dcc8**
-- **#e8c98f**
-- **#8a795c**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Glow
 - Neumorphism
 - Gradients
 - Micro-animations
 - Hover Effects
-
-## Use Case
-
-Vintage/Nostalgic apps, Landing pages, Experimental projects.

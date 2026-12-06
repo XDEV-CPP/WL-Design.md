@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Persian Miniature"
-description: "Persian Miniature visual system, translated from the Claude Artisan catalog for use in digital products. Dense, intricate detail across flattened, multi-perspective compositions; Jewel-toned mineral pigments: lapis blue, vermillion, gold leaf"
+description: "波斯细密画：浅色界面，画布 #f6ecd2，主色 #1c398e，正文色 #2a1a3d，标题字体 'Scheherazade New', 'Cormorant Garamond', serif，卡片圆角 20px。"
 colors:
   primary: "#1c398e"
   background: "#f6ecd2"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Persian Miniature visual system, translated from the Claude Artisan catalog for use in digital products. Dense, intricate detail across flattened, multi-perspective compositions; Jewel-toned mineral pigments: lapis blue, vermillion, gold leaf
+# 波斯细密画 · Persian Miniature
 
-- **Category:** historical
-- **Era:** 13th–17th century
-- **Origin:** Persianate manuscript painting tradition across Timurid, Safavid, and Mughal courts.
-- **Reference:** Shahnameh manuscript illustrations; Behzad's court scenes.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Dense, intricate detail across flattened, multi-perspective compositions
-- Jewel-toned mineral pigments: lapis blue, vermillion, gold leaf
-- Ornamental floral (islimi) borders framing every panel
-- Fine, precise linework and delicate figure rendering
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #1c398e |  |
+| background | #f6ecd2 |  |
+| surface | #fbf5e4 |  |
+| text | #2a1a3d |  |
+| accent | #a61b29 |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f6ecd2
-- **surface** — #fbf5e4
-- **surface-2** — #ecdcb0
-- **text** — #2a1a3d
-- **text-muted** — #5c4a70
-- **primary** — #1c398e
-- **accent** — #a61b29
-- **gold-leaf** — #c9972c
-- **turquoise** — #2f7d6b
+字体族：'Scheherazade New', 'Cormorant Garamond', serif、'Cormorant Garamond', 'Scheherazade New', serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Scheherazade New', 'Cormorant Garamond', serif
-- Body: 'Cormorant Garamond', 'Scheherazade New', serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Dense, intricate detail across flattened, multi-perspective compositions; Jewel-toned mineral pigments: lapis blue, vermillion, gold leaf; Ornamental floral (islimi) borders framing every panel; Fine, precise linework and delicate figure rendering; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 10px |  |
+| lg | 20px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 4px, 10px, 20px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #1c398e | #FFFFFF |  | 10px | 16px |  |  |
+| button-secondary | #a61b29 | #FFFFFF |  | 10px | 16px |  |  |
+| card | #fbf5e4 | #000000 |  | 20px | 24px |  |  |
+| page | #f6ecd2 | #2a1a3d |  |  | 16px |  |  |

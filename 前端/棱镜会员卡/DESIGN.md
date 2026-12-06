@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "PRISMA — Membership"
-description: "Neumorphism style with Flexbox and Blend Modes."
+description: "棱镜会员卡：，主色 #0a0c10，标题字体 Avenir Next，卡片圆角 16px。"
 colors:
   primary: "#0a0c10"
   secondary: "#edf0f6"
@@ -25,37 +25,40 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 棱镜会员卡 · PRISMA — Membership
 
-PRISMA — Membership - Neumorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0a0c10 |  |
+| secondary | #edf0f6 |  |
+| tertiary | #8b93a3 |  |
 
-- **Style:** Neumorphism
-- **Keywords:** hologram, foil, card
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Avenir Next
 
-- **#0a0c10**
-- **#edf0f6**
-- **#8b93a3**
-- **#f5c451**
-- **#6fdcff**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Avenir Next**
-- **ui-monospace**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Blend Modes, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glow
@@ -63,7 +66,3 @@ PRISMA — Membership - Neumorphism style from the 2020s Digital era.
 - Gradients
 - 3D/Parallax
 - Hover Effects
-
-## Use Case
-
-Neumorphism apps, Landing pages, Experimental projects.

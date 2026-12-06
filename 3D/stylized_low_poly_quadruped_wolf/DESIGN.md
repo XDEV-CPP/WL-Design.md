@@ -124,3 +124,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C01"
 ---
+
+## 速读
+
+- 资产：M004 四足狼（Quadruped Wolf），类别 CHARACTER，用途 GAME_WILD_PREDATOR，风格 STYLIZED_LOW_POLY
+- 几何：QUAD_DOMINANT_MANIFOLD，7800 三角面，5070 顶点，3 级 LOD
+- 材质：3 槽，主色 #7A7F86，贴图 2048×2048
+- 尺寸：0.55 × 0.9 × 1.35 m
+- 动画：3 段（IDLE_STAND 0-60 帧 @30fps；GALLOP_LOOP 61-120 帧 @30fps；HOWL_ONCE 121-160 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `quadruped_wolf`
+- 限制：≤9750 三角面，≤2048 贴图，≤3 材质槽

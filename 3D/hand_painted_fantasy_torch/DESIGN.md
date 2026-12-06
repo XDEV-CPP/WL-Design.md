@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C02"
 ---
+
+## 速读
+
+- 资产：M015 火把（Torch），类别 PROPS，用途 PLACEABLE_LIGHT_SOURCE，风格 HAND_PAINTED_FANTASY
+- 几何：TRIANGULATED_ORGANIC，1600 三角面，1040 顶点，2 级 LOD
+- 材质：3 槽，主色 #3E2C1E，贴图 1024×1024
+- 尺寸：0.14 × 0.95 × 0.14 m
+- 动画：2 段（IGNITE_ONCE 0-24 帧 @30fps；BURN_LOOP 25-84 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `torch`
+- 限制：≤2000 三角面，≤1024 贴图，≤3 材质槽

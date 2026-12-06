@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Sales Intelligence Dashboard"
-description: "Sales intelligence dashboard. Ideal for landing pages, modern websites. AI-ready template."
+description: "销售智能仪表盘：，主色 #1A1A1A，标题字体 System UI stack。"
 colors:
   primary: "#1A1A1A"
   secondary: "#4A4A4A"
@@ -22,100 +22,46 @@ typography:
     fontWeight: 500
 ---
 
-## Overview
+# 销售智能仪表盘 · Sales Intelligence Dashboard
 
-Sales intelligence dashboard. Ideal for landing pages, modern websites. AI-ready template. Salesforce didn't invent the CRM dashboard — but they made it everyone's problem. Before 2010, pipeline views were glorified spreadsheets with a coat of paint. Reps hated them. Managers lived in them. The disconnect was real.
+## 颜色
 
-Then came the wave: HubSpot, Pipedrive, Close, Gong. Each one tried to answer the same question differently — where's the money, and when is it coming? Pipeline visualization shifted from static bar charts to kanban-style deal flows, weighted forecasts, and territory heat maps. The design language borrowed heavily from project management tools. Drag. Drop. Close.
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #1A1A1A |  |
+| secondary | #4A4A4A |  |
+| tertiary | #0066FF |  |
+| neutral | #FFFFFF |  |
 
-Here's what most dashboard redesigns miss: sales teams don't sit and analyze. They glance between calls. They need the number, the trend, the outlier — in that order. The best sales dashboards aren't beautiful. They're fast. They surface the one thing that's off so someone can fix it before the quarter ends.
+## 字体
 
-- Density: 8/10 — Dense
-- Variance: 4/10 — Moderate
-- Motion: 6/10 — Expressive
+字体族：System UI stack
 
-- **Style:** BI/Analytics
-- **Keywords:** Deal pipeline, sales metrics, territory performance, sales rep leaderboard, win-loss analysis, quota tracking, forecast accuracy
-- **Era:** 2020s Modern
-- **Light/Dark:** ✓ Full / ✓ Full
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.25rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
+| label-caps | 0.75rem | 500 |  |  |  |
 
-## Colors
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- Palette derived from style keywords and era context
+## 间距与布局
 
+- Grid: CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
+- Spacing rhythm: Balanced. Base unit: 0.5rem (8px).
+- Section vertical gaps: clamp(4rem, 8vw, 8rem).
+- Feature sections: Zig-zag alternating text+image rows. No 3-equal-columns.
+- Mobile collapse: All multi-column layouts collapse below 768px. No horizontal overflow.
+- z-index contract: base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
 
-## Typography
+## 其他参数
 
-- **Display / Hero:** System UI stack (-apple-system, sans-serif) — Weight 700, tight tracking, used for headline impact
-- **Body:** System UI stack (-apple-system, sans-serif) — Weight 400, 16px/1.6 line-height, max 72ch per line
-- **UI Labels / Captions:** System UI stack (-apple-system, sans-serif) — 0.875rem, weight 500, slight letter-spacing
-- **Monospace:** JetBrains Mono — Used for code, metadata, and technical values
-
-Scale:
+- UI Labels / Captions: System UI stack (-apple-system, sans-serif) — 0.875rem, weight 500, slight letter-spacing
 - Hero: clamp(2.5rem, 5vw, 4rem)
-- H1: 2.25rem
-- H2: 1.5rem
-- Body: 1rem / 1.6
-- Small: 0.875rem
-
-
-## Layout
-
-- **Grid:** CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
-- **Spacing rhythm:** Balanced. Base unit: 0.5rem (8px).
-- **Section vertical gaps:** clamp(4rem, 8vw, 8rem).
-- **Hero layout:** Split-screen (text left, visual right).
-- **Feature sections:** Zig-zag alternating text+image rows. No 3-equal-columns.
-- **Mobile collapse:** All multi-column layouts collapse below 768px. No horizontal overflow.
-- **z-index contract:** base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
-
-
-## Elevation & Depth
-
-Deal movement animations, metric updates, leaderboard ranking changes, gauge needle movements, status change highlights
-
-- **Physics:** Spring — stiffness 120, damping 20. Confident, weighted transitions.
-- **Entry animations:** Fade + translate-Y (16px → 0) over 480ms ease-out. Staggered cascades for lists: 100ms between items.
-- **Hover states:** Scale(1.03) + shadow lift over 200ms.
-- **Page transitions:** Fade + slide (300ms).
-- **Performance:** Only transform and opacity animated. No layout-triggering properties.
-
-
-## Shapes
-
-Base corner radius: 8px. See rounded tokens in front matter for the full scale.
-
-
-## Components
-
-- **Primary Button:** Subtly rounded (0.5rem) shape. Accent color fill. Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press. Font weight 600. No outer glows.
-- **Secondary / Ghost Button:** Outline variant. 1.5px border in muted color. Text in primary color. Hover: subtle background fill.
-- **Cards:** Subtly rounded (0.5rem) corners. Surface background. Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
-- **Inputs:** Label above input. 1px border stroke. Focus ring: 2px accent color offset 2px. Error text below in semantic red. No floating labels.
-- **Navigation:** Primary surface background. Active item: accent color indicator. Font weight 500 when active.
-- **Skeletons:** Shimmer animation matching component dimensions. No circular spinners.
-- **Empty States:** Icon-based composition with descriptive text and action button.
-
-
-## Do's and Don'ts
-
-- No emojis in UI — use icon system only (Lucide, Heroicons)
-- No pure black (#000000) — use off-black or charcoal variants
+- Entry animations: Fade + translate-Y (16px → 0) over 480ms ease-out. Staggered cascades for lists: 100ms between items.
+- Hover states: Scale(1.03) + shadow lift over 200ms.
+- Page transitions: Fade + slide (300ms).
+- Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press.
+- 1.5px border in muted color.
+- Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
 - No oversaturated accent colors (saturation cap: 80%)
-- No 3-column equal-width feature layouts — use zig-zag or asymmetric grid
-- No `h-screen` — use `min-h-[100dvh]`
-- No AI copywriting clichés: "Elevate", "Seamless", "Unleash", "Next-Gen"
-- No broken external image links — use picsum.photos or inline SVG
-- No generic lorem ipsum in demos
-
-- Do Pipeline stages shown
-- Do Deals draggable
-- Do Quotas visualized
-- Do Rankings updated
-- Do Territory clickable
-- Do CRM integration
-
-
-## Use Case
-
-Landing pages, Modern websites

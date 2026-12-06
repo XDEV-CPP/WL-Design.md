@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "MONOLITH — system status"
-description: "Data Visualization style with CSS Grid and Flexbox."
+description: "巨石·系统状态：，主色 #e9eaec，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#e9eaec"
   secondary: "#1c1e24"
@@ -25,36 +25,40 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 巨石·系统状态 · MONOLITH — system status
 
-MONOLITH — system status - Data Visualization style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #e9eaec |  |
+| secondary | #1c1e24 |  |
+| tertiary | #8a8f9a |  |
 
-- **Style:** Data Visualization
-- **Keywords:** monolith, status
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#e9eaec**
-- **#1c1e24**
-- **#8a8f9a**
-- **#e4f0e4**
-- **#2e7d32**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Backdrop Filter, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
@@ -62,7 +66,3 @@ MONOLITH — system status - Data Visualization style from the 2020s Contemporar
 - Gradients
 - 3D/Parallax
 - Hover Effects
-
-## Use Case
-
-Data Visualization apps, Landing pages, Experimental projects.

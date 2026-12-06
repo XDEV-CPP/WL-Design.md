@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "PRISM BREAK — an optics puzzle"
-description: "Interactive/Game style with Flexbox and Transitions."
+description: "棱镜折射·光学谜题：，主色 #0a0c12，标题字体 Courier New，卡片圆角 16px。"
 colors:
   primary: "#0a0c12"
   secondary: "#c8d2e0"
@@ -25,39 +25,39 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 棱镜折射·光学谜题 · PRISM BREAK — an optics puzzle
 
-PRISM BREAK — an optics puzzle - Interactive/Game style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0a0c12 |  |
+| secondary | #c8d2e0 |  |
+| tertiary | #1c2230 |  |
 
-- **Style:** Interactive/Game
-- **Keywords:** prism, light, puzzle
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Courier New
 
-- **#0a0c12**
-- **#c8d2e0**
-- **#1c2230**
-- **#e8eef8**
-- **#7a8aa0**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Transitions, Transforms, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Hover Effects
-
-## Use Case
-
-Interactive/Game apps, Landing pages, Experimental projects.

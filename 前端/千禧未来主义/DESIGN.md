@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Y2K Futurism"
-description: "Y2K Futurism visual system, translated from the Claude Artisan catalog for use in digital products. Glossy translucent 'blobjects' and chrome; Metallic silver, icy blues, hot pink accents"
+description: "千禧未来主义：浅色界面，画布 #dfe9f5，主色 #8ab6ff，正文色 #1b2a4a，标题字体 'Michroma', 'Orbitron', sans-serif，卡片圆角 999px。"
 colors:
   primary: "#8ab6ff"
   background: "#dfe9f5"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Y2K Futurism visual system, translated from the Claude Artisan catalog for use in digital products. Glossy translucent 'blobjects' and chrome; Metallic silver, icy blues, hot pink accents
+# 千禧未来主义 · Y2K Futurism
 
-- **Category:** retrofuturism
-- **Era:** 1995–2004
-- **Origin:** Turn-of-millennium optimistic tech aesthetic.
-- **Reference:** iMac G3; The Matrix marketing; early Windows XP era ads.
-- **Structural base:** grade modular responsiva
+## 颜色
 
-**Defining traits:**
-- Glossy translucent 'blobjects' and chrome
-- Metallic silver, icy blues, hot pink accents
-- Bubble/inflatable UI, lens flares, starbursts
-- Techno-optimism, iMac G3 / bubble tech
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #8ab6ff |  |
+| background | #dfe9f5 |  |
+| surface | #ffffff |  |
+| text | #1b2a4a |  |
+| accent | #c0f0ff |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #dfe9f5
-- **surface** — #ffffff
-- **text** — #1b2a4a
-- **text-muted** — #5a6b8c
-- **primary** — #8ab6ff
-- **accent** — #c0f0ff
-- **silver** — #c7d2df
-- **lilac** — #d6c7ff
-- **hotpink** — #ff8fd6
+字体族：'Michroma', 'Orbitron', sans-serif、'Michroma', 'Eurostile', 'Arial', sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Michroma', 'Orbitron', sans-serif
-- Body: 'Michroma', 'Eurostile', 'Arial', sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- grade modular responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Glossy translucent 'blobjects' and chrome; Metallic silver, icy blues, hot pink accents; Bubble/inflatable UI, lens flares, starbursts; Techno-optimism, iMac G3 / bubble tech; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 8px |  |
+| md | 18px |  |
+| lg | 999px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 8px, 18px, 999px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #8ab6ff | #000000 |  | 18px | 16px |  |  |
+| button-secondary | #c0f0ff | #000000 |  | 18px | 16px |  |  |
+| card | #ffffff | #000000 |  | 999px | 24px |  |  |
+| page | #dfe9f5 | #1b2a4a |  |  | 16px |  |  |

@@ -120,3 +120,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C08"
 ---
+
+## 速读
+
+- 资产：M077 桌面显示器（Desktop Monitor），类别 ELECTRONICS，用途 CONSUMER_PRO_DISPLAY，风格 PRODUCT_STUDIO_CAD
+- 几何：MANIFOLD_HARD_SURFACE，7400 三角面，4810 顶点，3 级 LOD
+- 材质：3 槽，主色 #22262A，贴图 2048×2048
+- 尺寸：0.62 × 0.42 × 0.18 m
+- 动画：2 段（STAND_TILT 0-30 帧 @30fps；POWER_ON 31-60 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `desktop_monitor`
+- 限制：≤9250 三角面，≤2048 贴图，≤3 材质槽

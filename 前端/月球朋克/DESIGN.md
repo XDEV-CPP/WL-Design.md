@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Lunarpunk"
-description: "Lunarpunk visual system, translated from the Claude Artisan catalog for use in digital products. Moonlit bioluminescence over deep indigo/black; Dark botanical and celestial motifs (moths, moonflowers, star charts)"
+description: "月球朋克：深色界面，画布 #0a0e1a，主色 #2dd4bf，正文色 #e8ecf7，标题字体 'Cormorant Garamond', 'Spectral', serif，卡片圆角 28px。"
 colors:
   primary: "#2dd4bf"
   background: "#0a0e1a"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Lunarpunk visual system, translated from the Claude Artisan catalog for use in digital products. Moonlit bioluminescence over deep indigo/black; Dark botanical and celestial motifs (moths, moonflowers, star charts)
+# 月球朋克 · Lunarpunk
 
-- **Category:** retrofuturism
-- **Era:** 2020s–present
-- **Origin:** Emerged online ~2020s as the nocturnal, mystical counterpart to solarpunk within eco-futurist communities.
-- **Reference:** Lunarpunk art communities on Tumblr/DeviantArt; 'nocturnal eco-futurism' zine covers.
-- **Structural base:** shell de aplicação com navegação e cartões
+## 颜色
 
-**Defining traits:**
-- Moonlit bioluminescence over deep indigo/black
-- Dark botanical and celestial motifs (moths, moonflowers, star charts)
-- Appropriate-tech-at-night: solar batteries, glow-lanterns, quiet machinery
-- Soft glowing edges instead of hard neon; mystical over corporate
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #2dd4bf |  |
+| background | #0a0e1a |  |
+| surface | #12182b |  |
+| text | #e8ecf7 |  |
+| accent | #a78bfa |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #0a0e1a
-- **surface** — #12182b
-- **surface-2** — #1a2340
-- **text** — #e8ecf7
-- **text-muted** — #9aa4c4
-- **primary** — #2dd4bf
-- **accent** — #a78bfa
-- **moonsilver** — #c7d2e0
-- **nightbloom** — #5b4b8a
+字体族：'Cormorant Garamond', 'Spectral', serif、'Spectral', 'Cormorant Garamond', system-ui, serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Cormorant Garamond', 'Spectral', serif
-- Body: 'Spectral', 'Cormorant Garamond', system-ui, serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- shell de aplicação com navegação e cartões
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Moonlit bioluminescence over deep indigo/black; Dark botanical and celestial motifs (moths, moonflowers, star charts); Appropriate-tech-at-night: solar batteries, glow-lanterns, quiet machinery; Soft glowing edges instead of hard neon; mystical over corporate; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 8px |  |
+| md | 16px |  |
+| lg | 28px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 8px, 16px, 28px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #2dd4bf | #000000 |  | 16px | 16px |  |  |
+| button-secondary | #a78bfa | #000000 |  | 16px | 16px |  |  |
+| card | #12182b | #FFFFFF |  | 28px | 24px |  |  |
+| page | #0a0e1a | #e8ecf7 |  |  | 16px |  |  |

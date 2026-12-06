@@ -109,3 +109,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C10"
 ---
+
+## 速读
+
+- 资产：M091 火焰片（Fire Sprite），类别 VFX_SCENE，用途 VFX_COMBUSTION_SPRITE，风格 ADDITIVE_VFX
+- 几何：CARD_BILLBOARD_VOLUME，120 三角面，78 顶点，1 级 LOD
+- 材质：2 槽，主色 #FF8A2B，贴图 512×512
+- 尺寸：0.8 × 1.4 × 0.05 m
+- 动画：2 段（BURN_LOOP 0-60 帧 @60fps；IGNITE_ONCE 61-90 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `fire_sprite`
+- 限制：≤150 三角面，≤512 贴图，≤2 材质槽

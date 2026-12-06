@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "LUMEN CAVERNS — an explorable crystal cave"
-description: "Glassmorphism style with Flexbox and Backdrop Filter."
+description: "流光水晶洞：，主色 #07090e，标题字体 Gill Sans，卡片圆角 16px。"
 colors:
   primary: "#07090e"
   secondary: "#0d1119"
@@ -25,42 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 流光水晶洞 · LUMEN CAVERNS — an explorable crystal cave
 
-LUMEN CAVERNS — an explorable crystal cave - Glassmorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #07090e |  |
+| secondary | #0d1119 |  |
+| tertiary | #151b26 |  |
 
-- **Style:** Glassmorphism
-- **Keywords:** crystal, cave
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Gill Sans
 
-- **#07090e**
-- **#0d1119**
-- **#151b26**
-- **#3fd8e8**
-- **#9a6cf0**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Gill Sans**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Glassmorphism apps, Landing pages, Experimental projects.

@@ -117,3 +117,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C09"
 ---
+
+## 速读
+
+- 资产：M085 立方体网格（Cube Grid），类别 UI_ABSTRACT，用途 UI_DATA_VISUALIZATION，风格 FLAT_UNLIT_UI
+- 几何：CLEAN_MANIFOLD_LOW_POLY，1200 三角面，780 顶点，2 级 LOD
+- 材质：3 槽，主色 #4A6FA5，贴图 512×512
+- 尺寸：0.4 × 0.3 × 0.3 m
+- 动画：2 段（SORT_LOOP 0-120 帧 @60fps；FOCUS_ONCE 121-150 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `cube_grid`
+- 限制：≤1500 三角面，≤512 贴图，≤3 材质槽

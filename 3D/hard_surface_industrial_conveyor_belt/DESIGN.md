@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C07"
 ---
+
+## 速读
+
+- 资产：M065 传送带（Conveyor Belt），类别 INDUSTRIAL，用途 FACTORY_CONVEYOR，风格 HARD_SURFACE_INDUSTRIAL
+- 几何：MANIFOLD_HARD_SURFACE，7600 三角面，4940 顶点，3 级 LOD
+- 材质：3 槽，主色 #22262A，贴图 2048×2048
+- 尺寸：6 × 0.9 × 1.2 m
+- 动画：2 段（BELT_RUN 0-90 帧 @30fps；JAM_STOP 91-110 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `conveyor_belt`
+- 限制：≤9500 三角面，≤2048 贴图，≤3 材质槽

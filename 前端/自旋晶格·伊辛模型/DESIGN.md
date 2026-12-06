@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "SPIN LATTICE — an Ising playground"
-description: "Creative/Experimental style with CSS Grid and Flexbox."
+description: "自旋晶格·伊辛模型：，主色 #EDE7D9，标题字体 ui-monospace，卡片圆角 16px。"
 colors:
   primary: "#EDE7D9"
   secondary: "#E3DCC9"
@@ -25,39 +25,39 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 自旋晶格·伊辛模型 · SPIN LATTICE — an Ising playground
 
-SPIN LATTICE — an Ising playground - Creative/Experimental style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #EDE7D9 |  |
+| secondary | #E3DCC9 |  |
+| tertiary | #16130D |  |
 
-- **Style:** Creative/Experimental
-- **Keywords:** quantum, dot, lattice
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：ui-monospace
 
-- **#EDE7D9**
-- **#E3DCC9**
-- **#16130D**
-- **#E0491F**
-- **#c9c0a9**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **ui-monospace**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Transitions, Transforms, Gradients, Box Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Gradients
-
-## Use Case
-
-Creative/Experimental apps, Landing pages, Experimental projects.

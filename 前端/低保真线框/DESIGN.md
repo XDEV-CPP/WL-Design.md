@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Lo-fi Wireframe"
-description: "Lo-fi Wireframe visual system, translated from the Claude Artisan catalog for use in digital products. Grey boxes, placeholder lines, X'd images; Hand-drawn or Balsamiq sketch strokes"
+description: "低保真线框：浅色界面，画布 #fafafa，主色 #6b6b6b，正文色 #333333，标题字体 'Helvetica Neue', Arial, sans-serif，卡片圆角 4px。"
 colors:
   primary: "#6b6b6b"
   background: "#fafafa"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Lo-fi Wireframe visual system, translated from the Claude Artisan catalog for use in digital products. Grey boxes, placeholder lines, X'd images; Hand-drawn or Balsamiq sketch strokes
+# 低保真线框 · Lo-fi Wireframe
 
-- **Category:** texture
-- **Era:** 2015–present
-- **Origin:** Wireframe/mockup look used as a finished style.
-- **Reference:** Balsamiq mockups; 'in progress' brand sites.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Grey boxes, placeholder lines, X'd images
-- Hand-drawn or Balsamiq sketch strokes
-- Deliberately unfinished honesty
-- Neutral, structural, playful
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #6b6b6b |  |
+| background | #fafafa |  |
+| surface | #ffffff |  |
+| text | #333333 |  |
+| accent | #ff5a36 |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #fafafa
-- **surface** — #ffffff
-- **surface-strong** — #f0f0f0
-- **border** — #9a9a9a
-- **text** — #333333
-- **text-muted** — #7a7a7a
-- **primary** — #6b6b6b
-- **accent** — #ff5a36
-- **placeholder** — #cfcfcf
+字体族：'Helvetica Neue', Arial, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Helvetica Neue', Arial, sans-serif
-- Body: 'Helvetica Neue', Arial, sans-serif
-- Mono: 'Courier New', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Grey boxes, placeholder lines, X'd images; Hand-drawn or Balsamiq sketch strokes; Deliberately unfinished honesty; Neutral, structural, playful; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 3px |  |
+| lg | 4px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 3px, 4px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #6b6b6b | #FFFFFF |  | 3px | 16px |  |  |
+| button-secondary | #ff5a36 | #000000 |  | 3px | 16px |  |  |
+| card | #ffffff | #000000 |  | 4px | 24px |  |  |
+| page | #fafafa | #333333 |  |  | 16px |  |  |

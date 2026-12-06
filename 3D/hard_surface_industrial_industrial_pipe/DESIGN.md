@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C07"
 ---
+
+## 速读
+
+- 资产：M063 工业管道（Industrial Pipe），类别 INDUSTRIAL，用途 PLANT_PROCESS_PIPING，风格 HARD_SURFACE_INDUSTRIAL
+- 几何：MANIFOLD_HARD_SURFACE，4200 三角面，2730 顶点，3 级 LOD
+- 材质：3 槽，主色 #9AA0A4，贴图 2048×2048
+- 尺寸：0.45 × 4 × 0.45 m
+- 动画：2 段（FLOW_PULSE 0-90 帧 @30fps；VALVE_TURN 91-120 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `industrial_pipe`
+- 限制：≤5250 三角面，≤2048 贴图，≤3 材质槽

@@ -137,3 +137,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C05"
 ---
+
+## 速读
+
+- 资产：M046 自行车（Bicycle），类别 VEHICLE，用途 URBAN_MOBILITY_BICYCLE，风格 REALISTIC_PBR
+- 几何：TUBULAR_FRAME，5200 三角面，3380 顶点，3 级 LOD
+- 材质：4 槽，主色 #2F7DF4，贴图 2048×2048
+- 尺寸：0.65 × 1.05 × 1.75 m
+- 动画：3 段（PEDAL_LOOP 0-60 帧 @30fps；STEER_LOOP 61-90 帧 @30fps；BRAKE_ONCE 91-110 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `bicycle`
+- 限制：≤6500 三角面，≤2048 贴图，≤4 材质槽

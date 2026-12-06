@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "LUMEN SANCTUM — generative stained glass"
-description: "Glassmorphism style with Flexbox and Blend Modes."
+description: "生成式彩绘玻璃：，主色 #14121a，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#14121a"
   secondary: "#d8d0c0"
@@ -25,40 +25,39 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 生成式彩绘玻璃 · LUMEN SANCTUM — generative stained glass
 
-LUMEN SANCTUM — generative stained glass - Glassmorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #14121a |  |
+| secondary | #d8d0c0 |  |
+| tertiary | #e8d8b0 |  |
 
-- **Style:** Glassmorphism
-- **Keywords:** stained, glass, cathedral
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#14121a**
-- **#d8d0c0**
-- **#e8d8b0**
-- **#7a7060**
-- **#3a3630**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Blend Modes, CSS Filters, Keyframe Animations, Transitions, Transforms, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Hover Effects
-
-## Use Case
-
-Glassmorphism apps, Landing pages, Experimental projects.

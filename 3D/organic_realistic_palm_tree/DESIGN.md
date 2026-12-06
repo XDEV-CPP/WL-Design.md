@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C06"
 ---
+
+## 速读
+
+- 资产：M059 棕榈树（Palm Tree），类别 NATURE，用途 ENVIRONMENT_TROPICAL_PALM，风格 ORGANIC_REALISTIC
+- 几何：TRIANGULATED_ORGANIC，5400 三角面，3510 顶点，3 级 LOD
+- 材质：3 槽，主色 #7A6244，贴图 1024×1024
+- 尺寸：4.2 × 8.5 × 4.2 m
+- 动画：2 段（FROND_SWAY 0-90 帧 @30fps；FRUIT_DROP 91-120 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `palm_tree`
+- 限制：≤6750 三角面，≤1024 贴图，≤3 材质槽

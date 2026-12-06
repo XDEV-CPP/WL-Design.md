@@ -109,3 +109,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C06"
 ---
+
+## 速读
+
+- 资产：M057 云层体（Cloud Volume），类别 NATURE，用途 ATMOSPHERE_VOLUMETRIC_CLOUD，风格 ORGANIC_REALISTIC
+- 几何：CARD_BILLBOARD_VOLUME，900 三角面，585 顶点，1 级 LOD
+- 材质：2 槽，主色 #F2F4F6，贴图 1024×1024
+- 尺寸：30 × 8 × 20 m
+- 动画：2 段（DRIFT_LOOP 0-150 帧 @30fps；DISSIPATE_ONCE 151-200 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `cloud_volume`
+- 限制：≤1125 三角面，≤1024 贴图，≤2 材质槽

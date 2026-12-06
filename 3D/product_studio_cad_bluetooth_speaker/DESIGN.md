@@ -120,3 +120,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C08"
 ---
+
+## 速读
+
+- 资产：M079 蓝牙音箱（Bluetooth Speaker），类别 ELECTRONICS，用途 CONSUMER_AUDIO_SPEAKER，风格 PRODUCT_STUDIO_CAD
+- 几何：MANIFOLD_HARD_SURFACE，5200 三角面，3380 顶点，3 级 LOD
+- 材质：3 槽，主色 #5A6066，贴图 2048×2048
+- 尺寸：0.2 × 0.08 × 0.08 m
+- 动画：2 段（BASS_PULSE 0-60 帧 @30fps；PAIR_BLINK 61-100 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `bluetooth_speaker`
+- 限制：≤6500 三角面，≤2048 贴图，≤3 材质槽

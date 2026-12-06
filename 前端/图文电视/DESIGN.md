@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Teletext"
-description: "Teletext visual system, translated from the Claude Artisan catalog for use in digital products. Extremely low-res blocky mosaic character graphics; Strict 7-color palette (black + red/green/yellow/blue/magenta/cyan/white), no gradients"
+description: "图文电视：深色界面，画布 #000000，主色 #00ff00，正文色 #ffffff，标题字体 'Bedstead', 'Courier New', monospace，卡片圆角 0px。"
 colors:
   primary: "#00ff00"
   background: "#000000"
@@ -56,65 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "24px"
 ---
-## Overview
 
-Teletext visual system, translated from the Claude Artisan catalog for use in digital products. Extremely low-res blocky mosaic character graphics; Strict 7-color palette (black + red/green/yellow/blue/magenta/cyan/white), no gradients
+# 图文电视 · Teletext
 
-- **Category:** niche
-- **Era:** 1970s–90s
-- **Origin:** Broadcast teletext services - BBC Ceefax and ITV Oracle in the UK (1974 onward), French videotex - decoded by dedicated receiver chips through the 1990s.
-- **Reference:** BBC Ceefax; ITV Oracle; French Minitel terminal screens; teletext subtitle overlays.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Extremely low-res blocky mosaic character graphics
-- Strict 7-color palette (black + red/green/yellow/blue/magenta/cyan/white), no gradients
-- Monospaced blocky type only, no anti-aliasing
-- Page-number navigation motif
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #00ff00 |  |
+| background | #000000 |  |
+| surface | #000000 |  |
+| text | #ffffff |  |
+| accent | #00ff00 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #000000
-- **surface** — #000000
-- **surface-2** — #1a1a1a
-- **text** — #ffffff
-- **text-muted** — #00ff00
-- **primary** — #00ff00
-- **red** — #ff0000
-- **yellow** — #ffff00
-- **blue** — #0000ff
-- **magenta** — #ff00ff
-- **cyan** — #00ffff
-- **white** — #ffffff
+字体族：'Bedstead', 'Courier New', monospace
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Bedstead', 'Courier New', monospace
-- Body: 'Bedstead', 'Courier New', monospace
-- Mono: 'Bedstead', 'Courier New', monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：16px / 24px / 40px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Extremely low-res blocky mosaic character graphics; Strict 7-color palette (black + red/green/yellow/blue/magenta/cyan/white), no gradients; Monospaced blocky type only, no anti-aliasing; Page-number navigation motif; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 0px |  |
+| md | 0px |  |
+| lg | 0px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 0px, 0px, 0px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #00ff00 | #000000 |  | 0px | 24px |  |  |
+| button-secondary | #00ff00 | #000000 |  | 0px | 24px |  |  |
+| card | #000000 | #FFFFFF |  | 0px | 32px |  |  |
+| page | #000000 | #ffffff |  |  | 24px |  |  |

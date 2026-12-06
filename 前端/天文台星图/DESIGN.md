@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "THE OBSERVATORY"
-description: "Space/Cosmic style with Flexbox and Backdrop Filter."
+description: "天文台星图：，主色 #020308，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#020308"
   secondary: "#c9d2e8"
@@ -25,44 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 天文台星图 · THE OBSERVATORY
 
-THE OBSERVATORY - Space/Cosmic style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #020308 |  |
+| secondary | #c9d2e8 |  |
+| tertiary | #ff6a5a |  |
 
-- **Style:** Space/Cosmic
-- **Keywords:** observatory, star, chart
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#020308**
-- **#c9d2e8**
-- **#ff6a5a**
-- **#c95a4e**
-- **#0a0d18**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Space/Cosmic apps, Landing pages, Experimental projects.

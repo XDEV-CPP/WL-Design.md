@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "MOBILE — a balance study"
-description: "Glassmorphism style with Flexbox and Backdrop Filter."
+description: "动态平衡·考尔德吊饰：，主色 #f2f0ec，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#f2f0ec"
   secondary: "#1c1e24"
@@ -25,42 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 动态平衡·考尔德吊饰 · MOBILE — a balance study
 
-MOBILE — a balance study - Glassmorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #f2f0ec |  |
+| secondary | #1c1e24 |  |
+| tertiary | #faf9f6 |  |
 
-- **Style:** Glassmorphism
-- **Keywords:** calder, mobile, balance
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#f2f0ec**
-- **#1c1e24**
-- **#faf9f6**
-- **#eceae4**
-- **#2a2d36**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Gradients, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Glassmorphism apps, Landing pages, Experimental projects.

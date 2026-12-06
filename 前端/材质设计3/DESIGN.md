@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Material Design 3 / Material You"
-description: "Material Design 3 / Material You visual system, translated from the Claude Artisan catalog for use in digital products. Dynamic color extracted from user wallpaper (tonal palettes); Larger rounded shapes, shape-morphing tokens"
+description: "材质设计3：浅色界面，画布 #fef7ff，主色 #6750a4，正文色 #1d1b20，标题字体 'Roboto Flex', 'Roboto', system-ui, sans-serif，卡片圆角 16px。"
 colors:
   primary: "#6750a4"
   background: "#fef7ff"
@@ -56,65 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Material Design 3 / Material You visual system, translated from the Claude Artisan catalog for use in digital products. Dynamic color extracted from user wallpaper (tonal palettes); Larger rounded shapes, shape-morphing tokens
+# 材质设计3 · Material Design 3 / Material You
 
-- **Category:** flat-platform
-- **Era:** 2021–present
-- **Origin:** Google; Material You (2021), Material 3 Expressive (Google I/O 2025).
-- **Reference:** Android 12+; Google apps; Wear OS 5.
-- **Structural base:** shell de aplicação com navegação e cartões
+## 颜色
 
-**Defining traits:**
-- Dynamic color extracted from user wallpaper (tonal palettes)
-- Larger rounded shapes, shape-morphing tokens
-- Expressive spring-physics motion
-- Design tokens as single source of truth; updated components
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #6750a4 |  |
+| background | #fef7ff |  |
+| surface | #fef7ff |  |
+| text | #1d1b20 |  |
+| accent | #6750a4 |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #fef7ff
-- **surface** — #fef7ff
-- **surface-container** — #f3edf7
-- **surface-variant** — #e7e0ec
-- **text** — #1d1b20
-- **text-muted** — #49454f
-- **primary** — #6750a4
-- **on-primary** — #ffffff
-- **secondary** — #625b71
-- **tertiary** — #7d5260
-- **outline** — #79747e
-- **error** — #b3261e
+字体族：'Roboto Flex', 'Roboto', system-ui, sans-serif、'Roboto', 'Roboto Flex', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Roboto Flex', 'Roboto', system-ui, sans-serif
-- Body: 'Roboto', 'Roboto Flex', system-ui, sans-serif
-- Mono: 'Roboto Mono', monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- shell de aplicação com navegação e cartões
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Dynamic color extracted from user wallpaper (tonal palettes); Larger rounded shapes, shape-morphing tokens; Expressive spring-physics motion; Design tokens as single source of truth; updated components; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 8px |  |
+| md | 12px |  |
+| lg | 16px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 8px, 12px, 16px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #6750a4 | #FFFFFF |  | 12px | 16px |  |  |
+| button-secondary | #6750a4 | #FFFFFF |  | 12px | 16px |  |  |
+| card | #fef7ff | #000000 |  | 16px | 24px |  |  |
+| page | #fef7ff | #1d1b20 |  |  | 16px |  |  |

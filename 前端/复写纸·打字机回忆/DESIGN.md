@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "CARBON — a typewriter memoir"
-description: "Brutalism style with CSS Grid and Flexbox."
+description: "复写纸·打字机回忆：，主色 #efe8d8，标题字体 Courier New，卡片圆角 16px。"
 colors:
   primary: "#efe8d8"
   secondary: "#f6f0e2"
@@ -25,43 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 复写纸·打字机回忆 · CARBON — a typewriter memoir
 
-CARBON — a typewriter memoir - Brutalism style from the 2010s Web Brutalism era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #efe8d8 |  |
+| secondary | #f6f0e2 |  |
+| tertiary | #e4dbc6 |  |
 
-- **Style:** Brutalism
-- **Keywords:** typewriter, memoir
-- **Era:** 2010s Web Brutalism
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Courier New
 
-- **#efe8d8**
-- **#f6f0e2**
-- **#e4dbc6**
-- **#2e2a26**
-- **#b2452e**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Blend Modes, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Glow
 - Neumorphism
 - Gradients
 - Hover Effects
 - Noise/Grain
-
-## Use Case
-
-Brutalism apps, Landing pages, Experimental projects.

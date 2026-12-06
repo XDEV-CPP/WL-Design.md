@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "SALT & EMBER — braised short ribs"
-description: "Editorial style with CSS Grid and Flexbox."
+description: "盐与火·炖牛肋食谱：，主色 #1c1712，标题字体 ui-monospace，卡片圆角 16px。"
 colors:
   primary: "#1c1712"
   secondary: "#26201a"
@@ -25,43 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 盐与火·炖牛肋食谱 · SALT & EMBER — braised short ribs
 
-SALT & EMBER — braised short ribs - Editorial style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #1c1712 |  |
+| secondary | #26201a |  |
+| tertiary | #f2e8d8 |  |
 
-- **Style:** Editorial
-- **Keywords:** editorial, recipe, scroll
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：ui-monospace
 
-- **#1c1712**
-- **#26201a**
-- **#f2e8d8**
-- **#e6d9c3**
-- **#d9622b**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **ui-monospace**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Gradients, Box Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Editorial apps, Landing pages, Experimental projects.

@@ -120,3 +120,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C07"
 ---
+
+## 速读
+
+- 资产：M062 齿轮组（Gear Assembly），类别 INDUSTRIAL，用途 MECHANISM_GEAR_TRAIN，风格 HARD_SURFACE_INDUSTRIAL
+- 几何：MANIFOLD_HARD_SURFACE，8800 三角面，5720 顶点，3 级 LOD
+- 材质：3 槽，主色 #8A8E92，贴图 2048×2048
+- 尺寸：0.9 × 0.9 × 0.35 m
+- 动画：2 段（MESH_ROTATION 0-120 帧 @30fps；REVERSE_ONCE 121-150 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `gear_assembly`
+- 限制：≤11000 三角面，≤2048 贴图，≤3 材质槽

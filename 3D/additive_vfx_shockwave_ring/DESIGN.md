@@ -98,3 +98,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C10"
 ---
+
+## 速读
+
+- 资产：M095 冲击波环（Shockwave Ring），类别 VFX_SCENE，用途 VFX_EXPLOSION_SHOCKWAVE，风格 ADDITIVE_VFX
+- 几何：CARD_BILLBOARD_VOLUME，200 三角面，130 顶点，1 级 LOD
+- 材质：2 槽，主色 #FF6A2B，贴图 512×512
+- 尺寸：3 × 0.2 × 3 m
+- 动画：1 段（EXPAND_ONCE 0-40 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `shockwave_ring`
+- 限制：≤250 三角面，≤512 贴图，≤2 材质槽

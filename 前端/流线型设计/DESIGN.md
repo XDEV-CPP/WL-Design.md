@@ -1,7 +1,7 @@
 ---
 version: 1.0
 name: 流线型设计-design-analysis
-description: "建筑结构语境下的 流线型设计：以圆润流线、水平线条和金属质感表现速度与乐观，形式服从空气动力。以主色 #B08D3F、辅色 #1F5C4A 与 Poiret One 建立界面骨架。"
+description: "流线型设计：浅色界面，画布 #F2EAD7，主色 #B08D3F，正文色 #141414，标题字体 Poiret One, Futura, Noto Sans SC, PingFang SC, sans-serif，卡片圆角 20px。"
 
 colors:
   primary: "#B08D3F"
@@ -211,118 +211,57 @@ components:
     padding: "20px 28px"
 ---
 
-## Overview
+# 流线型设计 · 流线型设计-design-analysis
 
-流线型设计 让结构成为形式：梁、柱、板、壳、网格与光线决定空间，也决定界面。以圆润流线、水平线条和金属质感表现速度与乐观，形式服从空气动力。
+**定位**：混凝土/石材/玻璃色；严格模块与结构线；巨型标题与工程图
 
-数字界面通过混凝土/石材/玻璃色、严格模块、巨型标题、工程图和结构线来实现；它强调尺度、节点与材料的真实。
+## 颜色
 
-**Key Characteristics:**
-- 混凝土/石材/玻璃色
-- 严格模块与结构线
-- 巨型标题与工程图
-- 真实材料与节点
-- 光影与尺度感
-- 少装饰、重结构
-- 代表色：主色 `{colors.primary}`（#B08D3F），辅色 `{colors.secondary}`（#1F5C4A）。
-- 标题使用 `{typography.display}`，正文使用 `{typography.body}`。
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #B08D3F | #B08D3F 是结构材料色或信号色，#1F5C4A… |
+| secondary | #1F5C4A | 用于次级结构、强调条与对比块面，保持与主色同一温度体系；只作图形层，不承载正文 |
+| on-primary | #000000 | 用于主色底上的文字与图标；对比度 6.73:1，满足 WCAG 正文 4.5:1 阈值 |
+| canvas | #F2EAD7 | #F2EAD7 是混凝土/纸色，#FBF7ED… |
+| surface | #FBF7ED | 抬起一层的卡片、面板与输入框底色；与 canvas 保持 1.12:1 的视觉分层 |
+| hairline | #8B867C | 分隔线、边框与结构线；与 surface 对比度 3.38:1，满足 3:1 非文本边界要求 |
+| ink | #141414 | #141414 是主文字，#504D48 是注释，#6D6A63… |
+| muted | #504D48 | 次级说明、注释与导航非当前项；与 canvas 对比度 7.02:1 |
+| faint | #6D6A63 | 占位、元数据与不可用状态；与 surface 对比度 5.04:1 |
+| black | #080808 | 最深色，用于页脚、深色区块或焦墨式文字 |
 
-## Colors
+## 字体
 
-本页为示意性风格分析：色值与字体由公开风格特征重建，不引用具体作品、品牌规范或外部来源。
+字体族：Poiret One, Futura, Noto Sans SC, PingFang SC, sans-serif、Futura, Century Gothic, Noto Sans SC, PingFang SC, sans-serif
 
-### Brand & Accent
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| display | 76px | 400 | 1.05 | 0.14em | 首屏/封面标题 |
+| heading | 47px | 500 | 1.12 | 0.14em | 章节标题 |
+| title | 30px | 500 | 1.22 | 0.01em | 卡片/区块标题 |
+| body | 16px | 400 | 1.7 | 0.01em | 正文段落 |
+| ui | 14px | 600 | 1.2 | 0.08em | 按钮、导航与标签 |
+| caption | 12px | 400 | 1.45 | 0.04em | 注释、图注与元数据 |
 
-- **主色** (`{colors.primary}` — #B08D3F): `{colors.primary}` 是结构材料色或信号色，`{colors.secondary}` 是阴影/玻璃色；强调色用于节点、尺寸和关键操作。
-- **辅色** (`{colors.secondary}` — #1F5C4A): 用于次级结构、强调条与对比块面，保持与主色同一温度体系；只作图形层，不承载正文。
-- **反差文字** (`{colors.on-primary}` — #000000): 用于主色底上的文字与图标；对比度 6.73:1，满足 WCAG 正文 4.5:1 阈值。
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-### Surface
+## 间距与布局
 
-- **canvas** (`{colors.canvas}` — #F2EAD7): `{colors.canvas}` 是混凝土/纸色，`{colors.surface}` 是玻璃/面板；`{colors.hairline}` 是结构线，`{colors.black}` 是阴影/钢。
-- **surface** (`{colors.surface}` — #FBF7ED): 抬起一层的卡片、面板与输入框底色；与 canvas 保持 1.12:1 的视觉分层。
-- **hairline** (`{colors.hairline}` — #8B867C): 分隔线、边框与结构线；与 surface 对比度 3.38:1，满足 3:1 非文本边界要求。
-- **black** (`{colors.black}` — #080808): 最深色，用于页脚、深色区块或焦墨式文字。
+间距阶梯：4px / 8px / 14px / 20px / 28px / 40px / 56px / 80px
 
-### Text
+## 圆角
 
-- **ink** (`{colors.ink}` — #141414): `{colors.ink}` 是主文字，`{colors.muted}` 是注释，`{colors.faint}` 是工程标注。文字像图纸标签，精确。 与 canvas 对比度 15.37:1。
-- **muted** (`{colors.muted}` — #504D48): 次级说明、注释与导航非当前项；与 canvas 对比度 7.02:1。
-- **faint** (`{colors.faint}` — #6D6A63): 占位、元数据与不可用状态；与 surface 对比度 5.04:1。
-- **对比度说明**: WCAG 1.4.11 的 3:1 用于控件边界与状态指示；surface/canvas 的装饰性底色分层通过 3:1 的 hairline 边界表达，而不是把卡片底压成中灰。
+| token | 值 | 用途 |
+| --- | --- | --- |
+| xs | 6px | 小标签 |
+| sm | 10px | 按钮 |
+| md | 14px | 输入框 |
+| lg | 20px | 面板 |
+| xl | 28px | 大面板 |
+| card | 24px | 标准卡片 |
+| full | 9999px | 圆形图标按钮 |
 
-## Typography
-
-### Font Family
-
-- **Display**: `Poiret One, Futura, Noto Sans SC, PingFang SC, sans-serif`
-- **Body / UI**: `Futura, Century Gothic, Noto Sans SC, PingFang SC, sans-serif`
-- **OpenType features**: 数字使用表格数字或等宽数字；小号全大写标签启用字距展开。
-
-### Hierarchy
-
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
-|---|---|---|---|---|---|
-| {typography.display} | 76px | 400 | 1.05 | 0.14em | 首屏/封面标题 |
-| {typography.heading} | 47px | 500 | 1.12 | 0.14em | 章节标题 |
-| {typography.title} | 30px | 500 | 1.22 | 0.01em | 卡片/区块标题 |
-| {typography.body} | 16px | 400 | 1.7 | 0.01em | 正文段落 |
-| {typography.ui} | 14px | 600 | 1.2 | 0.08em | 按钮、导航与标签 |
-| {typography.caption} | 12px | 400 | 1.45 | 0.04em | 注释、图注与元数据 |
-
-### Principles
-
-- 标题可以超大、超紧或全大写。
-- 正文 16–17px，行高 1.6–1.7。
-- 使用等宽字体标注尺寸。
-- 全大写标签拉开字距。
-- 强调用结构和位置，不用装饰。
-
-### Note on Font Substitutes
-
-展示字体首选 `Poiret One`，回退链为 `Futura, Noto Sans SC, PingFang SC, sans-serif`；正文/UI 首选 `Futura`，回退链为 `Century Gothic, Noto Sans SC, PingFang SC, sans-serif`。回退链已内置中文兜底（Noto Serif SC / Noto Sans SC / PingFang SC 等），无需再手动追加。若首选字体缺失，按 CSS font-family 顺序依次替换；替换时保持字距、字重与行高关系不变，避免只换字体而破坏节奏。展示行高下限为 1.05，防止中文大字被裁切。
-
-## Layout
-
-### Spacing System
-
-Spacing base: 2px（由八个 spacing token 的最大公约数推导；不使用家族级固定基准）。
-Tokens (front matter): `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 14px · `{spacing.md}` 20px · `{spacing.lg}` 28px · `{spacing.xl}` 40px · `{spacing.xxl}` 56px · `{spacing.xxxl}` 80px.
-
-模块间距 16/24/32px，章节 80–128px；以本风格的 token 刻度为准。
-
-### Grid & Container
-
-12 栏或结构柱网，最大宽度 1280–1600px；允许全出血和巨型模块。
-
-### Whitespace Philosophy
-
-留白是空间，不是空白；它必须与结构线、模块和光线对齐。
-
-### Responsive Strategy
-
-#### Breakpoints
-
-| Name | Width | Key Changes |
-|---|---|---|
-| Mobile | < 640px | 单列，标题 40–52px，结构线简化 |
-| Tablet | 640–1023px | 双栏模块，图像跨栏 |
-| Laptop | 1024–1439px | 完整柱网与节点 |
-| Desktop | ≥ 1440px | 内容锁定 1600px |
-
-#### Touch Targets
-
-触摸目标 44px；移动端主要操作 48px。 组件层以 `minHeight` / `minWidth` = 48px 明确落地，导航链接与图标按钮不再只靠内边距撑高。
-
-#### Collapsing Strategy
-
-先折叠次要模块，再减少柱网，最后单列；导航收为结构菜单。
-
-#### Image Behavior
-
-建筑摄影、模型、工程图、材料节点；强调尺度、光线和真实材质。
-
-## Elevation & Depth
+## 阴影与层级
 
 | Level | Treatment | Use |
 |---|---|---|
@@ -330,119 +269,65 @@ Tokens (front matter): `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm
 | 1 | 浅阴影 + 材料边 | 面板、卡片 |
 | Floating | 深阴影 + 玻璃模糊 | 模态、悬浮面板 |
 
-**Shadow philosophy.** 阴影的目标不是“浮起来”，而是说明层级关系。图纸、背景保持平面 + 结构线；只有模态、悬浮面板才使用深阴影 + 玻璃模糊。投影颜色由 `{colors.ink}` 调配透明度，而不是纯黑，避免在 `{colors.canvas}` 上显脏。
+## 组件
 
-### Decorative Depth
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #B08D3F | #000000 | 14px | 9999px | 14px 28px |  |  |
+| button-secondary | #FBF7ED | #141414 | 14px | 9999px | 14px 28px |  |  |
+| button-ghost | transparent | #141414 | 14px | 9999px | 14px 28px |  |  |
+| icon-button | #FBF7ED | #141414 |  | 9999px |  |  |  |
+| nav-bar | #F2EAD7 | #141414 | 14px |  | 0 40px |  |  |
+| nav-link | transparent | #504D48 | 14px |  | 8px 14px |  |  |
+| section-header | #F2EAD7 | #141414 | 47px |  | 20px 0 |  |  |
+| accent-strip | #1F5C4A |  |  | 9999px | 4px |  |  |
+| input-field | #FBF7ED | #141414 | 16px | 14px | 14px 20px |  |  |
+| badge | #B08D3F | #000000 | 12px | 9999px | 4px 8px |  |  |
+| tag | #FBF7ED | #504D48 | 12px | 10px | 4px 8px |  |  |
+| card-base | #FBF7ED | #141414 | 16px | 24px | 28px |  |  |
+| card-feature | #F2EAD7 | #141414 | 30px | 24px | 40px |  |  |
+| hero-panel | #F2EAD7 | #141414 | 76px | 20px | 80px 56px |  |  |
+| footer | #080808 | #F2EAD7 | 12px |  | 80px 40px |  |  |
+| divider | #8B867C |  |  |  | 1px |  |  |
+| ex-hero-stage | #F2EAD7 | #141414 |  | 20px | 56px |  |  |
+| ex-gallery-card | #FBF7ED | #141414 |  | 24px | 28px |  |  |
+| ex-editorial-spread | #F2EAD7 | #141414 |  | 14px | 40px |  |  |
+| ex-control-strip | #FBF7ED | #141414 |  | 9999px | 20px 28px |  |  |
 
-装饰是结构线、节点、尺寸标注和材料接缝；不要用无意义的曲线。
+## 必须
 
-## Shapes
+- 用 #F2EAD7 的材料色建立尺度
+- 保持结构线和模块精确
+- 标题可以使用巨型无衬线
+- 用等宽字体标注尺寸
+- 让摄影和图纸承担细节
+- 保持移动端可读性
+- 可交互元素统一使用 48px 的最小高度与最小宽度
+- 用 #8B867C 的 3:1 边界表达层级，再辅以 #FBF7ED 与 #F2EAD7 的轻微明度差
 
-### Border Radius Scale
+## 禁止
 
-| Token | Value | Use |
-|---|---|---|
-| {rounded.xs} | 6px | 小标签 |
-| {rounded.sm} | 10px | 按钮 |
-| {rounded.md} | 14px | 输入框 |
-| {rounded.lg} | 20px | 面板 |
-| {rounded.xl} | 28px | 大面板 |
-| {rounded.card} | 24px | 标准卡片 |
-| {rounded.full} | 9999px | 圆形图标按钮 |
+- 不要用无意义的装饰曲线
+- 不要给结构线加阴影
+- 不要用过多颜色
+- 不要让标题压过图像
+- 不要忽略节点和材料信息
+- 不要用卡通圆角破坏结构
+- 不要把 9999px 换成与该风格形状体系冲突的胶囊或直角
+- 不要在 #1F5C4A 强调条上直接排正文；强调条只承担图形层
 
-### Photography Geometry
+## 响应式
 
-建筑摄影、模型、材料特写；强调透视、光线和尺度。
+| 断点 | 宽度 | 变化 |
+| --- | --- | --- |
+| Mobile | < 640px | 单列，标题 40–52px，结构线简化 |
+| Tablet | 640–1023px | 双栏模块，图像跨栏 |
+| Laptop | 1024–1439px | 完整柱网与节点 |
+| Desktop | ≥ 1440px | 内容锁定 1600px |
 
-## Components
+## 其他参数
 
-### Buttons
-
-`button-primary` — 主按钮是实色块；次级按钮是细线；图标按钮是方形或圆形。
-Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.ui}`, rounded `{rounded.full}`, padding 14px 28px, min-height/min-width 48px.
-
-`button-secondary` — 次级操作，保留边界但不与主按钮争夺注意力。
-Background `{colors.surface}`, text `{colors.ink}`, border `{colors.hairline}`, type `{typography.ui}`, rounded `{rounded.full}`, padding 14px 28px, min-height/min-width 48px.
-
-`button-ghost` — 低优先级操作，只保留文字与状态。
-Background transparent, text `{colors.ink}`, type `{typography.ui}`, rounded `{rounded.full}`, padding 14px 28px, min-height/min-width 48px.
-
-`icon-button` — 图标操作，48px×48pxpx，背景 `{colors.surface}`，图标 `{colors.ink}`，rounded `{rounded.full}`。
-
-### Navigation
-
-`nav-bar` — 导航像建筑标牌：清晰、等距、结构线分隔。
-Background `{colors.canvas}`, text `{colors.ink}`, padding 0 40px, height 64px, with a `{colors.hairline}` base edge.
-
-`nav-link` — 非当前项使用 `{colors.muted}`，当前项使用 `{colors.ink}` 与字重变化；padding 8px 14px，min-height/min-width 48px。
-
-### Section Header & Accent
-
-`section-header` — 章节标题带，背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.heading}`，底部边界 `{colors.hairline}`，上下内边距 20px，min-height 48px。
-
-`accent-strip` — 辅色强调条，背景 `{colors.secondary}`，高度 4px，rounded `{rounded.full}`；只作图形层，不在其上排正文。
-
-### Inputs & Forms
-
-`input-field` — 输入框方形、细边、工程标注式标签。
-Background `{colors.surface}`, text `{colors.ink}`, placeholder `{colors.faint}`, border `{colors.hairline}`, type `{typography.body}`, rounded `{rounded.md}`, padding 14px 20px, min-height 48px.
-
-### Pills & Badges
-
-`badge` — 标签是尺寸标注：小、全大写、等宽。
-Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.caption}`, rounded `{rounded.full}`, padding 4px 8px.
-
-`tag` — 低对比标签。Background `{colors.surface}`, text `{colors.muted}`, border `{colors.hairline}`, type `{typography.caption}`, rounded `{rounded.sm}`, padding 4px 8px。
-
-### Cards & Containers
-
-`card-base` — 卡片是项目模块：图像、标题、地点、年份。
-Background `{colors.surface}`, text `{colors.ink}`, border `{colors.hairline}`, type `{typography.body}`, rounded `{rounded.card}`, padding 28px.
-
-`card-feature` — 重点卡片，背景 `{colors.canvas}`，标题 `{typography.title}`，rounded `{rounded.card}`，padding 40px。
-
-`hero-panel` — 首屏/章节主面板，背景 `{colors.canvas}`，标题 `{typography.display}`，rounded `{rounded.lg}`，padding 80px 56px。
-
-### Footer & Dividers
-
-`footer` — 页脚，背景 `{colors.black}`，文字 `{colors.canvas}`，字体 `{typography.caption}`，padding 80px 40px。
-
-`divider` — 1px 分隔线，背景 `{colors.hairline}`，不承担装饰。
-
-### Examples (illustrative)
-
-Kit-mirror demonstration surfaces. Each `ex-*` entry references the brand-native primitives above so downstream consumers re-skin the same illustrative surfaces consistently.
-
-`ex-hero-stage` — 建筑首屏：大幅照片 + 巨型标题。
-Properties: `{colors.canvas}`, `{colors.ink}`, `{colors.hairline}`, `{rounded.lg}`, `{spacing.xxl}`.
-
-`ex-gallery-card` — 项目卡：图像、地点、年份。
-Properties: `{colors.surface}`, `{colors.ink}`, `{colors.hairline}`, `{rounded.card}`, `{spacing.lg}`.
-
-`ex-editorial-spread` — 工程长文：图纸 + 窄栏说明。
-Properties: `{colors.canvas}`, `{colors.ink}`, `{colors.hairline}`, `{rounded.md}`, `{spacing.xl}`.
-
-`ex-control-strip` — 项目工具条：视图切换 + 主按钮。
-Properties: `{colors.surface}`, `{colors.ink}`, `{colors.hairline}`, `{rounded.full}`, `{spacing.md} {spacing.lg}`.
-
-## Do's and Don'ts
-
-### Do
-- 用 `{colors.canvas}` 的材料色建立尺度。
-- 保持结构线和模块精确。
-- 标题可以使用巨型无衬线。
-- 用等宽字体标注尺寸。
-- 让摄影和图纸承担细节。
-- 保持移动端可读性。
-- 可交互元素统一使用 48px 的最小高度与最小宽度。
-- 用 `{colors.hairline}` 的 3:1 边界表达层级，再辅以 `{colors.surface}` 与 `{colors.canvas}` 的轻微明度差。
-
-### Don't
-- 不要用无意义的装饰曲线。
-- 不要给结构线加阴影。
-- 不要用过多颜色。
-- 不要让标题压过图像。
-- 不要忽略节点和材料信息。
-- 不要用卡通圆角破坏结构。
-- 不要把 `{rounded.full}` 换成与该风格形状体系冲突的胶囊或直角。
-- 不要在 `{colors.secondary}` 强调条上直接排正文；强调条只承担图形层。
+- 正文 16–17px，行高 1.6–1.7
+- Spacing base: 2px（由八个 spacing token 的最大公约数推导
+- 模块间距 16/24/32px，章节 80–128px
+- 触摸目标 44px

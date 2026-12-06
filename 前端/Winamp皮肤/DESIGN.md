@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Winamp Skin"
-description: "Winamp Skin visual system, translated from the Claude Artisan catalog for use in digital products. Brushed-metal or chrome-gradient panel chrome throughout; Tiny, pixel-precise controls (buttons, sliders, knobs)"
+description: "Winamp皮肤：深色界面，画布 #0c0d10，主色 #39ff6a，正文色 #d8dde3，标题字体 'Arial Narrow', 'Tahoma', sans-serif，卡片圆角 6px。"
 colors:
   primary: "#39ff6a"
   background: "#0c0d10"
@@ -56,64 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "10px"
 ---
-## Overview
 
-Winamp Skin visual system, translated from the Claude Artisan catalog for use in digital products. Brushed-metal or chrome-gradient panel chrome throughout; Tiny, pixel-precise controls (buttons, sliders, knobs)
+# Winamp皮肤 · Winamp Skin
 
-- **Category:** niche
-- **Era:** late-1990s/early-2000s
-- **Origin:** Winamp's classic skin engine (1997 onward); a vast fan skinning economy produced thousands of brushed-metal and chrome hardware-panel skins through the early 2000s.
-- **Reference:** Classic Winamp 2.x default skin; Winamp Skin Museum archive; Sonique-era hardware-panel skins.
-- **Structural base:** superfície material com conteúdo em camadas
+## 颜色
 
-**Defining traits:**
-- Brushed-metal or chrome-gradient panel chrome throughout
-- Tiny, pixel-precise controls (buttons, sliders, knobs)
-- Neon-green LED-style level meters/visualizer accents
-- Dense, more-controls-than-space skeuomorphic hardware-panel layout
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #39ff6a |  |
+| background | #0c0d10 |  |
+| surface | #26292e |  |
+| text | #d8dde3 |  |
+| accent | #ffb347 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #0c0d10
-- **surface** — #26292e
-- **surface-2** — #34383f
-- **text** — #d8dde3
-- **text-muted** — #8b929c
-- **primary** — #39ff6a
-- **primary-dim** — #1c8f3b
-- **accent** — #ffb347
-- **led-red** — #ff4d4d
-- **chrome-hi** — #eef1f4
-- **chrome-lo** — #14161a
+字体族：'Arial Narrow', 'Tahoma', sans-serif、'Arial', 'Tahoma', sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Arial Narrow', 'Tahoma', sans-serif
-- Body: 'Arial', 'Tahoma', sans-serif
-- Mono: 'Fixedsys', 'Courier New', monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- superfície material com conteúdo em camadas
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：4px / 10px / 22px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Brushed-metal or chrome-gradient panel chrome throughout; Tiny, pixel-precise controls (buttons, sliders, knobs); Neon-green LED-style level meters/visualizer accents; Dense, more-controls-than-space skeuomorphic hardware-panel layout; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 3px |  |
+| lg | 6px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 3px, 6px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #39ff6a | #000000 |  | 3px | 10px |  |  |
+| button-secondary | #ffb347 | #000000 |  | 3px | 10px |  |  |
+| card | #26292e | #FFFFFF |  | 6px | 16px |  |  |
+| page | #0c0d10 | #d8dde3 |  |  | 10px |  |  |

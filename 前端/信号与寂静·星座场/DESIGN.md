@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "SIGNAL & SILENCE — a quiet field"
-description: "Space/Cosmic style with Backdrop Filter and CSS Filters."
+description: "信号与寂静·星座场：，主色 #070B1A，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#070B1A"
   secondary: "#DCEBFF"
@@ -25,42 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 信号与寂静·星座场 · SIGNAL & SILENCE — a quiet field
 
-SIGNAL & SILENCE — a quiet field - Space/Cosmic style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #070B1A |  |
+| secondary | #DCEBFF |  |
+| tertiary | #7FE3FF |  |
 
-- **Style:** Space/Cosmic
-- **Keywords:** constellation, field
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#070B1A**
-- **#DCEBFF**
-- **#7FE3FF**
-- **#FFD9A8**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Backdrop Filter, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Text Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Gradients
 - Micro-animations
-
-## Use Case
-
-Space/Cosmic apps, Landing pages, Experimental projects.

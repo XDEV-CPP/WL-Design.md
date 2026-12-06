@@ -111,3 +111,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C03"
 ---
+
+## 速读
+
+- 资产：M023 三人沙发（Three Seat Sofa），类别 FURNITURE，用途 LOUNGE_SEATING，风格 MODERN_MINIMAL
+- 几何：QUAD_DOMINANT_MANIFOLD，6200 三角面，4030 顶点，3 级 LOD
+- 材质：3 槽，主色 #9A9C9C，贴图 1024×1024
+- 尺寸：2.2 × 0.85 × 0.95 m
+- 动画：1 段（CUSHION_SETTLE 0-30 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `three_seat_sofa`
+- 限制：≤7750 三角面，≤1024 贴图，≤3 材质槽

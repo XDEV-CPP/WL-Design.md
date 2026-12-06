@@ -101,3 +101,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C02"
 ---
+
+## 速读
+
+- 资产：M017 钥匙（Key），类别 PROPS，用途 QUEST_KEY_ITEM，风格 HAND_PAINTED_FANTASY
+- 几何：MANIFOLD_HARD_SURFACE，600 三角面，390 顶点，1 级 LOD
+- 材质：2 槽，主色 #8A8E92，贴图 1024×1024
+- 尺寸：0.04 × 0.16 × 0.02 m
+- 动画：1 段（TURN_ONCE 0-20 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `key`
+- 限制：≤750 三角面，≤1024 贴图，≤2 材质槽

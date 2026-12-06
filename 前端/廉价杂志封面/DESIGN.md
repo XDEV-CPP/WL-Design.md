@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Pulp Magazine Cover Art"
-description: "Pulp Magazine Cover Art visual system, translated from the Claude Artisan catalog for use in digital products. Dramatic, high-contrast painted single-image illustration (not sequential panels); Saturated primary colors against heavy black shadow"
+description: "廉价杂志封面：深色界面，画布 #1a1210，主色 #d4361f，正文色 #f5e6d3，标题字体 'Anton', 'Oswald', 'Arial Black', sans-serif，卡片圆角 10px。"
 colors:
   primary: "#d4361f"
   background: "#1a1210"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Pulp Magazine Cover Art visual system, translated from the Claude Artisan catalog for use in digital products. Dramatic, high-contrast painted single-image illustration (not sequential panels); Saturated primary colors against heavy black shadow
+# 廉价杂志封面 · Pulp Magazine Cover Art
 
-- **Category:** niche
-- **Era:** 1930s–1950s (revival ongoing)
-- **Origin:** Cheap American pulp-fiction magazine cover illustration — mass-market newsstand paperbacks and digests printed on cheap wood-pulp paper, sold to move copies fast.
-- **Reference:** 'Weird Tales', 'Amazing Stories', 'Black Mask' cover paintings; Norman Saunders and Margaret Brundage newsstand cover art.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Dramatic, high-contrast painted single-image illustration (not sequential panels)
-- Saturated primary colors against heavy black shadow
-- Bold slab/condensed masthead display type
-- Lurid, melodramatic newsstand energy
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #d4361f |  |
+| background | #1a1210 |  |
+| surface | #241a17 |  |
+| text | #f5e6d3 |  |
+| accent | #f2b705 |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #1a1210
-- **surface** — #241a17
-- **surface-2** — #33231e
-- **text** — #f5e6d3
-- **text-muted** — #c9ad8f
-- **primary** — #d4361f
-- **accent** — #f2b705
-- **pulp-blue** — #1c4f8c
-- **shadow-ink** — #0c0806
+字体族：'Anton', 'Oswald', 'Arial Black', sans-serif、'PT Sans', 'Helvetica Neue', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Anton', 'Oswald', 'Arial Black', sans-serif
-- Body: 'PT Sans', 'Helvetica Neue', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Dramatic, high-contrast painted single-image illustration (not sequential panels); Saturated primary colors against heavy black shadow; Bold slab/condensed masthead display type; Lurid, melodramatic newsstand energy; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 4px |  |
+| lg | 10px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 4px, 10px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #d4361f | #FFFFFF |  | 4px | 16px |  |  |
+| button-secondary | #f2b705 | #000000 |  | 4px | 16px |  |  |
+| card | #241a17 | #FFFFFF |  | 10px | 24px |  |  |
+| page | #1a1210 | #f5e6d3 |  |  | 16px |  |  |

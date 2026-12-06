@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C07"
 ---
+
+## 速读
+
+- 资产：M070 控制柜（Control Cabinet），类别 INDUSTRIAL，用途 PLANT_CONTROL_ENCLOSURE，风格 HARD_SURFACE_INDUSTRIAL
+- 几何：MANIFOLD_HARD_SURFACE，4600 三角面，2990 顶点，3 级 LOD
+- 材质：3 槽，主色 #7A7E82，贴图 2048×2048
+- 尺寸：0.8 × 2 × 0.45 m
+- 动画：2 段（DOOR_OPEN 0-30 帧 @30fps；ALARM_BLINK 31-90 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `control_cabinet`
+- 限制：≤5750 三角面，≤2048 贴图，≤3 材质槽

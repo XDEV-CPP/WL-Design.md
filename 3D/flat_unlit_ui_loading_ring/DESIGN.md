@@ -110,3 +110,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C09"
 ---
+
+## 速读
+
+- 资产：M084 加载环（Loading Ring），类别 UI_ABSTRACT，用途 UI_PROGRESS_INDICATOR，风格 FLAT_UNLIT_UI
+- 几何：CLEAN_MANIFOLD_LOW_POLY，420 三角面，273 顶点，1 级 LOD
+- 材质：2 槽，主色 #3A4450，贴图 512×512
+- 尺寸：0.18 × 0.18 × 0.02 m
+- 动画：2 段（SPIN_LOOP 0-90 帧 @60fps；COMPLETE_ONCE 91-120 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `loading_ring`
+- 限制：≤525 三角面，≤512 贴图，≤2 材质槽

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "ISOPOP — a floating pastel city"
-description: "Isometric/3D style with CSS Grid and Flexbox."
+description: "漂浮粉彩等距城市：，主色 #BEE3F0，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#BEE3F0"
   secondary: "#DFF3F1"
@@ -25,44 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 漂浮粉彩等距城市 · ISOPOP — a floating pastel city
 
-ISOPOP — a floating pastel city - Isometric/3D style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #BEE3F0 |  |
+| secondary | #DFF3F1 |  |
+| tertiary | #FDF1E3 |  |
 
-- **Style:** Isometric/3D
-- **Keywords:** isometric, city
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#BEE3F0**
-- **#DFF3F1**
-- **#FDF1E3**
-- **#F9E2E7**
-- **#E4EEF7**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Backdrop Filter, Clip Path, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Neumorphism
 - Gradients
 - 3D/Parallax
-
-## Use Case
-
-Isometric/3D apps, Landing pages, Experimental projects.

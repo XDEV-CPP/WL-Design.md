@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "CABINET 07 — TILT"
-description: "Retro style with Flexbox and Blend Modes."
+description: "街机柜07·倾斜：，主色 #2a2140，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#2a2140"
   secondary: "#171226"
@@ -25,41 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 街机柜07·倾斜 · CABINET 07 — TILT
 
-CABINET 07 — TILT - Retro style from the 1990s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #2a2140 |  |
+| secondary | #171226 |  |
+| tertiary | #0b0913 |  |
 
-- **Style:** Retro
-- **Keywords:** pixel, arcade, cabinet
-- **Era:** 1990s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#2a2140**
-- **#171226**
-- **#0b0913**
-- **#3a2b5e**
-- **#241a40**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Blend Modes, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Glow
 - Neumorphism
 - Gradients
-
-## Use Case
-
-Retro apps, Landing pages, Experimental projects.

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Astryx Chocolate"
-description: "Warm brown theme from Meta Astryx Design System. Cozy beige surfaces with Fraunces + Albert Sans typography."
+description: "巧克力Astryx：浅色界面，画布 #F5F1E8，主色 #965E03，标题字体 Fraunces，卡片圆角 16px。"
 colors:
   primary: "#965E03"
   secondary: "#6B2203"
@@ -37,56 +37,52 @@ components:
     padding: 12px
 ---
 
-## Overview
+# 巧克力Astryx · Astryx Chocolate
 
-Warm brown theme from Meta Astryx Design System. Cozy beige surfaces with Fraunces + Albert Sans typography. Astryx Chocolate channels warm materiality through rich brown tones and the editorial elegance of Fraunces serif type. Built for brands that value craft and tactile warmth.
+## 颜色
 
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #965E03 |  |
+| secondary | #6B2203 |  |
+| tertiary | #D4A574 |  |
+| neutral | #FFFFFF |  |
+| surface | #F5F1E8 |  |
 
+## 字体
 
-## Colors
-- **Primary Brown:** #965E03
-- **Dark Brown:** #6B2203
-- **Beige Surface:** #F5F1E8
-- **Cream:** #FFFFFF
-- **Amber accent:** tons muted de amber
+字体族：Fraunces、Albert Sans
 
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.25rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
+| label-caps | 0.75rem | 500 |  |  |  |
 
-## Typography
-- **Heading:** Fraunces 600/700 (serif orgânica)
-- **Body:** Albert Sans 400/500
-- **Code:** SF Mono
-- **Scale:** base 14px (0.875rem), ratio 1.2
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
+## 间距与布局
 
-## Layout
-- **Spacing scale:** 0/2/4/6/8/12/16/20/24/28/32/36/40/44/48 px
-- **Radius:** inner 8px, element 12px, container 16px, page 32px
-- **Element sizes:** sm 28px, md 32px, lg 36px
+间距阶梯：1.0rem / 1.5rem / 2.0rem
 
+- Spacing scale: 0/2/4/6/8/12/16/20/24/28/32/36/40/44/48 px
+- Radius: inner 8px, element 12px, container 16px, page 32px
+- Element sizes: sm 28px, md 32px, lg 36px
 
-## Elevation & Depth
-- Sombras quentes com tom marrom. Profundidade por camadas de beige.
-- Separação por diferença de temperatura de cor.
+## 圆角
 
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 8px |  |
+| md | 12px |  |
+| lg | 16px |  |
 
-## Shapes
+## 组件
 
-Base corner radius: 8px. See rounded tokens in front matter for the full scale.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #965E03 | #FFFFFF |  | 12px | 12px |  |  |
 
+## 其他参数
 
-## Components
-- Buttons em marrom #965E03 com texto branco
-- Cards com fundo cream sobre superfície beige
-- Headlines em Fraunces para elegância orgânica
-
-
-## Do's and Don'ts
-- ✓ Use Fraunces para headlines e destaques
-- ✓ Mantenha hierarquia com saturação de marrom
-- ✗ Não use tons frios que quebrem a paleta
-- ✗ Não combine muitos pesos de Fraunces
-
-
-## Use Case
-
-Coffee shops, artisanal brands, bookstores, cozy e-commerce, editorial blogs, and warm lifestyle products.
+- Scale: base 14px (0.875rem), ratio 1.2

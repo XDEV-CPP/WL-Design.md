@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Vercel Geist"
-description: "Vercel Geist visual system, translated from the Claude Artisan catalog for use in digital products. High-contrast black/white, precise geometry; Geist Sans/Mono, tight grid"
+description: "Vercel Geist设计体系：深色界面，画布 #0a0a0a，主色 #fafafa，正文色 #fafafa，标题字体 'Geist', system-ui, sans-serif，卡片圆角 12px。"
 colors:
   primary: "#fafafa"
   background: "#0a0a0a"
@@ -56,61 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Vercel Geist visual system, translated from the Claude Artisan catalog for use in digital products. High-contrast black/white, precise geometry; Geist Sans/Mono, tight grid
+# Vercel Geist设计体系 · Vercel Geist
 
-- **Category:** flat-platform
-- **Era:** 2023–present
-- **Origin:** Vercel Geist design system + Geist typeface.
-- **Reference:** Vercel.com; Next.js docs.
-- **Structural base:** grade modular responsiva
+## 颜色
 
-**Defining traits:**
-- High-contrast black/white, precise geometry
-- Geist Sans/Mono, tight grid
-- Subtle gradients and grain accents
-- Developer-premium minimalism
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #fafafa |  |
+| background | #0a0a0a |  |
+| surface | #111111 |  |
+| text | #fafafa |  |
+| accent | #0072f5 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #0a0a0a
-- **surface** — #111111
-- **surface-strong** — #191919
-- **border** — #2a2a2a
-- **text** — #fafafa
-- **text-muted** — #a1a1a1
-- **primary** — #fafafa
-- **accent** — #0072f5
+字体族：'Geist', system-ui, sans-serif、'Geist', 'Geist Sans', system-ui, -apple-system, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Geist', system-ui, sans-serif
-- Body: 'Geist', 'Geist Sans', system-ui, -apple-system, sans-serif
-- Mono: 'Geist Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- grade modular responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- High-contrast black/white, precise geometry; Geist Sans/Mono, tight grid; Subtle gradients and grain accents; Developer-premium minimalism; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 6px |  |
+| md | 8px |  |
+| lg | 12px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 6px, 8px, 12px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #fafafa | #000000 |  | 8px | 16px |  |  |
+| button-secondary | #0072f5 | #000000 |  | 8px | 16px |  |  |
+| card | #111111 | #FFFFFF |  | 12px | 24px |  |  |
+| page | #0a0a0a | #fafafa |  |  | 16px |  |  |

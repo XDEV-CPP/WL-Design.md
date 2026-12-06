@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Atlassian Design System"
-description: "Atlassian Design System visual system, translated from the Claude Artisan catalog for use in digital products. Friendly-professional productivity tone; Blue/neutral palette, clear hierarchy"
+description: "Atlassian设计系统：浅色界面，画布 #f7f8f9，主色 #0052cc，正文色 #172b4d，标题字体 'Charlie Sans', 'Segoe UI', system-ui, sans-serif，卡片圆角 10px。"
 colors:
   primary: "#0052cc"
   background: "#f7f8f9"
@@ -56,61 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Atlassian Design System visual system, translated from the Claude Artisan catalog for use in digital products. Friendly-professional productivity tone; Blue/neutral palette, clear hierarchy
+# Atlassian设计系统 · Atlassian Design System
 
-- **Category:** flat-platform
-- **Era:** 2017–present
-- **Origin:** Atlassian.
-- **Reference:** Jira; Confluence; Trello.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Friendly-professional productivity tone
-- Blue/neutral palette, clear hierarchy
-- Strong content + accessibility guidance
-- Componentized (Atlaskit)
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0052cc |  |
+| background | #f7f8f9 |  |
+| surface | #ffffff |  |
+| text | #172b4d |  |
+| accent | #36b37e |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f7f8f9
-- **surface** — #ffffff
-- **surface-strong** — #f1f2f4
-- **border** — #dcdfe4
-- **text** — #172b4d
-- **text-muted** — #44546f
-- **primary** — #0052cc
-- **accent** — #36b37e
+字体族：'Charlie Sans', 'Segoe UI', system-ui, sans-serif、'Charlie Sans', 'Segoe UI', system-ui, -apple-system, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Charlie Sans', 'Segoe UI', system-ui, sans-serif
-- Body: 'Charlie Sans', 'Segoe UI', system-ui, -apple-system, sans-serif
-- Mono: 'SFMono-Regular', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Friendly-professional productivity tone; Blue/neutral palette, clear hierarchy; Strong content + accessibility guidance; Componentized (Atlaskit); sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 3px |  |
+| md | 6px |  |
+| lg | 10px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 3px, 6px, 10px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #0052cc | #FFFFFF |  | 6px | 16px |  |  |
+| button-secondary | #36b37e | #000000 |  | 6px | 16px |  |  |
+| card | #ffffff | #000000 |  | 10px | 24px |  |  |
+| page | #f7f8f9 | #172b4d |  |  | 16px |  |  |

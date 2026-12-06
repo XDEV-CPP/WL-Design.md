@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C01"
 ---
+
+## 速读
+
+- 资产：M008 鱼类生物（Fish Creature），类别 CHARACTER，用途 AMBIENT_AQUATIC_LIFE，风格 STYLIZED_LOW_POLY
+- 几何：TRIANGULATED_ORGANIC，2800 三角面，1820 顶点，2 级 LOD
+- 材质：3 槽，主色 #9FC3D4，贴图 2048×2048
+- 尺寸：0.18 × 0.32 × 0.9 m
+- 动画：2 段（SWIM_LOOP 0-90 帧 @30fps；DART_ONCE 91-115 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `fish_creature`
+- 限制：≤3500 三角面，≤2048 贴图，≤3 材质槽

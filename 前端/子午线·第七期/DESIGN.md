@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "MERIDIAN — Issue 07"
-description: "Editorial style with CSS Grid and Flexbox."
+description: "子午线·第七期：，主色 #F7F3EC，标题字体 var(--serif)，卡片圆角 16px。"
 colors:
   primary: "#F7F3EC"
   secondary: "#EFE9DD"
@@ -25,43 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 子午线·第七期 · MERIDIAN — Issue 07
 
-MERIDIAN — Issue 07 - Editorial style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #F7F3EC |  |
+| secondary | #EFE9DD |  |
+| tertiary | #1C1A16 |  |
 
-- **Style:** Editorial
-- **Keywords:** meridian, editorial
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：var(--serif)
 
-- **#F7F3EC**
-- **#EFE9DD**
-- **#1C1A16**
-- **#4A463E**
-- **#8A8478**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **var(--serif)**
-- **var(--caps)**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Blend Modes, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Gradients
 - Hover Effects
 - Noise/Grain
-
-## Use Case
-
-Editorial apps, Landing pages, Experimental projects.

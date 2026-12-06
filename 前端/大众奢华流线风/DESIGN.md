@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Populuxe"
-description: "Populuxe visual system, translated from the Claude Artisan catalog for use in digital products. Two-tone pastel blocking (turquoise/pink/coral/mint) on warm cream, trimmed in chrome silver; Atomic starburst and boomerang accent shapes used sparingly as optimistic punctuation"
+description: "大众奢华流线风：浅色界面，画布 #f4ede0，主色 #ff6f61，正文色 #2b2320，标题字体 Futura, Century Gothic, sans-serif，卡片圆角 20px。"
 colors:
   primary: "#ff6f61"
   background: "#f4ede0"
@@ -56,61 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Populuxe visual system, translated from the Claude Artisan catalog for use in digital products. Two-tone pastel blocking (turquoise/pink/coral/mint) on warm cream, trimmed in chrome silver; Atomic starburst and boomerang accent shapes used sparingly as optimistic punctuation
+# 大众奢华流线风 · Populuxe
 
-- **Category:** historical
-- **Era:** 1950s–early 1960s
-- **Origin:** Postwar American consumer design — the optimistic mass-market graphic language of appliance ads, diner menus, and car showrooms during the atomic-age boom (term coined by Thomas Hine).
-- **Reference:** 1950s Frigidaire and Chevrolet print ads; Googie coffee-shop signage; boomerang-pattern Formica.
-- **Structural base:** composição editorial com grade tipográfica
+## 颜色
 
-**Defining traits:**
-- Two-tone pastel blocking (turquoise/pink/coral/mint) on warm cream, trimmed in chrome silver
-- Atomic starburst and boomerang accent shapes used sparingly as optimistic punctuation
-- Bold italic wedge-shaped display type evoking tailfins and forward motion
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #ff6f61 |  |
+| background | #f4ede0 |  |
+| surface | #fffaf3 |  |
+| text | #2b2320 |  |
+| accent | #1fb5a3 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f4ede0
-- **surface** — #fffaf3
-- **surface-2** — #ffe3ec
-- **text** — #2b2320
-- **text-muted** — #6b5f56
-- **primary** — #ff6f61
-- **accent** — #1fb5a3
-- **chrome** — #c8ccd0
-- **gold** — #d4af37
+字体族：Futura, Century Gothic, sans-serif、Futura, Century Gothic, Trebuchet MS, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: Futura, Century Gothic, sans-serif
-- Body: Futura, Century Gothic, Trebuchet MS, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- composição editorial com grade tipográfica
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Two-tone pastel blocking (turquoise/pink/coral/mint) on warm cream, trimmed in chrome silver; Atomic starburst and boomerang accent shapes used sparingly as optimistic punctuation; Bold italic wedge-shaped display type evoking tailfins and forward motion; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 10px |  |
+| lg | 20px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 4px, 10px, 20px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #ff6f61 | #000000 |  | 10px | 16px |  |  |
+| button-secondary | #1fb5a3 | #000000 |  | 10px | 16px |  |  |
+| card | #fffaf3 | #000000 |  | 20px | 24px |  |  |
+| page | #f4ede0 | #2b2320 |  |  | 16px |  |  |

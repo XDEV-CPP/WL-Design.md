@@ -111,3 +111,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C02"
 ---
+
+## 速读
+
+- 资产：M019 头盔（Helmet），类别 PROPS，用途 HEAD_ARMOR，风格 HAND_PAINTED_FANTASY
+- 几何：QUAD_DOMINANT_MANIFOLD，2900 三角面，1885 顶点，2 级 LOD
+- 材质：3 槽，主色 #B4BAC0，贴图 1024×1024
+- 尺寸：0.28 × 0.32 × 0.3 m
+- 动画：1 段（EQUIP_ONCE 0-24 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `helmet`
+- 限制：≤3625 三角面，≤1024 贴图，≤3 材质槽

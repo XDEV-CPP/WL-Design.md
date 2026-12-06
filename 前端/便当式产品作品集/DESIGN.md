@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Bento Portfólio de Produto"
-description: "Visual and organized Bento Style landing page for a product designer portfolio. Ideal for landing pages, modern websites. AI-ready template."
+description: "便当式产品作品集：浅色界面，画布 #98FB98，主色 #F0F2F5，标题字体 Inter，卡片圆角 30px。"
 colors:
   primary: "#F0F2F5"
   secondary: "#FFFFFF"
@@ -30,108 +30,61 @@ components:
     padding: 12px
 ---
 
-## Overview
+# 便当式产品作品集 · Bento Portfólio de Produto
 
-Visual and organized Bento Style landing page for a product designer portfolio. Ideal for landing pages, modern websites. AI-ready template. Apple's product pages changed everything. Before 2012, portfolios were slideshows — linear, predictable, forgettable. Then Cupertino started breaking features into discrete visual moments: a camera module gets its own full-bleed block, a chip gets a dark cinematic panel, battery life gets breathing room. Each section fought for attention independently. Designers noticed.
+## 颜色
 
-The bento grid became the natural translation of that philosophy into portfolio work. Instead of forcing products into uniform cards, you give each piece the container it deserves. A hero shot spans two columns. A detail crop sits tight in a square. Typography anchors the negative space between. The grid isn't decorative — it's editorial hierarchy applied to product storytelling.
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #F0F2F5 |  |
+| secondary | #FFFFFF |  |
+| tertiary | #333333 |  |
+| neutral | #6495ED |  |
+| surface | #98FB98 |  |
+| accent | #FFDAB9 |  |
 
-What makes this different from a generic masonry layout: intentionality. Every cell size is a decision about importance. The large panel says "this is the headline." The small ones say "context, texture, proof." Product portfolios finally started feeling like magazine spreads instead of image dumps.
+## 字体
 
-- Density: 3/10 — Airy
-- Variance: 3/10 — Restrained
-- Motion: 4/10 — Subtle
+字体族：Inter
 
-- **Style:** Visual, Organized, Modern
-- **Keywords:** product design, portfolio, visual, organized, modern, clean, intuitive, detailed, curated, professional
-- **Era:** 2026+ Design Centrado no Usuário
-- **Light/Dark:** ✓ Full / ✗ No
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Colors
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Cinza Claro** (#F0F2F5) — Secondary text, borders, muted elements
-- **Branco** (#FFFFFF) — Light surface, card backgrounds
-- **Preto** (#333333) — Dark surface, primary background
-- **Azul Médio** (#6495ED) — Accent highlight, links and focus states
-- **Verde Menta** (#98FB98) — Success states, positive indicators
-- **Laranja Pêssego** (#FFDAB9) — Warm accent, call-to-action secondary
-- **Roxo Lavanda** (#E6E6FA) — Accent color, emphasis elements
-- **Cinza Escuro** (#6C757D) — Deep contrast surface
+## 间距与布局
 
+- Grid: CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
+- Spacing rhythm: Balanced. Base unit: 0.5rem (8px).
+- Section vertical gaps: clamp(4rem, 8vw, 8rem).
+- Feature sections: Zig-zag alternating text+image rows. No 3-equal-columns.
+- Mobile collapse: All multi-column layouts collapse below 768px. No horizontal overflow.
+- z-index contract: base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
 
-## Typography
+## 圆角
 
-- **Display / Hero:** Bento — Weight 700, tight tracking, used for headline impact
-- **Accent:** Inter — Used for decorative or emphasis text
-- **Body:** Bento — Weight 400, 16px/1.6 line-height, max 72ch per line
-- **UI Labels / Captions:** Bento — 0.875rem, weight 500, slight letter-spacing
-- **Monospace:** JetBrains Mono — Used for code, metadata, and technical values
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 10px |  |
+| md | 20px |  |
+| lg | 30px |  |
 
-Scale:
-- Hero: clamp(2.5rem, 5vw, 4rem)
+## 组件
+
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #F0F2F5 | #6495ED |  | 10px | 12px |  |  |
+
+## 其他参数
+
+- UI Labels / Captions: Bento — 0.875rem, weight 500, slight letter-spacing
 - H1: 2.25rem
-- H2: 1.5rem
-- Body: 1rem / 1.6
-- Small: 0.875rem
-
-
-## Layout
-
-- **Grid:** CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
-- **Spacing rhythm:** Balanced. Base unit: 0.5rem (8px).
-- **Section vertical gaps:** clamp(4rem, 8vw, 8rem).
-- **Hero layout:** Split-screen (text left, visual right).
-- **Feature sections:** Zig-zag alternating text+image rows. No 3-equal-columns.
-- **Mobile collapse:** All multi-column layouts collapse below 768px. No horizontal overflow.
-- **z-index contract:** base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
-
-
-## Elevation & Depth
-
-Layouts de grid "Bento" para apresentação de projetos, cards com miniaturas de projetos e descrições concisas, tipografia sans-serif limpa, ícones de processo minimalistas, micro-interações de hover com pré-visualização de projeto, transições de elementos suaves e focadas, foco na organização e detalhes do projeto.
-
-- **Physics:** Ease-out curves, 200-300ms duration. Smooth and predictable.
-- **Entry animations:** Fade + translate-Y (16px → 0) over 420ms ease-out. Staggered cascades for lists: 80ms between items.
-- **Hover states:** Subtle color shift + shadow adjustment over 200ms.
-- **Page transitions:** Fade only (200ms).
-- **Performance:** Only transform and opacity animated. No layout-triggering properties.
-
-
-## Shapes
-
-Base corner radius: 10px. See rounded tokens in front matter for the full scale.
-
-
-## Components
-
-- **Primary Button:** Rounded (10px) shape. Accent color fill. Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press. Font weight 600. No outer glows.
-- **Secondary / Ghost Button:** Outline variant. 1.5px border in muted color. Text in primary color. Hover: subtle background fill.
-- **Cards:** Rounded (10px) corners. Surface background. Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
-- **Inputs:** Label above input. 1px border stroke. Focus ring: 2px accent color offset 2px. Error text below in semantic red. No floating labels.
-- **Navigation:** Primary surface background. Active item: accent color indicator. Font weight 500 when active.
-- **Skeletons:** Shimmer animation matching component dimensions. No circular spinners.
-- **Empty States:** Icon-based composition with descriptive text and action button.
-
-
-## Do's and Don'ts
-
-- No emojis in UI — use icon system only (Lucide, Heroicons)
-- No pure black (#000000) — use off-black or charcoal variants
+- Physics: Ease-out curves, 200-300ms duration.
+- Entry animations: Fade + translate-Y (16px → 0) over 420ms ease-out. Staggered cascades for lists: 80ms between items.
+- Hover states: Subtle color shift + shadow adjustment over 200ms.
+- Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press.
+- 1.5px border in muted color.
+- Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
 - No oversaturated accent colors (saturation cap: 80%)
-- No 3-column equal-width feature layouts — use zig-zag or asymmetric grid
-- No `h-screen` — use `min-h-[100dvh]`
-- No AI copywriting clichés: "Elevate", "Seamless", "Unleash", "Next-Gen"
-- No broken external image links — use picsum.photos or inline SVG
-- No generic lorem ipsum in demos
-
-- Do Layouts de grid "Bento" para projetos
-- Do Cards com miniaturas/descrições
-- Do Tipografia sans-serif limpa
-- Do Ícones de processo minimalistas
-- Do Micro-interações de pré-visualização
-- Do Transições suaves e focadas.
-
-
-## Use Case
-
-Landing pages, Modern websites

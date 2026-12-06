@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: Zapier-Inspired-design-analysis
-description: An inspired interpretation of Zapier's design language — a workflow-automation platform whose surface combines warm-cream neutrals (`#fffefb` canvas, `#f8f4f0` soft cream) with deep coffee ink (`#201515`) and a single saturated orange CTA accent (`#ff4f00`); typography pairs the proprietary Degular Display family at hero scale with Inter for sub-displays and body, giving the brand a confident-warm rather than cool-tech voice.
+description: "自动化连接风：浅色界面，画布 #fffefb，主色 #ff4f00，正文色 #201515，标题字体 Degular Display, Inter, system-ui, -apple-system, sans-serif，卡片圆角 12px。"
 
 colors:
   primary: "#ff4f00"
@@ -288,250 +288,136 @@ components:
     rounded: "{rounded.md}"
     padding: "{spacing.md} {spacing.lg}"
     typography: "{typography.body-sm}"
-
 ---
 
+# 自动化连接风 · Zapier-Inspired-design-analysis
 
-## Overview
+**定位**：A single primary CTA color #ff4f00；Warm-cream canvas #fffefb；Deep coffee ink #201515
 
-Zapier is the original "connect your apps" workflow automation platform — and the marketing surface today reads as confidently-mature. The brand pairs a warm-cream canvas `{colors.canvas}` (`#fffefb`) with a deep coffee-ink `{colors.ink}` (`#201515`) and a single saturated orange `{colors.primary}` (`#ff4f00`) CTA. The warmth in the neutrals — slightly cream rather than pure white — is the brand's defining temperature signal.
+## 颜色
 
-Type carries the second voice. The proprietary `Degular Display` family carries hero displays at weight 500. The brand uses `Inter` for everything else — sub-displays, body, button, eyebrow. The two-face pairing reads as "the brand has its own typeface for the loud moments and uses the workhorse for the rest" — modest and unflashy.
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #ff4f00 | single brand accent |
+| on-primary | #fffefb | primary 上的文字 |
+| ink | #201515 | every heading and primary text |
+| ink-soft | #2f2a26 | Near-black with brown warmth |
+| ink-mid | #36342e | Mid-emphasis text |
+| body | #605d52 | Default body text color |
+| body-mid | #939084 | Secondary body / metadata |
+| mute | #c5c0b1 | Lowest-priority text |
+| canvas | #fffefb | Warm off-white page background |
+| canvas-soft | #f8f4f0 | Cream-tinted soft surface for cards / inset regions |
 
-Cards are universally `{rounded.md}` 12 px. Buttons share the same 12 px radius — not pills, not square. The brand sits between the friendly-rounded and the technical-square camps with a deliberate middle position.
+## 字体
 
-**Key Characteristics:**
-- A single primary CTA color `{colors.primary}` (`#ff4f00`) — saturated orange. The brand's conversion signature.
-- Warm-cream canvas `{colors.canvas}` (`#fffefb`) — not pure white. The temperature IS the brand voice.
-- Deep coffee ink `{colors.ink}` (`#201515`) — not pure black. Warmth carries through to text.
-- Proprietary Degular Display for hero-scale, Inter for everything else. Two-face system.
-- `{rounded.md}` 12 px for buttons and cards — the brand's middle-radius signature.
-- A muted cream / coffee neutral ladder — `{colors.canvas-soft}` (`#f8f4f0`), `{colors.mute}` (`#c5c0b1`), `{colors.body-mid}` (`#939084`), `{colors.body}` (`#605d52`) — every neutral carries warmth, none are cool grey.
+字体族：Degular Display, Inter, system-ui, -apple-system, sans-serif、Degular Display, Inter, system-ui, sans-serif、Inter, system-ui, sans-serif
 
-## Colors
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| display-xl | 56px | 500 | 56px |  | Hero headline (Degular Display). |
+| display-lg | 48px | 500 | 48px |  | Sub-hero displays (Degular Display). |
+| display-md | 32px | 500 | 36px | 1px | Section displays (Degular Display, positive tracking). |
+| display-sub-lg | 48px | 500 | 49.92px |  | Inter-rendered sub-display. |
+| display-sub-md | 32px | 400 | 40px |  | Inter sub-display. |
+| display-sub-sm | 24px | 600 | 30px | -0.6px | Card titles (Inter, semibold). |
+| display-xs | 20px | 700 | 25px | -0.5px | Inline display micro-headings. |
+| body-lg | 20px | 400 | 30px | -0.2px | Lead paragraphs. |
+| body-md | 18px | 400 | 27px |  | Default body. |
+| body-md-strong | 18px | 600 | 27px |  | Bolded inline body. |
+| body-sm | 16px | 400 | 24px |  | Secondary body. |
+| body-sm-strong | 16px | 600 | 24px |  | Bold caption. |
+| caption | 14px | 400 | 21px |  | Fine print. |
+| eyebrow-uppercase | 14px | 500 | 14px | 1px | UPPERCASE eyebrow (Degular Display, positive tracking). |
+| button-md | 18px | 600 | 27px |  | Primary button label. |
+| button-sm | 14.4px | 700 | 14.4px | 0.144px | Small button label. |
 
-### Brand & Accent
-- **Zapier Orange** (`{colors.primary}` — `#ff4f00`): The single brand accent. Every primary CTA pill, every conversion target. The saturated orange IS the brand.
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-### Surface
-- **Canvas** (`{colors.canvas}` — `#fffefb`): Warm off-white page background.
-- **Canvas Soft** (`{colors.canvas-soft}` — `#f8f4f0`): Cream-tinted soft surface for cards / inset regions.
+## 间距与布局
 
-### Text
-- **Ink** (`{colors.ink}` — `#201515`): Deep coffee — every heading and primary text.
-- **Ink Soft** (`{colors.ink-soft}` — `#2f2a26`): Near-black with brown warmth.
-- **Ink Mid** (`{colors.ink-mid}` — `#36342e`): Mid-emphasis text.
-- **Body** (`{colors.body}` — `#605d52`): Default body text color.
-- **Body Mid** (`{colors.body-mid}` — `#939084`): Secondary body / metadata.
-- **Mute** (`{colors.mute}` — `#c5c0b1`): Lowest-priority text — fine print, low-emphasis captions.
+间距阶梯：2px / 4px / 8px / 12px / 16px / 24px / 32px / 48px / 64px
 
-### Semantic
-The brand doesn't surface a separate semantic palette on its marketing pages. Status / validation cues borrow from the ink + orange hierarchy.
-
-## Typography
-
-### Font Family
-Two faces ladder the system:
-1. **Degular Display** — proprietary geometric display sans used for hero headlines at weight 500. The brand's typographic signature.
-2. **Inter** — used for sub-displays, body, links, buttons, and eyebrows. Weights 400 / 500 / 600 / 700 are present.
-
-### Hierarchy
-
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
-|---|---|---|---|---|---|
-| `{typography.display-xl}` | 56px | 500 | 56px | 0 | Hero headline (Degular Display). |
-| `{typography.display-lg}` | 48px | 500 | 48px | 0 | Sub-hero displays (Degular Display). |
-| `{typography.display-md}` | 32px | 500 | 36px | 1px | Section displays (Degular Display, positive tracking). |
-| `{typography.display-sub-lg}` | 48px | 500 | 49.92px | 0 | Inter-rendered sub-display. |
-| `{typography.display-sub-md}` | 32px | 400 | 40px | 0 | Inter sub-display. |
-| `{typography.display-sub-sm}` | 24px | 600 | 30px | -0.6px | Card titles (Inter, semibold). |
-| `{typography.display-xs}` | 20px | 700 | 25px | -0.5px | Inline display micro-headings. |
-| `{typography.body-lg}` | 20px | 400 | 30px | -0.2px | Lead paragraphs. |
-| `{typography.body-md}` | 18px | 400 | 27px | 0 | Default body. |
-| `{typography.body-md-strong}` | 18px | 600 | 27px | 0 | Bolded inline body. |
-| `{typography.body-sm}` | 16px | 400 | 24px | 0 | Secondary body. |
-| `{typography.body-sm-strong}` | 16px | 600 | 24px | 0 | Bold caption. |
-| `{typography.caption}` | 14px | 400 | 21px | 0 | Fine print. |
-| `{typography.eyebrow-uppercase}` | 14px | 500 | 14px | 1px | UPPERCASE eyebrow (Degular Display, positive tracking). |
-| `{typography.button-md}` | 18px | 600 | 27px | 0 | Primary button label. |
-| `{typography.button-sm}` | 14.4px | 700 | 14.4px | 0.144px | Small button label. |
-
-### Principles
-- **Degular Display 500 for hero, Inter for everything else.** Strict role separation.
-- **Positive tracking on the Degular eyebrow** — `1 px` at 14 px is the brand's signature label style.
-- **Sentence-case headlines.** The brand never uppercases display sizes.
-
-### Note on Font Substitutes
-Degular Display is proprietary. Open-source substitutes:
-- **Display** — *Inter* weight 500 at hero scale comes closest. *Mona Sans* weight 500 is a softer alternative.
-- **Sub-display + body** — *Inter* is the brand's actual second face.
-
-## Layout
-
-### Spacing System
-- **Base unit**: 4 px.
-- **Tokens**: `{spacing.xxs}` 2 px · `{spacing.xs}` 4 px · `{spacing.sm}` 8 px · `{spacing.md}` 12 px · `{spacing.lg}` 16 px · `{spacing.xl}` 24 px · `{spacing.2xl}` 32 px · `{spacing.3xl}` 48 px · `{spacing.4xl}` 64 px.
-- **Section padding**: bands use `{spacing.4xl}` 64 px top/bottom.
-- **Card interior**: cards at `{spacing.xl}` 24 px.
-
-### Grid & Container
+- Base unit: 4 px.
+- Tokens: 2px 2 px · 4px 4 px · 8px 8 px · 12px 12 px · 16px 16 px · 24px 24 px · 32px 32 px · 48px 48 px · 64px 64 px.
+- Section padding: bands use 64px 64 px top/bottom.
+- Card interior: cards at 24px 24 px.
 - Marketing container ~1280 px wide; centred with gutters.
-- Hero: split at desktop (headline left, illustration right); stacked at mobile.
 - Pricing tier grid: 3 / 4-up at desktop.
 
-### Responsive Strategy
+## 圆角
 
-#### Breakpoints
+| token | 值 | 用途 |
+| --- | --- | --- |
+| none | 0px | Full-bleed bands. |
+| sm | 6px | Inline pills, form inputs. |
+| md | 12px | The brand's canonical button + card radius. |
+| pill | 9999px | Status pills, badges. |
+| full | 9999px | Circular icon containers. |
 
-| Name | Width | Key Changes |
-|---|---|---|
-| Mobile | < 768px | Hero stacks; grids 1-up; hamburger nav. |
-| Tablet | 768–1023px | 2-up grids. |
-| Desktop | ≥ 1024px | Full grids; hero split. |
-
-#### Touch Targets
-Buttons render ~48 px tall (12 vertical padding + 27 line). WCAG AAA met.
-
-#### Image Behavior
-The brand uses illustrative SVGs of zaps / workflows + product screenshots inside `{rounded.md}` framed cards. Photography is rare.
-
-## Elevation & Depth
+## 阴影与层级
 
 | Level | Treatment | Use |
 |---|---|---|
 | Level 0 — Flat | No shadow, no border. | Default for hero. |
-| Level 1 — Hairline | 1 px solid `{colors.ink}` border. | Pricing-tier card chrome, outline buttons. |
-| Level 2 — Soft Card | `{colors.canvas-soft}` cream fill against `{colors.canvas}` page. | Default content cards — surface contrast carries elevation. |
+| Level 1 — Hairline | 1 px solid `#201515` border. | Pricing-tier card chrome, outline buttons. |
+| Level 2 — Soft Card | `#f8f4f0` cream fill against `#fffefb` page. | Default content cards — surface contrast carries elevation. |
 
-## Shapes
+## 组件
 
-### Border Radius Scale
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| nav-bar | #fffefb | #201515 | 16px |  | 12px 24px |  | the sticky top nav |
+| nav-link |  | #201515 | 16px |  |  |  | link items inside nav |
+| button-primary | #ff4f00 | #fffefb | 18px | 12px | 12px 24px |  | the orange CTA |
+| button-secondary | #201515 | #fffefb | 18px | 12px | 12px 24px |  | the dark coffee-ink CTA |
+| button-tertiary | #fffefb | #201515 | 18px | 12px | 12px 24px |  | the outline CTA |
+| button-text | #fffefb | #201515 | 14.4px | 12px | 8px 16px |  | text-only CTA used inside cards / nav |
+| text-input | #fffefb | #201515 | 18px | 6px | 12px 16px |  | the canonical text input |
+| card-content | #f8f4f0 | #201515 | 18px | 12px | 24px |  | the default cream content card |
+| card-feature-cream | #f8f4f0 | #201515 | 18px | 12px | 24px |  | the cream feature card |
+| card-feature-dark | #201515 | #fffefb | 18px | 12px | 24px |  | the polarity-flipped dark coffee card |
+| pricing-card | #fffefb | #201515 | 18px | 12px | 24px |  | the default pricing tier card |
+| pricing-card-featured | #201515 | #fffefb | 18px | 12px | 24px |  | the polarity-flipped featured pricing tier |
+| hero-band | #fffefb | #201515 | 56px |  | 64px 24px |  | the cream hero band |
+| hero-band-dark | #201515 | #fffefb | 56px |  | 64px 24px |  | the polarity-flipped dark coffee hero |
+| content-band-cream | #f8f4f0 | #201515 | 48px |  | 64px 24px |  | the cream content band that follows hero |
+| content-band-light | #fffefb | #201515 | 48px |  | 64px 24px |  | the white content band |
+| eyebrow-uppercase |  | #201515 | 14px |  |  |  | the small UPPERCASE Degular eyebrow above section headlines |
+| badge-pill | #f8f4f0 | #201515 | 16px | 9999px | 4px 12px |  | the inline pill for metadata / tag |
+| footer | #201515 | #f8f4f0 | 16px |  | 48px 24px |  | the dark coffee footer |
+| ex-pricing-tier | #f8f4f0 | #201515 |  | 12px | 24px |  | Re-uses feature-card chrome with brand canvas-soft surface |
+| ex-pricing-tier-featured | #201515 | #fffefb |  | 12px | 24px |  | Featured/highlighted tier — polarity-flipped surface (dark fill +… |
+| ex-product-selector | #f8f4f0 |  |  | 12px | 24px |  | What's Included summary card — re-purposed for SaaS / B2B verticals… |
+| ex-cart-drawer | #fffefb |  |  | 12px | 24px |  | Subscription summary — re-purposed for SaaS / B2B (line items per… |
+| ex-app-shell-row | #fffefb |  |  | 6px | 12px 16px |  | Sidebar nav row inside the App Shell example |
+| ex-data-table-cell |  |  |  |  |  |  | Default data-table th + td chrome |
+| ex-auth-form-card | #f8f4f0 |  |  | 12px | 24px |  | Re-uses feature-card chrome with text-input primitives inside |
+| ex-modal-card | #fffefb |  |  | 12px | 24px |  | Modal dialog surface — same chrome as feature-card with elevated… |
+| ex-empty-state-card | #f8f4f0 |  |  | 12px | 48px |  | Empty-state illustration frame |
+| ex-toast | #fffefb |  | 16px | 12px | 12px 16px |  | Toast notification surface — feature-card shape + medium shadow |
 
-| Token | Value | Use |
-|---|---|---|
-| `{rounded.none}` | 0px | Full-bleed bands. |
-| `{rounded.sm}` | 6px | Inline pills, form inputs. |
-| `{rounded.md}` | 12px | The brand's canonical button + card radius. |
-| `{rounded.pill}` | 9999px | Status pills, badges. |
-| `{rounded.full}` | 9999px | Circular icon containers. |
+## 必须
 
-## Components
+- Reserve #ff4f00 Zapier orange for every primary CTA
+- Keep canvas WARM
+- Set hero headlines in 56px Degular Display weight 500
+- Pair Degular Display (hero, eyebrow) with Inter (everything else)
+- Use 12px 12 px for buttons + cards
+- Pair orange CTA with ink-dark text on cream backgrounds
 
-### Buttons
+## 禁止
 
-**`button-primary`** — the orange CTA.
-- Background `{colors.primary}`, text `{colors.on-primary}` (warm white), label `{typography.button-md}`, padding `{spacing.md} {spacing.xl}`, shape `{rounded.md}` 12 px.
+- Don't replace cream canvas with pure white
+- Don't use pure black ink
+- Don't render CTAs as pills
+- Don't introduce a second chromatic accent
+- Don't substitute Degular Display with a cool geometric sans (e.g., generic Helvetica)
 
-**`button-secondary`** — the dark coffee-ink CTA.
-- Background `{colors.ink}`, text `{colors.on-primary}`, same typography / padding / shape.
+## 响应式
 
-**`button-tertiary`** — the outline CTA.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.ink}` border, same typography / padding / shape.
-
-**`button-text`** — text-only CTA used inside cards / nav.
-- Background `{colors.canvas}`, text `{colors.ink}`, body in `{typography.button-sm}`, padding `{spacing.sm} {spacing.lg}`, shape `{rounded.md}`.
-
-### Cards & Containers
-
-**`card-content`** — the default cream content card.
-- Background `{colors.canvas-soft}`, text `{colors.ink}`, padding `{spacing.xl}`, shape `{rounded.md}`.
-
-**`card-feature-cream`** — the cream feature card.
-- Same chrome as `card-content`. Hosts headline + body + illustration.
-
-**`card-feature-dark`** — the polarity-flipped dark coffee card.
-- Background `{colors.ink}`, text `{colors.on-primary}`, padding `{spacing.xl}`, shape `{rounded.md}`.
-
-**`pricing-card`** — the default pricing tier card.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.ink}` border, padding `{spacing.xl}`, shape `{rounded.md}`.
-
-**`pricing-card-featured`** — the polarity-flipped featured pricing tier.
-- Background `{colors.ink}`, text `{colors.on-primary}`, same shape / padding.
-
-### Inputs & Forms
-
-**`text-input`** — the canonical text input.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.ink}` border, body in `{typography.body-md}`, padding `{spacing.md} {spacing.lg}`, shape `{rounded.sm}` 6 px.
-
-### Navigation
-
-**`nav-bar`** — the sticky top nav.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.md} {spacing.xl}`.
-
-**`nav-link`** — link items inside nav.
-- Text `{colors.ink}`, set in `{typography.body-sm}`.
-
-**`footer`** — the dark coffee footer.
-- Background `{colors.ink}`, text `{colors.canvas-soft}`, padding `{spacing.3xl} {spacing.xl}`. Body in `{typography.body-sm}`.
-
-### Signature Components
-
-**`hero-band`** — the cream hero band.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.4xl} {spacing.xl}`. Headline in `{typography.display-xl}` (Degular Display 56 px / 500).
-
-**`hero-band-dark`** — the polarity-flipped dark coffee hero.
-- Background `{colors.ink}`, text `{colors.on-primary}`, same scale.
-
-**`content-band-cream`** — the cream content band that follows hero.
-- Background `{colors.canvas-soft}`, text `{colors.ink}`, padding `{spacing.4xl} {spacing.xl}`. Section headline in `{typography.display-lg}`.
-
-**`content-band-light`** — the white content band.
-- Background `{colors.canvas}`, text `{colors.ink}`, same padding / scale.
-
-**`eyebrow-uppercase`** — the small UPPERCASE Degular eyebrow above section headlines.
-- Text `{colors.ink}`, set in `{typography.eyebrow-uppercase}` (14 px / 500 / `1 px` tracking).
-
-**`badge-pill`** — the inline pill for metadata / tag.
-- Background `{colors.canvas-soft}`, text `{colors.ink}`, body in `{typography.body-sm}`, padding `{spacing.xs} {spacing.md}`, shape `{rounded.pill}`.
-
-### Examples (illustrative)
-
-> Auto-derived kit-mirror demonstration surfaces (`scripts/derive-examples-block.mjs`). Each `ex-*` entry references brand-native primitives so downstream consumers (`/preview-design`, `/generate-kit`) re-skin the same 10 surfaces consistently. `TO_FILL` markers indicate missing primitives — resolve in the LLM judgment pass.
-
-**`ex-pricing-tier`** — Default Pricing tier card. Re-uses feature-card chrome with brand canvas-soft surface.
-- Properties: `backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
-
-**`ex-pricing-tier-featured`** — Featured/highlighted tier — polarity-flipped surface (dark fill + light text in light mode, light fill + dark text in dark mode).
-- Properties: `backgroundColor`, `textColor`, `rounded`, `padding`
-
-**`ex-product-selector`** — What's Included summary card — re-purposed for SaaS / B2B verticals (NOT a literal product gallery).
-- Properties: `backgroundColor`, `rounded`, `padding`
-
-**`ex-cart-drawer`** — Subscription summary — re-purposed for SaaS / B2B (line items per add-on, not literal cart).
-- Properties: `backgroundColor`, `rounded`, `padding`, `item-divider`
-
-**`ex-app-shell-row`** — Sidebar nav row inside the App Shell example. Active state uses brand primary as the indicator.
-- Properties: `backgroundColor`, `activeIndicator`, `rounded`, `padding`
-
-**`ex-data-table-cell`** — Default data-table th + td chrome. Header uses mono-caps eyebrow typography; body uses body-sm.
-- Properties: `headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
-
-**`ex-auth-form-card`** — Sign-in / sign-up card. Re-uses feature-card chrome with text-input primitives inside.
-- Properties: `backgroundColor`, `rounded`, `padding`
-
-**`ex-modal-card`** — Modal dialog surface — same chrome as feature-card with elevated shadow.
-- Properties: `backgroundColor`, `rounded`, `padding`
-
-**`ex-empty-state-card`** — Empty-state illustration frame.
-- Properties: `backgroundColor`, `rounded`, `padding`, `captionTypography`
-
-**`ex-toast`** — Toast notification surface — feature-card shape + medium shadow.
-- Properties: `backgroundColor`, `rounded`, `padding`, `typography`
-
-
-## Do's and Don'ts
-
-### Do
-- Reserve `{colors.primary}` Zapier orange for every primary CTA. The saturated orange IS the conversion signature.
-- Keep canvas WARM — `{colors.canvas}` `#fffefb` cream, not pure white. The temperature is the brand voice.
-- Set hero headlines in `{typography.display-xl}` Degular Display weight 500. Sentence-case, no uppercase.
-- Pair Degular Display (hero, eyebrow) with Inter (everything else). Two faces, two roles.
-- Use `{rounded.md}` 12 px for buttons + cards. The middle radius is the brand's signature.
-- Pair orange CTA with ink-dark text on cream backgrounds — the three-token rhythm is the brand's whole conversion story.
-
-### Don't
-- Don't replace cream canvas with pure white. The warmth is the brand.
-- Don't use pure black ink. The coffee-warmth in `#201515` carries through every text color.
-- Don't render CTAs as pills. The brand's button is 12 px rounded rectangle.
-- Don't introduce a second chromatic accent. Orange + cream + coffee is the entire palette.
-- Don't substitute Degular Display with a cool geometric sans (e.g., generic Helvetica) — the brand's display face has warm proportions that the substitute doesn't capture.
+| 断点 | 宽度 | 变化 |
+| --- | --- | --- |
+| Mobile | < 768px | Hero stacks; grids 1-up; hamburger nav. |
+| Tablet | 768–1023px | 2-up grids. |
+| Desktop | ≥ 1024px | Full grids; hero split. |

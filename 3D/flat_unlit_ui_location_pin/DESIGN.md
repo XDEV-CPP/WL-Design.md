@@ -110,3 +110,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C09"
 ---
+
+## 速读
+
+- 资产：M087 定位标记（Location Pin），类别 UI_ABSTRACT，用途 UI_MAP_MARKER，风格 FLAT_UNLIT_UI
+- 几何：CLEAN_MANIFOLD_LOW_POLY，380 三角面，247 顶点，1 级 LOD
+- 材质：2 槽，主色 #E0483A，贴图 512×512
+- 尺寸：0.1 × 0.16 × 0.03 m
+- 动画：2 段（DROP_ONCE 0-30 帧 @60fps；BOUNCE_LOOP 31-90 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `location_pin`
+- 限制：≤475 三角面，≤512 贴图，≤2 材质槽

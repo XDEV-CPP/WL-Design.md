@@ -139,3 +139,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C05"
 ---
+
+## 速读
+
+- 资产：M042 越野车（Offroad SUV），类别 VEHICLE，用途 GAME_OFFROAD_VEHICLE，风格 REALISTIC_PBR
+- 几何：QUAD_DOMINANT_MANIFOLD，32000 三角面，20800 顶点，4 级 LOD
+- 材质：4 槽，主色 #3C5238，贴图 2048×2048
+- 尺寸：2 × 1.9 × 4.85 m
+- 动画：3 段（WHEEL_ROLL 0-60 帧 @30fps；SUSPENSION_FLEX 61-100 帧 @30fps；DIFF_LOCK 101-125 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `offroad_suv`
+- 限制：≤40000 三角面，≤2048 贴图，≤4 材质槽

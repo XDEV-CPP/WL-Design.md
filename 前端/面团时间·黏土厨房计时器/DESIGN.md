@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "DOUGH TIME — a claymorphic kitchen companion"
-description: "Time/Clock style with Flexbox and Keyframe Animations."
+description: "面团时间·黏土厨房计时器：，主色 #fdf3dc，标题字体 Segoe UI Rounded，卡片圆角 16px。"
 colors:
   primary: "#fdf3dc"
   secondary: "#fff9ee"
@@ -25,44 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 面团时间·黏土厨房计时器 · DOUGH TIME — a claymorphic kitchen companion
 
-DOUGH TIME — a claymorphic kitchen companion - Time/Clock style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #fdf3dc |  |
+| secondary | #fff9ee |  |
+| tertiary | #cfe3b4 |  |
 
-- **Style:** Time/Clock
-- **Keywords:** claymorphic, kitchen, timer
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Segoe UI Rounded
 
-- **#fdf3dc**
-- **#fff9ee**
-- **#cfe3b4**
-- **#b7d496**
-- **#ffd9e0**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Segoe UI Rounded**
-- **ui-rounded**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Glow
 - Neumorphism
 - Gradients
 - Micro-animations
 - Hover Effects
-
-## Use Case
-
-Time/Clock apps, Landing pages, Experimental projects.

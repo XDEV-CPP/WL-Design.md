@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Zen / Wabi-Sabi / Ma"
-description: "Zen / Wabi-Sabi / Ma visual system, translated from the Claude Artisan catalog for use in digital products. Embraces imperfection, age, asymmetry; Generous negative space ('ma')"
+description: "禅意侘寂与间：浅色界面，画布 #f2ede4，主色 #7a4f36，正文色 #33302a，标题字体 'Shippori Mincho', serif，卡片圆角 18px。"
 colors:
   primary: "#7a4f36"
   background: "#f2ede4"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "28px"
 ---
-## Overview
 
-Zen / Wabi-Sabi / Ma visual system, translated from the Claude Artisan catalog for use in digital products. Embraces imperfection, age, asymmetry; Generous negative space ('ma')
+# 禅意侘寂与间 · Zen / Wabi-Sabi / Ma
 
-- **Category:** minimal-organic
-- **Era:** Traditional Japanese → modern
-- **Origin:** Japanese aesthetics of imperfection (wabi-sabi) and negative space (ma).
-- **Reference:** Traditional tea-ceremony aesthetics; MUJI.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Embraces imperfection, age, asymmetry
-- Generous negative space ('ma')
-- Muted natural, earthen tones
-- Calm, contemplative, handmade
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #7a4f36 |  |
+| background | #f2ede4 |  |
+| surface | #e9e1d2 |  |
+| text | #33302a |  |
+| accent | #566349 |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f2ede4
-- **surface** — #e9e1d2
-- **surface-strong** — #ded2ba
-- **border** — #c9bea9
-- **text** — #33302a
-- **text-muted** — #71685c
-- **primary** — #7a4f36
-- **accent** — #566349
-- **ink** — #4a4740
+字体族：'Shippori Mincho', serif、'Shippori Mincho', 'Noto Serif JP', 'Iowan Old Style', Georgia, serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Shippori Mincho', serif
-- Body: 'Shippori Mincho', 'Noto Serif JP', 'Iowan Old Style', Georgia, serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：12px / 28px / 56px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Embraces imperfection, age, asymmetry; Generous negative space ('ma'); Muted natural, earthen tones; Calm, contemplative, handmade; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 3px |  |
+| md | 10px |  |
+| lg | 18px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 3px, 10px, 18px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #7a4f36 | #FFFFFF |  | 10px | 28px |  |  |
+| button-secondary | #566349 | #FFFFFF |  | 10px | 28px |  |  |
+| card | #e9e1d2 | #000000 |  | 18px | 40px |  |  |
+| page | #f2ede4 | #33302a |  |  | 28px |  |  |

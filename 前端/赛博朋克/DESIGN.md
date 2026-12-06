@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Cyberpunk"
-description: "Cyberpunk visual system, translated from the Claude Artisan catalog for use in digital products. Neon glow (cyan/magenta) on near-black; Dense HUD/glitch overlays, mono type, scanlines"
+description: "赛博朋克：深色界面，画布 #05010d，主色 #00fff5，正文色 #e8f9ff，标题字体 'Orbitron', 'Rajdhani', sans-serif，卡片圆角 4px。"
 colors:
   primary: "#00fff5"
   background: "#05010d"
@@ -56,63 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Cyberpunk visual system, translated from the Claude Artisan catalog for use in digital products. Neon glow (cyan/magenta) on near-black; Dense HUD/glitch overlays, mono type, scanlines
+# 赛博朋克 · Cyberpunk
 
-- **Category:** retrofuturism
-- **Era:** 1982–present
-- **Origin:** Literary roots (Gibson 'Neuromancer' 1984); visual codex from Blade Runner (1982); revived by Cyberpunk 2077.
-- **Reference:** Blade Runner; Cyberpunk 2077 UI; Ghost in the Shell.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Neon glow (cyan/magenta) on near-black
-- Dense HUD/glitch overlays, mono type, scanlines
-- Rain-slick megacity noir, holograms
-- High-contrast, dystopian, tech-saturated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #00fff5 |  |
+| background | #05010d |  |
+| surface | #0d0221 |  |
+| text | #e8f9ff |  |
+| accent | #ff003c |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #05010d
-- **surface** — #0d0221
-- **surface-2** — #160a2b
-- **text** — #e8f9ff
-- **text-muted** — #7a8fa6
-- **primary** — #00fff5
-- **accent** — #ff003c
-- **magenta** — #ff00e6
-- **yellow** — #faff00
-- **border** — #00fff5
+字体族：'Orbitron', 'Rajdhani', sans-serif、'Rajdhani', 'Chakra Petch', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Orbitron', 'Rajdhani', sans-serif
-- Body: 'Rajdhani', 'Chakra Petch', system-ui, sans-serif
-- Mono: 'Share Tech Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Neon glow (cyan/magenta) on near-black; Dense HUD/glitch overlays, mono type, scanlines; Rain-slick megacity noir, holograms; High-contrast, dystopian, tech-saturated; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 0px |  |
+| md | 2px |  |
+| lg | 4px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 0px, 2px, 4px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #00fff5 | #000000 |  | 2px | 16px |  |  |
+| button-secondary | #ff003c | #000000 |  | 2px | 16px |  |  |
+| card | #0d0221 | #FFFFFF |  | 4px | 24px |  |  |
+| page | #05010d | #e8f9ff |  |  | 16px |  |  |

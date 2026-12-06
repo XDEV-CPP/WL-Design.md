@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Cyber Sigilism"
-description: "Cyber Sigilism visual system, translated from the Claude Artisan catalog for use in digital products. Chrome ink on near-black grounds; Spined, thorned linework and circular seals"
+description: "赛博符咒：深色界面，画布 #0e0e12，主色 #d6d8e4，正文色 #ececf2，标题字体 Georgia, serif，卡片圆角 6px。"
 colors:
   primary: "#d6d8e4"
   background: "#0e0e12"
@@ -56,60 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Cyber Sigilism visual system, translated from the Claude Artisan catalog for use in digital products. Chrome ink on near-black grounds; Spined, thorned linework and circular seals
+# 赛博符咒 · Cyber Sigilism
 
-- **Category:** niche
-- **Era:** 2020s-present
-- **Origin:** A contemporary digital subculture blending medieval-signature forms, cybernetic line work, distressed metal, and dark fashion graphics.
-- **Reference:** Contemporary fashion graphics and music visual identities using chrome sigils and cybernetic ornament.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Chrome ink on near-black grounds
-- Spined, thorned linework and circular seals
-- Tight ornamental density framed by generous dark space
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #d6d8e4 |  |
+| background | #0e0e12 |  |
+| surface | #17171d |  |
+| text | #ececf2 |  |
+| accent | #b068ff |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #0e0e12
-- **surface** — #17171d
-- **surface-2** — #282832
-- **text** — #ececf2
-- **text-muted** — #aaaab8
-- **primary** — #d6d8e4
-- **accent** — #b068ff
-- **chrome** — #7d8495
+字体族：Georgia, serif、Arial, Helvetica, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: Georgia, serif
-- Body: Arial, Helvetica, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Chrome ink on near-black grounds; Spined, thorned linework and circular seals; Tight ornamental density framed by generous dark space; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 2px |  |
+| lg | 6px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 0, 2px, 6px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #d6d8e4 | #000000 |  | 2px | 16px |  |  |
+| button-secondary | #b068ff | #000000 |  | 2px | 16px |  |  |
+| card | #17171d | #FFFFFF |  | 6px | 24px |  |  |
+| page | #0e0e12 | #ececf2 |  |  | 16px |  |  |

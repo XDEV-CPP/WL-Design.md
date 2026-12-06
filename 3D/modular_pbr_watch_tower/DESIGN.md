@@ -121,3 +121,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C04"
 ---
+
+## 速读
+
+- 资产：M034 塔楼（Watch Tower），类别 ARCHITECTURE，用途 FORTIFICATION_TOWER，风格 MODULAR_PBR
+- 几何：MANIFOLD_GRID_ALIGNED，16000 三角面，10400 顶点，4 级 LOD
+- 材质：3 槽，主色 #8E8B84，贴图 2048×2048
+- 尺寸：5 × 14 × 5 m
+- 动画：2 段（GATE_LIFT 0-50 帧 @30fps；BELL_RING 51-90 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `watch_tower`
+- 限制：≤20000 三角面，≤2048 贴图，≤3 材质槽

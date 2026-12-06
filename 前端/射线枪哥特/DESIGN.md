@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Raygun Gothic"
-description: "Raygun Gothic visual system, translated from the Claude Artisan catalog for use in digital products. Sleek rockets, ray guns, chrome fins; Streamlined optimistic space age"
+description: "射线枪哥特：深色界面，画布 #0b1e3d，主色 #ff5a36，正文色 #f2f6ff，标题字体 'Broadway', 'Futura', 'Arial Black', sans-serif，卡片圆角 999px。"
 colors:
   primary: "#ff5a36"
   background: "#0b1e3d"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Raygun Gothic visual system, translated from the Claude Artisan catalog for use in digital products. Sleek rockets, ray guns, chrome fins; Streamlined optimistic space age
+# 射线枪哥特 · Raygun Gothic
 
-- **Category:** retrofuturism
-- **Era:** 1930s–1960s (revived)
-- **Origin:** Term popularized by William Gibson; pulp sci-fi + Googie.
-- **Reference:** The Jetsons; Forbidden Planet; Tomorrowland.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Sleek rockets, ray guns, chrome fins
-- Streamlined optimistic space age
-- Bold geometric sans + starbursts
-- 1950s 'World of Tomorrow' futurism
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #ff5a36 |  |
+| background | #0b1e3d |  |
+| surface | #12315e |  |
+| text | #f2f6ff |  |
+| accent | #2ee6d0 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #0b1e3d
-- **surface** — #12315e
-- **surface-strong** — #1a4180
-- **border** — #8fb4e6
-- **text** — #f2f6ff
-- **text-muted** — #aac2e8
-- **primary** — #ff5a36
-- **accent** — #2ee6d0
-- **chrome** — #c9d6e8
+字体族：'Broadway', 'Futura', 'Arial Black', sans-serif、'Century Gothic', 'Futura', 'Poppins', sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Broadway', 'Futura', 'Arial Black', sans-serif
-- Body: 'Century Gothic', 'Futura', 'Poppins', sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Sleek rockets, ray guns, chrome fins; Streamlined optimistic space age; Bold geometric sans + starbursts; 1950s 'World of Tomorrow' futurism; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 12px |  |
+| lg | 999px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 4px, 12px, 999px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #ff5a36 | #000000 |  | 12px | 16px |  |  |
+| button-secondary | #2ee6d0 | #000000 |  | 12px | 16px |  |  |
+| card | #12315e | #FFFFFF |  | 999px | 24px |  |  |
+| page | #0b1e3d | #f2f6ff |  |  | 16px |  |  |

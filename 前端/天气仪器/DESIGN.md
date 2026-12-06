@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "TEMPER — a weather instrument"
-description: "Weather/Nature style with CSS Grid and Flexbox."
+description: "天气仪器：，主色 #DCE3F2，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#DCE3F2"
   secondary: "#7C87A6"
@@ -25,37 +25,40 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 天气仪器 · TEMPER — a weather instrument
 
-TEMPER — a weather instrument - Weather/Nature style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #DCE3F2 |  |
+| secondary | #7C87A6 |  |
+| tertiary | #9FD8FF |  |
 
-- **Style:** Weather/Nature
-- **Keywords:** weather, orb
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#DCE3F2**
-- **#7C87A6**
-- **#9FD8FF**
-- **#1A2238**
-- **#141B2E**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Backdrop Filter, Blend Modes, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glow
@@ -63,7 +66,3 @@ TEMPER — a weather instrument - Weather/Nature style from the 2020s Contempora
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Weather/Nature apps, Landing pages, Experimental projects.

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "HERBARIUM — folio XII"
-description: "Scientific style with Flexbox and Backdrop Filter."
+description: "植物标本馆·第十二册：，主色 #262017，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#262017"
   secondary: "#3d3428"
@@ -25,38 +25,40 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 植物标本馆·第十二册 · HERBARIUM — folio XII
 
-HERBARIUM — folio XII - Scientific style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #262017 |  |
+| secondary | #3d3428 |  |
+| tertiary | #3a2f22 |  |
 
-- **Style:** Scientific
-- **Keywords:** herbarium, specimen, plates
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#262017**
-- **#3d3428**
-- **#3a2f22**
-- **#2c2318**
-- **#46392a**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
-- **Segoe Script**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
@@ -64,7 +66,3 @@ HERBARIUM — folio XII - Scientific style from the 2020s Contemporary era.
 - Gradients
 - 3D/Parallax
 - Hover Effects
-
-## Use Case
-
-Scientific apps, Landing pages, Experimental projects.

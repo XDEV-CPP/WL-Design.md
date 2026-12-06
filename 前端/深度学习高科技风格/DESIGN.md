@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Estilo Deep Learning High-Tech"
-description: "High-tech AI platform landing page. Ideal for landing pages, modern websites. AI-ready template."
+description: "深度学习高科技风格：浅色界面，画布 #00BFFF，主色 #76B900，标题字体 Roboto Mono。"
 colors:
   primary: "#76B900"
   secondary: "#2A2A2A"
@@ -25,107 +25,53 @@ components:
     padding: 12px
 ---
 
-## Overview
+# 深度学习高科技风格 · Estilo Deep Learning High-Tech
 
-High-tech AI platform landing page. Ideal for landing pages, modern websites. AI-ready template. The visual language of AI didn't emerge from design studios. It came from research papers. NVIDIA's green-black palette and angular geometry became shorthand for 'computational power' long before anyone thought to codify it. DeepMind went the other direction — clean, almost clinical whites with those signature node-and-edge diagrams that made neural architectures feel tangible. Both approaches worked because they solved the same problem: how do you make invisible intelligence visible?
+## 颜色
 
-Neural network diagrams crossed over from technical documentation into brand identity somewhere around 2016. Suddenly every ML startup had interconnected nodes in their hero section. The good ones abstracted it — subtle, geometric, suggestive of complexity without being literal. The bad ones looked like textbook figures with a gradient slapped on.
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #76B900 |  |
+| secondary | #2A2A2A |  |
+| tertiary | #FFFFFF |  |
+| neutral | #4A4A4A |  |
+| surface | #00BFFF |  |
+| accent | #BDBDBD |  |
 
-What solidified was an 'intelligence aesthetic': dark backgrounds suggesting depth, accent colors that pulse or glow (implying activity), and typography that leans monospace or geometric sans. It's a language that says 'something is thinking here.' The best implementations feel alive without being noisy — restrained motion, data-driven animation, interfaces that breathe.
+## 字体
 
-- Density: 5/10 — Balanced
-- Variance: 4/10 — Moderate
-- Motion: 8/10 — Cinematic
+字体族：Roboto Mono
 
-- **Style:** High-Tech, Dark, Professional
-- **Keywords:** AI, deep learning, accelerated computing, neural networks, data science, futuristic, powerful, precise, dark mode
-- **Era:** 2026+ AI Dominance
-- **Light/Dark:** ✗ No / ✓ Full
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Colors
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Verde Vibrante** (#76B900) — Primary surface or dominant color
-- **Carvão** (#2A2A2A) — Secondary surface or text color
-- **Branco Puro** (#FFFFFF) — Light surface, card backgrounds
-- **Cinza Frio** (#4A4A4A) — Secondary text, borders, muted elements
-- **Azul Elétrico** (#00BFFF) — Secondary accent
-- **Cinza Claro** (#BDBDBD) — Secondary text, borders, muted elements
-- **Preto Profundo** (#1A1A1A) — Primary background surface
-- **Verde Circuito** (#6EFA5F) — Success states, positive indicators
+## 间距与布局
 
+- Grid: CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
+- Spacing rhythm: Balanced. Base unit: 0.5rem (8px).
+- Section vertical gaps: clamp(4rem, 8vw, 8rem).
+- Feature sections: Zig-zag alternating text+image rows. No 3-equal-columns.
+- Mobile collapse: All multi-column layouts collapse below 768px. No horizontal overflow.
+- z-index contract: base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
 
-## Typography
+## 组件
 
-- **Display / Hero:** Roboto Mono — Weight 700, tight tracking, used for headline impact
-- **Body:** Roboto Mono — Weight 400, 16px/1.6 line-height, max 72ch per line
-- **UI Labels / Captions:** Roboto Mono — 0.875rem, weight 500, slight letter-spacing
-- **Monospace:** Roboto Mono — Used for code, metadata, and technical values
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #76B900 | #4A4A4A |  |  | 12px |  |  |
 
-Scale:
-- Hero: clamp(2.5rem, 5vw, 4rem)
+## 其他参数
+
+- UI Labels / Captions: Roboto Mono — 0.875rem, weight 500, slight letter-spacing
 - H1: 2.25rem
-- H2: 1.5rem
-- Body: 1rem / 1.6
-- Small: 0.875rem
-
-
-## Layout
-
-- **Grid:** CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
-- **Spacing rhythm:** Balanced. Base unit: 0.5rem (8px).
-- **Section vertical gaps:** clamp(4rem, 8vw, 8rem).
-- **Hero layout:** Split-screen (text left, visual right).
-- **Feature sections:** Zig-zag alternating text+image rows. No 3-equal-columns.
-- **Mobile collapse:** All multi-column layouts collapse below 768px. No horizontal overflow.
-- **z-index contract:** base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
-
-
-## Elevation & Depth
-
-Animações de redes neurais, visualização de fluxo de dados, brilhos sutis, gradientes suaves, tipografia técnica, elementos 3D interativos (WebGL), micro-interações precisas.
-
-- **Physics:** Spring — stiffness 120, damping 20. Confident, weighted transitions.
-- **Entry animations:** Fade + translate-Y (16px → 0) over 540ms ease-out. Staggered cascades for lists: 120ms between items.
-- **Hover states:** Scale(1.03) + shadow lift over 200ms.
-- **Page transitions:** Fade + slide (300ms).
-- **Performance:** Only transform and opacity animated. No layout-triggering properties.
-
-
-## Shapes
-
-Base corner radius: 8px. See rounded tokens in front matter for the full scale.
-
-
-## Components
-
-- **Primary Button:** Subtly rounded (0.5rem) shape. Accent color fill. Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press. Font weight 600. No outer glows.
-- **Secondary / Ghost Button:** Outline variant. 1.5px border in muted color. Text in primary color. Hover: subtle background fill.
-- **Cards:** Subtly rounded (0.5rem) corners. Surface background. Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
-- **Inputs:** Label above input. 1px border stroke. Focus ring: 2px accent color offset 2px. Error text below in semantic red. No floating labels.
-- **Navigation:** Primary surface background. Active item: accent color indicator. Font weight 500 when active.
-- **Skeletons:** Shimmer animation matching component dimensions. No circular spinners.
-- **Empty States:** Icon-based composition with descriptive text and action button.
-
-
-## Do's and Don'ts
-
-- No emojis in UI — use icon system only (Lucide, Heroicons)
-- No pure white (#FFFFFF) backgrounds — use off-white or dark surfaces
+- Entry animations: Fade + translate-Y (16px → 0) over 540ms ease-out. Staggered cascades for lists: 120ms between items.
+- Hover states: Scale(1.03) + shadow lift over 200ms.
+- Page transitions: Fade + slide (300ms).
+- Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press.
+- 1.5px border in muted color.
+- Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
 - No oversaturated accent colors (saturation cap: 80%)
-- No 3-column equal-width feature layouts — use zig-zag or asymmetric grid
-- No `h-screen` — use `min-h-[100dvh]`
-- No AI copywriting clichés: "Elevate", "Seamless", "Unleash", "Next-Gen"
-- No broken external image links — use picsum.photos or inline SVG
-- No generic lorem ipsum in demos
-
-- Do Animações de rede neural
-- Do Brilho verde sutil
-- Do Layout escuro e profissional
-- Do Tipografia técnica
-- Do Elementos 3D
-- Do Foco em IA e dados.
-
-
-## Use Case
-
-Landing pages, Modern websites

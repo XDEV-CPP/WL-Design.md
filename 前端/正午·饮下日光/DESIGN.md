@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "NOON — drink the daylight"
-description: "Glassmorphism style with CSS Grid and Flexbox."
+description: "正午·饮下日光：，主色 #FFB23E，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#FFB23E"
   secondary: "#B892FF"
@@ -25,36 +25,40 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 正午·饮下日光 · NOON — drink the daylight
 
-NOON — drink the daylight - Glassmorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #FFB23E |  |
+| secondary | #B892FF |  |
+| tertiary | #5EEAD4 |  |
 
-- **Style:** Glassmorphism
-- **Keywords:** liquid, chrome, hero
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#FFB23E**
-- **#B892FF**
-- **#5EEAD4**
-- **#1B1230**
-- **#221533**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Backdrop Filter, Blend Modes, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius, Aspect Ratio, CSS Masks
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glow
@@ -63,7 +67,3 @@ NOON — drink the daylight - Glassmorphism style from the 2020s Digital era.
 - Gradients
 - 3D/Parallax
 - Hover Effects
-
-## Use Case
-
-Glassmorphism apps, Landing pages, Experimental projects.

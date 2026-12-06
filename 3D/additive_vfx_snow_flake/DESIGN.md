@@ -98,3 +98,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C10"
 ---
+
+## 速读
+
+- 资产：M097 雪花片（Snow Flake），类别 VFX_SCENE，用途 VFX_WEATHER_SNOW，风格 ADDITIVE_VFX
+- 几何：CARD_BILLBOARD_VOLUME，180 三角面，117 顶点，1 级 LOD
+- 材质：2 槽，主色 #FFFFFF，贴图 512×512
+- 尺寸：6 × 6 × 0.1 m
+- 动画：1 段（FALL_LOOP 0-150 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `snow_flake`
+- 限制：≤225 三角面，≤512 贴图，≤2 材质槽

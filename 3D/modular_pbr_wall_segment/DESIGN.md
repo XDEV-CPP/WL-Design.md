@@ -112,3 +112,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C04"
 ---
+
+## 速读
+
+- 资产：M037 围墙段（Wall Segment），类别 ARCHITECTURE，用途 PERIMETER_WALL_MODULE，风格 MODULAR_PBR
+- 几何：MANIFOLD_GRID_ALIGNED，2400 三角面，1560 顶点，2 级 LOD
+- 材质：3 槽，主色 #9A5238，贴图 2048×2048
+- 尺寸：4 × 2.5 × 0.35 m
+- 动画：1 段（STATIC 0-1 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `wall_segment`
+- 限制：≤3000 三角面，≤2048 贴图，≤3 材质槽

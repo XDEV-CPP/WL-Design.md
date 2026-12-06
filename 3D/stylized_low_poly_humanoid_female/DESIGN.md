@@ -125,3 +125,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C01"
 ---
+
+## 速读
+
+- 资产：M002 人形女性角色（Humanoid Female Character），类别 CHARACTER，用途 GAME_COMPANION_NPC，风格 STYLIZED_LOW_POLY
+- 几何：QUAD_DOMINANT_MANIFOLD，13500 三角面，8775 顶点，3 级 LOD
+- 材质：3 槽，主色 #8C3A5B，贴图 2048×2048
+- 尺寸：0.55 × 1.68 × 0.38 m
+- 动画：3 段（IDLE_BREATH 0-90 帧 @30fps；RUN_LOOP 91-150 帧 @30fps；TURN_180 151-175 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `humanoid_female`
+- 限制：≤16875 三角面，≤2048 贴图，≤3 材质槽

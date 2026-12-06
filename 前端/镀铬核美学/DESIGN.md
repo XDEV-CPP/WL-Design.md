@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Chromecore"
-description: "Chromecore visual system, translated from the Claude Artisan catalog for use in digital products. Liquid/reflective chrome surfaces and type; Silver, mercury, iridescent reflections"
+description: "镀铬核美学：浅色界面，画布 #e8eaf0，主色 #a78bfa，正文色 #1c1b2e，标题字体 'Segoe UI', 'Trebuchet MS', system-ui, sans-serif，卡片圆角 44px。"
 colors:
   primary: "#a78bfa"
   background: "#e8eaf0"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Chromecore visual system, translated from the Claude Artisan catalog for use in digital products. Liquid/reflective chrome surfaces and type; Silver, mercury, iridescent reflections
+# 镀铬核美学 · Chromecore
 
-- **Category:** retrofuturism
-- **Era:** 2020s (evokes Y2K)
-- **Origin:** Revived Y2K metallic aesthetic.
-- **Reference:** 2020s album covers; fashion (Balenciaga, Rui).
-- **Structural base:** superfície material com conteúdo em camadas
+## 颜色
 
-**Defining traits:**
-- Liquid/reflective chrome surfaces and type
-- Silver, mercury, iridescent reflections
-- Blobby metallic 3D forms
-- Futuristic, sleek, cold
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #a78bfa |  |
+| background | #e8eaf0 |  |
+| surface | #f4f5f9 |  |
+| text | #1c1b2e |  |
+| accent | #f472b6 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #e8eaf0
-- **surface** — #f4f5f9
-- **surface-strong** — #ffffff
-- **border** — #c3c8d6
-- **text** — #1c1b2e
-- **text-muted** — #4a4866
-- **primary** — #a78bfa
-- **accent** — #f472b6
-- **mint** — #5eead4
+字体族：'Segoe UI', 'Trebuchet MS', system-ui, sans-serif、'Segoe UI', 'Helvetica Neue', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Segoe UI', 'Trebuchet MS', system-ui, sans-serif
-- Body: 'Segoe UI', 'Helvetica Neue', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- superfície material com conteúdo em camadas
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Liquid/reflective chrome surfaces and type; Silver, mercury, iridescent reflections; Blobby metallic 3D forms; Futuristic, sleek, cold; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 16px |  |
+| md | 28px |  |
+| lg | 44px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 16px, 28px, 44px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #a78bfa | #000000 |  | 28px | 16px |  |  |
+| button-secondary | #f472b6 | #000000 |  | 28px | 16px |  |  |
+| card | #f4f5f9 | #000000 |  | 44px | 24px |  |  |
+| page | #e8eaf0 | #1c1b2e |  |  | 16px |  |  |

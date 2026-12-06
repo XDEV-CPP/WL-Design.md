@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "CYBERDECK // NIGHT CITY"
-description: "Cyberpunk style with Flexbox and Keyframe Animations."
+description: "夜之城赛博终端：，主色 #050607，标题字体 Courier New，卡片圆角 16px。"
 colors:
   primary: "#050607"
   secondary: "#33ff66"
@@ -25,42 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 夜之城赛博终端 · CYBERDECK // NIGHT CITY
 
-CYBERDECK // NIGHT CITY - Cyberpunk style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #050607 |  |
+| secondary | #33ff66 |  |
+| tertiary | #1d3a24 |  |
 
-- **Style:** Cyberpunk
-- **Keywords:** cyberdeck, terminal
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Courier New
 
-- **#050607**
-- **#33ff66**
-- **#1d3a24**
-- **#2b8f4b**
-- **#1d5c33**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Glow
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Cyberpunk apps, Landing pages, Experimental projects.

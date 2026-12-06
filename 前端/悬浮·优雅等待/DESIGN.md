@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "SUSPENSION — a study of beautiful waiting"
-description: "Interactive/Animated style with Flexbox and Keyframe Animations."
+description: "悬浮·优雅等待：，主色 #17181c，标题字体 ui-monospace，卡片圆角 16px。"
 colors:
   primary: "#17181c"
   secondary: "#101116"
@@ -25,41 +25,40 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 悬浮·优雅等待 · SUSPENSION — a study of beautiful waiting
 
-SUSPENSION — a study of beautiful waiting - Interactive/Animated style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #17181c |  |
+| secondary | #101116 |  |
+| tertiary | #ff7a3d |  |
 
-- **Style:** Interactive/Animated
-- **Keywords:** fluid, spinner, loader
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：ui-monospace
 
-- **#17181c**
-- **#101116**
-- **#ff7a3d**
-- **#ffb43d**
-- **#c9cbd4**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **ui-monospace**
-- **inherit**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Keyframe Animations, Transitions, Transforms, Gradients, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Interactive/Animated apps, Landing pages, Experimental projects.

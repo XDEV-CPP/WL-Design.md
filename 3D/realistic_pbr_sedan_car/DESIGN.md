@@ -139,3 +139,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C05"
 ---
+
+## 速读
+
+- 资产：M041 四门轿车（Sedan Car），类别 VEHICLE，用途 GAME_DRIVABLE_SEDAN，风格 REALISTIC_PBR
+- 几何：QUAD_DOMINANT_MANIFOLD，28000 三角面，18200 顶点，4 级 LOD
+- 材质：4 槽，主色 #B22222，贴图 2048×2048
+- 尺寸：1.85 × 1.45 × 4.6 m
+- 动画：3 段（WHEEL_ROLL 0-60 帧 @30fps；STEER_LEFT 61-90 帧 @30fps；DOOR_OPEN 91-125 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `sedan_car`
+- 限制：≤35000 三角面，≤2048 贴图，≤4 材质槽

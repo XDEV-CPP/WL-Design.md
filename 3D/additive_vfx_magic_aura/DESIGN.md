@@ -109,3 +109,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C10"
 ---
+
+## 速读
+
+- 资产：M094 魔法光环（Magic Aura），类别 VFX_SCENE，用途 VFX_CHARACTER_AURA，风格 ADDITIVE_VFX
+- 几何：CARD_BILLBOARD_VOLUME，360 三角面，234 顶点，1 级 LOD
+- 材质：2 槽，主色 #7F4FD8，贴图 512×512
+- 尺寸：1.2 × 1.8 × 1.2 m
+- 动画：2 段（PULSE_LOOP 0-90 帧 @60fps；FADE_ONCE 91-130 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `magic_aura`
+- 限制：≤450 三角面，≤512 贴图，≤2 材质槽

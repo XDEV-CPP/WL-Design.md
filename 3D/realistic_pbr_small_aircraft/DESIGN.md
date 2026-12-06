@@ -139,3 +139,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C05"
 ---
+
+## 速读
+
+- 资产：M047 小型飞机（Small Aircraft），类别 VEHICLE，用途 FLIGHT_SIM_AIRCRAFT，风格 REALISTIC_PBR
+- 几何：QUAD_DOMINANT_MANIFOLD，24000 三角面，15600 顶点，4 级 LOD
+- 材质：4 槽，主色 #E8E8E4，贴图 2048×2048
+- 尺寸：11 × 3.2 × 8.2 m
+- 动画：3 段（PROP_SPIN 0-60 帧 @30fps；AILERON_ROLL 61-90 帧 @30fps；FLAP_DEPLOY 91-120 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `small_aircraft`
+- 限制：≤30000 三角面，≤2048 贴图，≤4 材质槽

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Kidcore"
-description: "Kidcore visual system, translated from the Claude Artisan catalog for use in digital products. Primary-color rainbows, stars, smileys; Toy/cartoon motifs, stickers"
+description: "童趣核：浅色界面，画布 #fffdf0，主色 #ff5757，正文色 #1a1a1a，标题字体 'Fredoka', 'Baloo 2', system-ui, sans-serif，卡片圆角 22px。"
 colors:
   primary: "#ff5757"
   background: "#fffdf0"
@@ -56,67 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Kidcore visual system, translated from the Claude Artisan catalog for use in digital products. Primary-color rainbows, stars, smileys; Toy/cartoon motifs, stickers
+# 童趣核 · Kidcore
 
-- **Category:** niche
-- **Era:** 2018–present
-- **Origin:** Nostalgia for 90s/00s childhood.
-- **Reference:** 90s kids' TV; Lisa Frank-adjacent.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Primary-color rainbows, stars, smileys
-- Toy/cartoon motifs, stickers
-- Chunky bubbly type
-- Playful, nostalgic, hyper
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #ff5757 |  |
+| background | #fffdf0 |  |
+| surface | #ffffff |  |
+| text | #1a1a1a |  |
+| accent | #3dd9eb |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #fffdf0
-- **surface** — #ffffff
-- **surface-strong** — #fff6cf
-- **border** — #1a1a1a
-- **text** — #1a1a1a
-- **text-muted** — #55524a
-- **primary** — #ff5757
-- **accent** — #3dd9eb
-- **rainbow-1** — #ff5757
-- **rainbow-2** — #ffb703
-- **rainbow-3** — #ffe74c
-- **rainbow-4** — #4dd671
-- **rainbow-5** — #3dd9eb
-- **rainbow-6** — #a06cff
+字体族：'Fredoka', 'Baloo 2', system-ui, sans-serif、'Baloo 2', 'Comic Neue', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Fredoka', 'Baloo 2', system-ui, sans-serif
-- Body: 'Baloo 2', 'Comic Neue', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Primary-color rainbows, stars, smileys; Toy/cartoon motifs, stickers; Chunky bubbly type; Playful, nostalgic, hyper; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 10px |  |
+| md | 16px |  |
+| lg | 22px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 10px, 16px, 22px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #ff5757 | #000000 |  | 16px | 16px |  |  |
+| button-secondary | #3dd9eb | #000000 |  | 16px | 16px |  |  |
+| card | #ffffff | #000000 |  | 22px | 24px |  |  |
+| page | #fffdf0 | #1a1a1a |  |  | 16px |  |  |

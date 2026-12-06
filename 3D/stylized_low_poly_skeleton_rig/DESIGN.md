@@ -124,3 +124,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C01"
 ---
+
+## 速读
+
+- 资产：M010 骨骼骨架（Skeleton Rig），类别 CHARACTER，用途 GAME_UNDEAD_ENEMY，风格 STYLIZED_LOW_POLY
+- 几何：TRIANGULATED_ORGANIC，5200 三角面，3380 顶点，3 级 LOD
+- 材质：3 槽，主色 #DED6BE，贴图 2048×2048
+- 尺寸：0.5 × 1.75 × 0.35 m
+- 动画：3 段（IDLE_RATTLE 0-60 帧 @30fps；WALK_LOOP 61-120 帧 @30fps；COLLAPSE_ONCE 121-150 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `skeleton_rig`
+- 限制：≤6500 三角面，≤2048 贴图，≤3 材质槽

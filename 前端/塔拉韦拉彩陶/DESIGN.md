@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Talavera"
-description: "Talavera visual system, translated from the Claude Artisan catalog for use in digital products. Bold cobalt blue and white base with vivid multicolor floral/geometric motifs; Glossy, glazed-tile surface sheen"
+description: "塔拉韦拉彩陶：浅色界面，画布 #f5f2ea，主色 #0b2f52，正文色 #0b2f52，标题字体 'Playfair Display', 'Fraunces', serif，卡片圆角 28px。"
 colors:
   primary: "#0b2f52"
   background: "#f5f2ea"
@@ -56,61 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Talavera visual system, translated from the Claude Artisan catalog for use in digital products. Bold cobalt blue and white base with vivid multicolor floral/geometric motifs; Glossy, glazed-tile surface sheen
+# 塔拉韦拉彩陶 · Talavera
 
-- **Category:** niche
-- **Era:** 16th century-present
-- **Origin:** Hand-painted, tin-glazed (majolica-style) ceramic tradition centered in Puebla, Mexico, blending Spanish-Moorish ceramic technique with Indigenous Mexican craft under a protected Denominación de Origen.
-- **Reference:** Puebla's Talavera-tiled church façades and courtyards; Uriarte Talavera workshop pieces; hand-painted Talavera tableware.
-- **Structural base:** grade modular responsiva
+## 颜色
 
-**Defining traits:**
-- Bold cobalt blue and white base with vivid multicolor floral/geometric motifs
-- Glossy, glazed-tile surface sheen
-- Thick, confident hand-painted outlines and cheerful maximalist ornament edge-to-edge
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0b2f52 |  |
+| background | #f5f2ea |  |
+| surface | #ffffff |  |
+| text | #0b2f52 |  |
+| accent | #d94f2b |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f5f2ea
-- **surface** — #ffffff
-- **surface-2** — #e7edf2
-- **text** — #0b2f52
-- **text-muted** — #3d5a75
-- **primary** — #0b2f52
-- **accent** — #d94f2b
-- **yellow** — #f2b705
-- **green** — #3f7d4c
+字体族：'Playfair Display', 'Fraunces', serif、'Fraunces', 'Playfair Display', system-ui, serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Playfair Display', 'Fraunces', serif
-- Body: 'Fraunces', 'Playfair Display', system-ui, serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- grade modular responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Bold cobalt blue and white base with vivid multicolor floral/geometric motifs; Glossy, glazed-tile surface sheen; Thick, confident hand-painted outlines and cheerful maximalist ornament edge-to-edge; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 8px |  |
+| md | 16px |  |
+| lg | 28px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 8px, 16px, 28px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #0b2f52 | #FFFFFF |  | 16px | 16px |  |  |
+| button-secondary | #d94f2b | #000000 |  | 16px | 16px |  |  |
+| card | #ffffff | #000000 |  | 28px | 24px |  |  |
+| page | #f5f2ea | #0b2f52 |  |  | 16px |  |  |

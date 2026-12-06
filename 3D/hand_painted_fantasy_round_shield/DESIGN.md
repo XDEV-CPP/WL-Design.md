@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C02"
 ---
+
+## 速读
+
+- 资产：M012 圆盾（Round Shield），类别 PROPS，用途 DEFENSIVE_EQUIPMENT，风格 HAND_PAINTED_FANTASY
+- 几何：MANIFOLD_HARD_SURFACE，2200 三角面，1430 顶点，2 级 LOD
+- 材质：3 槽，主色 #7A5230，贴图 1024×1024
+- 尺寸：0.62 × 0.62 × 0.1 m
+- 动画：2 段（RAISE_ONCE 0-20 帧 @30fps；BASH_ONCE 21-40 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `round_shield`
+- 限制：≤2750 三角面，≤1024 贴图，≤3 材质槽

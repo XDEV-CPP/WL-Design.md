@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "SPROUT STREET — pixel plant nursery"
-description: "Retro style with Flexbox and Transitions."
+description: "萌芽街·像素植物苗圃：，主色 #2a1f30，标题字体 Courier New，卡片圆角 16px。"
 colors:
   primary: "#2a1f30"
   secondary: "#e8d8f0"
@@ -25,39 +25,39 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 萌芽街·像素植物苗圃 · SPROUT STREET — pixel plant nursery
 
-SPROUT STREET — pixel plant nursery - Retro style from the 1990s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #2a1f30 |  |
+| secondary | #e8d8f0 |  |
+| tertiary | #3a2a40 |  |
 
-- **Style:** Retro
-- **Keywords:** pixel, plant, nursery
-- **Era:** 1990s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Courier New
 
-- **#2a1f30**
-- **#e8d8f0**
-- **#3a2a40**
-- **#1c1420**
-- **#ffe08a**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Transitions, Transforms, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Hover Effects
-
-## Use Case
-
-Retro apps, Landing pages, Experimental projects.

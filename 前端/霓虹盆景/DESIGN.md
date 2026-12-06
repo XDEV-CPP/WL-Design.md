@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "NEON BONSAI — a living tree instrument"
-description: "Audio/Music style with Flexbox and Backdrop Filter."
+description: "霓虹盆景：，主色 #9be8ff，标题字体 Segoe UI，卡片圆角 16px。"
 colors:
   primary: "#9be8ff"
   secondary: "#4dd8ff"
@@ -25,43 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 霓虹盆景 · NEON BONSAI — a living tree instrument
 
-NEON BONSAI — a living tree instrument - Audio/Music style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #9be8ff |  |
+| secondary | #4dd8ff |  |
+| tertiary | #050608 |  |
 
-- **Style:** Audio/Music
-- **Keywords:** synth, bonsai
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Segoe UI
 
-- **#9be8ff**
-- **#4dd8ff**
-- **#050608**
-- **#cfe9f5**
-- **#fff**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Segoe UI**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Gradients, Box Shadows, Text Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glow
 - Glass Effect
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Audio/Music apps, Landing pages, Experimental projects.

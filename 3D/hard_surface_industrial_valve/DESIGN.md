@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C07"
 ---
+
+## 速读
+
+- 资产：M066 阀门（Valve），类别 INDUSTRIAL，用途 PLANT_CONTROL_VALVE，风格 HARD_SURFACE_INDUSTRIAL
+- 几何：MANIFOLD_HARD_SURFACE，2600 三角面，1690 顶点，2 级 LOD
+- 材质：3 槽，主色 #5A5E62，贴图 2048×2048
+- 尺寸：0.4 × 0.55 × 0.4 m
+- 动画：2 段（OPEN_TURN 0-60 帧 @30fps；CLOSE_TURN 61-120 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `valve`
+- 限制：≤3250 三角面，≤2048 贴图，≤3 材质槽

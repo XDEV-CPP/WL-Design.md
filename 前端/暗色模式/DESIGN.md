@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Dark Mode"
-description: "Dark Mode visual system, translated from the Claude Artisan catalog for use in digital products. Dark neutral backgrounds (#0d0d12-ish, not pure black); Desaturated accent colors to avoid vibration"
+description: "暗色模式：深色界面，画布 #0c0c10，主色 #7c9cff，正文色 #e8e8ec，标题字体 'Inter', system-ui, sans-serif，卡片圆角 16px。"
 colors:
   primary: "#7c9cff"
   background: "#0c0c10"
@@ -56,61 +56,57 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Dark Mode visual system, translated from the Claude Artisan catalog for use in digital products. Dark neutral backgrounds (#0d0d12-ish, not pure black); Desaturated accent colors to avoid vibration
+# 暗色模式 · Dark Mode
 
-- **Category:** minimal-organic
-- **Era:** 2018–present
-- **Origin:** Mainstreamed by iOS/Android/macOS dark themes (2018–2019).
-- **Reference:** System dark modes; Linear; developer tools.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Dark neutral backgrounds (#0d0d12-ish, not pure black)
-- Desaturated accent colors to avoid vibration
-- Elevation via lighter surfaces, not shadow
-- Reduced eye strain, OLED-friendly
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #7c9cff |  |
+| background | #0c0c10 |  |
+| surface | #16161c |  |
+| text | #e8e8ec |  |
+| accent | #7fd9c4 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #0c0c10
-- **surface** — #16161c
-- **surface-strong** — #1e1e26
-- **border** — rgba(255,255,255,0.09)
-- **text** — #e8e8ec
-- **text-muted** — #9a9aa5
-- **primary** — #7c9cff
-- **accent** — #7fd9c4
+字体族：'Inter', system-ui, sans-serif、'Inter', -apple-system, system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Inter', system-ui, sans-serif
-- Body: 'Inter', -apple-system, system-ui, sans-serif
-- Mono: 'JetBrains Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Dark neutral backgrounds (#0d0d12-ish, not pure black); Desaturated accent colors to avoid vibration; Elevation via lighter surfaces, not shadow; Reduced eye strain, OLED-friendly
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
 
-## Shapes
+## 组件
+
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #7c9cff | #000000 |  | 8px | 16px |  |  |
+| button-secondary | #7fd9c4 | #000000 |  | 8px | 16px |  |  |
+| card | #16161c | #FFFFFF |  | 16px | 24px |  |  |
+| page | #0c0c10 | #e8e8ec |  |  | 16px |  |  |
+
+## 其他参数
 
 - Radius scale: 0 1px 2px rgba(0,0,0,0.4), 0 4px 10px rgba(0,0,0,0.45), 0 12px 28px rgba(0,0,0,0.5).
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.

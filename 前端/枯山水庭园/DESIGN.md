@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "KARESANSUI — a dry garden"
-description: "Minimal/Zen style with Flexbox and Backdrop Filter."
+description: "枯山水庭园：，主色 #F4EEE1，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#F4EEE1"
   secondary: "#EDE5D3"
@@ -25,46 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 枯山水庭园 · KARESANSUI — a dry garden
 
-KARESANSUI — a dry garden - Minimal/Zen style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #F4EEE1 |  |
+| secondary | #EDE5D3 |  |
+| tertiary | #2B2721 |  |
 
-- **Style:** Minimal/Zen
-- **Keywords:** karesansui, garden
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#F4EEE1**
-- **#EDE5D3**
-- **#2B2721**
-- **#6B6154**
-- **#E8DCC8**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
-- **Georgia**
-- **inherit**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Minimal/Zen apps, Landing pages, Experimental projects.

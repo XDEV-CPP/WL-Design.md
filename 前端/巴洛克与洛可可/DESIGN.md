@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Baroque / Rococo"
-description: "Baroque / Rococo visual system, translated from the Claude Artisan catalog for use in digital products. Lavish ornament, scrollwork, gilding; Dramatic light/shadow (Baroque) or pastel frivolity (Rococo)"
+description: "巴洛克与洛可可：深色界面，画布 #2a1116，主色 #8c1c2b，正文色 #f3e6d0，标题字体 'Cinzel Decorative', 'Playfair Display', Georgia, serif，卡片圆角 16px。"
 colors:
   primary: "#8c1c2b"
   background: "#2a1116"
@@ -56,61 +56,57 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Baroque / Rococo visual system, translated from the Claude Artisan catalog for use in digital products. Lavish ornament, scrollwork, gilding; Dramatic light/shadow (Baroque) or pastel frivolity (Rococo)
+# 巴洛克与洛可可 · Baroque / Rococo
 
-- **Category:** historical
-- **Era:** 1600–1780
-- **Origin:** European Baroque (17th c.) and Rococo (18th c.).
-- **Reference:** Versailles interiors; Fragonard paintings.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Lavish ornament, scrollwork, gilding
-- Dramatic light/shadow (Baroque) or pastel frivolity (Rococo)
-- Curved cartouches and flourishes
-- Opulent, theatrical, aristocratic
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #8c1c2b |  |
+| background | #2a1116 |  |
+| surface | #3a1a20 |  |
+| text | #f3e6d0 |  |
+| accent | #c9a24b |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #2a1116
-- **surface** — #3a1a20
-- **surface-strong** — #4a232b
-- **border** — #c9a24b
-- **text** — #f3e6d0
-- **text-muted** — #d8bfa0
-- **primary** — #8c1c2b
-- **accent** — #c9a24b
+字体族：'Cinzel Decorative', 'Playfair Display', Georgia, serif、'Cormorant Garamond', 'EB Garamond', Georgia, serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Cinzel Decorative', 'Playfair Display', Georgia, serif
-- Body: 'Cormorant Garamond', 'EB Garamond', Georgia, serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Lavish ornament, scrollwork, gilding; Dramatic light/shadow (Baroque) or pastel frivolity (Rococo); Curved cartouches and flourishes; Opulent, theatrical, aristocratic; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 6px |  |
+| md | 14px |  |
+| lg | 16px |  |
 
-## Shapes
+## 组件
+
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #8c1c2b | #FFFFFF |  | 14px | 16px |  |  |
+| button-secondary | #c9a24b | #000000 |  | 14px | 16px |  |  |
+| card | #3a1a20 | #FFFFFF |  | 16px | 24px |  |  |
+| page | #2a1116 | #f3e6d0 |  |  | 16px |  |  |
+
+## 其他参数
 
 - Radius scale: 6px, 14px, 34px 8px 34px 8px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.

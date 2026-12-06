@@ -108,3 +108,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C06"
 ---
+
+## 速读
+
+- 资产：M055 草地块（Grass Patch），类别 NATURE，用途 ENVIRONMENT_GROUND_COVER，风格 ORGANIC_REALISTIC
+- 几何：CARD_BILLBOARD_VOLUME，1800 三角面，1170 顶点，2 级 LOD
+- 材质：3 槽，主色 #6A8C42，贴图 1024×1024
+- 尺寸：1 × 0.35 × 1 m
+- 动画：1 段（WIND_WAVE 0-80 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `grass_patch`
+- 限制：≤2250 三角面，≤1024 贴图，≤3 材质槽

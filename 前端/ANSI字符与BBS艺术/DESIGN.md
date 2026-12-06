@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "ANSI / BBS Art"
-description: "ANSI / BBS Art visual system, translated from the Claude Artisan catalog for use in digital products. 16-color ANSI/CP437 block-character art (half-blocks, shading glyphs); Saturated primary/neon palette on black, no gradients"
+description: "ANSI字符与BBS艺术：深色界面，画布 #000000，主色 #ff5555，正文色 #c0c0c0，标题字体 'Perfect DOS VGA 437', 'Courier New', monospace，卡片圆角 0px。"
 colors:
   primary: "#ff5555"
   background: "#000000"
@@ -56,66 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "4ch"
 ---
-## Overview
 
-ANSI / BBS Art visual system, translated from the Claude Artisan catalog for use in digital products. 16-color ANSI/CP437 block-character art (half-blocks, shading glyphs); Saturated primary/neon palette on black, no gradients
+# ANSI字符与BBS艺术 · ANSI / BBS Art
 
-- **Category:** niche
-- **Era:** 1980s–90s
-- **Origin:** Dial-up bulletin board systems used ANSI escape codes and CP437 extended-ASCII to render splash screens and menus, drawn in TheDraw and traded by groups like ACiD and iCE through the 1980s-90s.
-- **Reference:** Classic BBS login/menu splash screens; ACiD/iCE Productions ANSI art packs; TheDraw-authored door-game menus.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- 16-color ANSI/CP437 block-character art (half-blocks, shading glyphs)
-- Saturated primary/neon palette on black, no gradients
-- Blocky extended-ASCII border and shading characters (double-line boxes)
-- Monospaced type only, never anti-aliased
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #ff5555 |  |
+| background | #000000 |  |
+| surface | #0a0a0a |  |
+| text | #c0c0c0 |  |
+| accent | #55ffff |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #000000
-- **surface** — #0a0a0a
-- **surface-2** — #1c1c1c
-- **text** — #c0c0c0
-- **text-muted** — #808080
-- **primary** — #ff5555
-- **accent** — #55ffff
-- **yellow** — #ffff55
-- **green** — #55ff55
-- **magenta** — #ff55ff
-- **blue** — #5555ff
-- **white** — #ffffff
-- **red-dark** — #aa0000
+字体族：'Perfect DOS VGA 437', 'Courier New', monospace
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Perfect DOS VGA 437', 'Courier New', monospace
-- Body: 'Perfect DOS VGA 437', 'Courier New', monospace
-- Mono: 'Perfect DOS VGA 437', 'Courier New', monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：2ch / 4ch / 8ch
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- 16-color ANSI/CP437 block-character art (half-blocks, shading glyphs); Saturated primary/neon palette on black, no gradients; Blocky extended-ASCII border and shading characters (double-line boxes); Monospaced type only, never anti-aliased; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 0px |  |
+| md | 0px |  |
+| lg | 0px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 0px, 0px, 0px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #ff5555 | #000000 |  | 0px | 4ch |  |  |
+| button-secondary | #55ffff | #000000 |  | 0px | 4ch |  |  |
+| card | #0a0a0a | #FFFFFF |  | 0px | 6ch |  |  |
+| page | #000000 | #c0c0c0 |  |  | 4ch |  |  |

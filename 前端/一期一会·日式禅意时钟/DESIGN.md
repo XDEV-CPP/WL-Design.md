@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "ICHIGO ICHIE — 一期一会"
-description: "Minimal/Zen style with Flexbox and Backdrop Filter."
+description: "一期一会·日式禅意时钟：，主色 #f6f1e6，标题字体 Hiragino Mincho ProN，卡片圆角 16px。"
 colors:
   primary: "#f6f1e6"
   secondary: "#efe8d8"
@@ -25,37 +25,40 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 一期一会·日式禅意时钟 · ICHIGO ICHIE — 一期一会
 
-ICHIGO ICHIE — 一期一会 - Minimal/Zen style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #f6f1e6 |  |
+| secondary | #efe8d8 |  |
+| tertiary | #2b2a28 |  |
 
-- **Style:** Minimal/Zen
-- **Keywords:** japanese, iki, zen, clock
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Hiragino Mincho ProN
 
-- **#f6f1e6**
-- **#efe8d8**
-- **#2b2a28**
-- **#5a5750**
-- **#b03a2e**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Hiragino Mincho ProN**
-- **inherit**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Gradients, Box Shadows, Border Radius, Aspect Ratio, Writing Mode
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glow
@@ -64,7 +67,3 @@ ICHIGO ICHIE — 一期一会 - Minimal/Zen style from the 2020s Contemporary er
 - Gradients
 - Hover Effects
 - Noise/Grain
-
-## Use Case
-
-Minimal/Zen apps, Landing pages, Experimental projects.

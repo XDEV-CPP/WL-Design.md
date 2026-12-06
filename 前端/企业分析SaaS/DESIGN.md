@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "SaaS Enterprise Analytics"
-description: "SaaS landing, analytics dashboard, metrics cards, corporate blue, b2b, business intelligence, charts, integrations, trust, clean UI, glassmorphism, data visualization. Ideal for landing pages, modern websites. AI-ready template."
+description: "企业分析SaaS：浅色界面，画布 #FFFFFF，主色 #0F172A，标题字体 Inter，卡片圆角 36px。"
 colors:
   primary: "#0F172A"
   secondary: "#1E40AF"
@@ -30,108 +30,61 @@ components:
     padding: 12px
 ---
 
-## Overview
+# 企业分析SaaS · SaaS Enterprise Analytics
 
-SaaS landing, analytics dashboard, metrics cards, corporate blue, b2b, business intelligence, charts, integrations, trust, clean UI, glassmorphism, data visualization. Ideal for landing pages, modern websites. AI-ready template. Somewhere around 2016, analytics SaaS stopped looking like spreadsheets bolted onto a web page. Amplitude and Mixpanel figured out the same thing independently: if you put a gorgeous dashboard screenshot above the fold, prospects stop asking for a demo and start imagining themselves using the product. The dashboard-as-hero was born — not from design theory, but from conversion pressure.
+## 颜色
 
-Looker pushed it further by leaning into the enterprise trust aesthetic: muted palettes, generous whitespace, typography that whispers "we handle Fortune 500 data." Suddenly every analytics startup adopted the same visual shorthand — dark sidebar navigation, metric cards with subtle trend arrows, charts that feel alive but never overwhelming. It became a shared language. You land on the page and instantly know: this is serious software for serious teams.
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0F172A |  |
+| secondary | #1E40AF |  |
+| tertiary | #3B82F6 |  |
+| neutral | #60A5FA |  |
+| surface | #FFFFFF |  |
+| accent | #F8FAFC |  |
 
-What's interesting is how this visual language bridges two contradictions. It needs to feel powerful enough for data engineers yet approachable enough for a VP who just wants one number. That tension shaped everything — from card density to color saturation to how much chrome surrounds a chart.
+## 字体
 
-- Density: 8/10 — Dense
-- Variance: 2/10 — Structured
-- Motion: 4/10 — Subtle
+字体族：Inter
 
-- **Style:** Corporate, Clean, Data-Driven
-- **Keywords:** SaaS landing, analytics dashboard, metrics cards, corporate blue, b2b, business intelligence, charts, integrations, trust, clean UI, glassmorphism, data visualization
-- **Era:** 2020s SaaS
-- **Light/Dark:** ✓ Full / ✗ No
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Colors
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Dark Navy** (#0F172A) — Dark surface, primary background
-- **Royal Blue** (#1E40AF) — Accent highlight, links and focus states
-- **Blue** (#3B82F6) — Accent highlight, links and focus states
-- **Light Blue** (#60A5FA) — Accent highlight, links and focus states
-- **White** (#FFFFFF) — Secondary surface
-- **Light Grey** (#F8FAFC) — Secondary text, borders, muted elements
-- **Dark Grey** (#334155) — Deep contrast surface
+## 间距与布局
 
+- Grid: CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
+- Spacing rhythm: Balanced. Base unit: 0.5rem (8px).
+- Section vertical gaps: clamp(4rem, 8vw, 8rem).
+- Feature sections: Zig-zag alternating text+image rows. No 3-equal-columns.
+- Mobile collapse: All multi-column layouts collapse below 768px. No horizontal overflow.
+- z-index contract: base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
 
-## Typography
+## 圆角
 
-- **Display / Hero:** Inter — Weight 700, tight tracking, used for headline impact
-- **Body:** Inter — Weight 400, 16px/1.6 line-height, max 72ch per line
-- **UI Labels / Captions:** Inter — 0.875rem, weight 500, slight letter-spacing
-- **Monospace:** JetBrains Mono — Used for code, metadata, and technical values
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 12px |  |
+| md | 24px |  |
+| lg | 36px |  |
 
-Scale:
-- Hero: clamp(2.5rem, 5vw, 4rem)
+## 组件
+
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #0F172A | #60A5FA |  | 12px | 12px |  |  |
+
+## 其他参数
+
+- UI Labels / Captions: Inter — 0.875rem, weight 500, slight letter-spacing
 - H1: 2.25rem
-- H2: 1.5rem
-- Body: 1rem / 1.6
-- Small: 0.875rem
-
-
-## Layout
-
-- **Grid:** CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
-- **Spacing rhythm:** Balanced. Base unit: 0.5rem (8px).
-- **Section vertical gaps:** clamp(4rem, 8vw, 8rem).
-- **Hero layout:** Split-screen (text left, visual right).
-- **Feature sections:** Zig-zag alternating text+image rows. No 3-equal-columns.
-- **Mobile collapse:** All multi-column layouts collapse below 768px. No horizontal overflow.
-- **z-index contract:** base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
-
-
-## Elevation & Depth
-
-Cards com glassmorphism (backdrop-filter: blur), animação de counters com JS, hover shadow suave, glow sutil em CTAs, fade/slide ao scroll.
-
-- **Physics:** Ease-out curves, 200-300ms duration. Smooth and predictable.
-- **Entry animations:** Fade + translate-Y (16px → 0) over 420ms ease-out. Staggered cascades for lists: 80ms between items.
-- **Hover states:** Subtle color shift + shadow adjustment over 200ms.
-- **Page transitions:** Fade only (200ms).
-- **Performance:** Only transform and opacity animated. No layout-triggering properties.
-
-
-## Shapes
-
-Base corner radius: 12px. See rounded tokens in front matter for the full scale.
-
-
-## Components
-
-- **Primary Button:** Rounded (12px) shape. Accent color fill. Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press. Font weight 600. No outer glows.
-- **Secondary / Ghost Button:** Outline variant. 1.5px border in muted color. Text in primary color. Hover: subtle background fill.
-- **Cards:** Rounded (12px) corners. Surface background. Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
-- **Inputs:** Label above input. 1px border stroke. Focus ring: 2px accent color offset 2px. Error text below in semantic red. No floating labels.
-- **Navigation:** Primary surface background. Active item: accent color indicator. Font weight 500 when active.
-- **Skeletons:** Shimmer animation matching component dimensions. No circular spinners.
-- **Empty States:** Icon-based composition with descriptive text and action button.
-
-
-## Do's and Don'ts
-
-- No emojis in UI — use icon system only (Lucide, Heroicons)
-- No pure black (#000000) — use off-black or charcoal variants
+- Physics: Ease-out curves, 200-300ms duration.
+- Entry animations: Fade + translate-Y (16px → 0) over 420ms ease-out. Staggered cascades for lists: 80ms between items.
+- Hover states: Subtle color shift + shadow adjustment over 200ms.
+- Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press.
+- 1.5px border in muted color.
+- Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
 - No oversaturated accent colors (saturation cap: 80%)
-- No 3-column equal-width feature layouts — use zig-zag or asymmetric grid
-- No `h-screen` — use `min-h-[100dvh]`
-- No AI copywriting clichés: "Elevate", "Seamless", "Unleash", "Next-Gen"
-- No broken external image links — use picsum.photos or inline SVG
-- No generic lorem ipsum in demos
-
-- Do Navbar + Hero com mockup de dashboard
-- Do Features + Integrations
-- Do Testimonials + Pricing
-- Do Seção de segurança/LGPD
-- Do Animações discretas ao scroll
-- Do Meta tags SEO
-- Do Footer com documentação e suporte
-- Do Contraste adequado.
-
-
-## Use Case
-
-Landing pages, Modern websites

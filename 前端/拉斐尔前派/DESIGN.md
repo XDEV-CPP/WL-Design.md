@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Pre-Raphaelite"
-description: "Pre-Raphaelite visual system, translated from the Claude Artisan catalog for use in digital products. Deep saturated jewel-tone palette (emerald, crimson, gold), built up like glazed paint; Dense, specific botanical motifs framing content, not repeating as flat pattern"
+description: "拉斐尔前派：深色界面，画布 #1a0f14，主色 #8c1f3f，正文色 #f3e6d8，标题字体 Cormorant Garamond, EB Garamond, serif，卡片圆角 20px。"
 colors:
   primary: "#8c1f3f"
   background: "#1a0f14"
@@ -56,61 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Pre-Raphaelite visual system, translated from the Claude Artisan catalog for use in digital products. Deep saturated jewel-tone palette (emerald, crimson, gold), built up like glazed paint; Dense, specific botanical motifs framing content, not repeating as flat pattern
+# 拉斐尔前派 · Pre-Raphaelite
 
-- **Category:** historical
-- **Era:** 1848–1880s
-- **Origin:** England, the Pre-Raphaelite Brotherhood (Rossetti, Millais, Holman Hunt, Burne-Jones) — a rejection of academic painting in favor of jewel-toned color, medieval-romantic subjects, and minute botanical detail.
-- **Reference:** Rossetti's Proserpine and Beata Beatrix; Millais's Ophelia; Burne-Jones's The Golden Stairs.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Deep saturated jewel-tone palette (emerald, crimson, gold), built up like glazed paint
-- Dense, specific botanical motifs framing content, not repeating as flat pattern
-- Flowing organic linework (hair, vines, drapery) softening hard edges; medieval-romantic, painterly mood
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #8c1f3f |  |
+| background | #1a0f14 |  |
+| surface | #2a151c |  |
+| text | #f3e6d8 |  |
+| accent | #1f6b4a |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #1a0f14
-- **surface** — #2a151c
-- **surface-2** — #3d1f28
-- **text** — #f3e6d8
-- **text-muted** — #cbb8a8
-- **primary** — #8c1f3f
-- **accent** — #1f6b4a
-- **gold** — #c9a227
-- **ivory** — #fff6e8
+字体族：Cormorant Garamond, EB Garamond, serif、EB Garamond, Cormorant Garamond, serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: Cormorant Garamond, EB Garamond, serif
-- Body: EB Garamond, Cormorant Garamond, serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Deep saturated jewel-tone palette (emerald, crimson, gold), built up like glazed paint; Dense, specific botanical motifs framing content, not repeating as flat pattern; Flowing organic linework (hair, vines, drapery) softening hard edges; medieval-romantic, painterly mood; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 8px |  |
+| lg | 20px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 8px, 20px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #8c1f3f | #FFFFFF |  | 8px | 16px |  |  |
+| button-secondary | #1f6b4a | #FFFFFF |  | 8px | 16px |  |  |
+| card | #2a151c | #FFFFFF |  | 20px | 24px |  |  |
+| page | #1a0f14 | #f3e6d8 |  |  | 16px |  |  |

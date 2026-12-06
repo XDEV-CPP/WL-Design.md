@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "MAGMA — a lava lamp instrument"
-description: "Neumorphism style with Flexbox and CSS Filters."
+description: "岩浆·熔岩灯：，主色 #0e0a10，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#0e0a10"
   secondary: "#d8c9d8"
@@ -25,37 +25,40 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 岩浆·熔岩灯 · MAGMA — a lava lamp instrument
 
-MAGMA — a lava lamp instrument - Neumorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0e0a10 |  |
+| secondary | #d8c9d8 |  |
+| tertiary | #3a2c34 |  |
 
-- **Style:** Neumorphism
-- **Keywords:** lava, lamp, lava
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#0e0a10**
-- **#d8c9d8**
-- **#3a2c34**
-- **#241a20**
-- **#ff6a2e**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glow
@@ -63,7 +66,3 @@ MAGMA — a lava lamp instrument - Neumorphism style from the 2020s Digital era.
 - Gradients
 - Micro-animations
 - Hover Effects
-
-## Use Case
-
-Neumorphism apps, Landing pages, Experimental projects.

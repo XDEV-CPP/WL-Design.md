@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "f/1.4 — street photography"
-description: "Glassmorphism style with Flexbox and Backdrop Filter."
+description: "大光圈街头摄影：，主色 #141416，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#141416"
   secondary: "#d8d8dc"
@@ -25,44 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 大光圈街头摄影 · f/1.4 — street photography
 
-f/1.4 — street photography - Glassmorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #141416 |  |
+| secondary | #d8d8dc |  |
+| tertiary | #ececee |  |
 
-- **Style:** Glassmorphism
-- **Keywords:** aperture, photography
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#141416**
-- **#d8d8dc**
-- **#ececee**
-- **#c23b22**
-- **#7a7a84**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Gradients, Border Radius, Aspect Ratio, Scroll Snap
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Glassmorphism apps, Landing pages, Experimental projects.

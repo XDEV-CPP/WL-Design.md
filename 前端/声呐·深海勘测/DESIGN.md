@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "PING — deep survey"
-description: "Interactive/Animated style with CSS Grid and Flexbox."
+description: "声呐·深海勘测：，主色 #04090b，标题字体 Cascadia Mono，卡片圆角 16px。"
 colors:
   primary: "#04090b"
   secondary: "#071318"
@@ -25,41 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 声呐·深海勘测 · PING — deep survey
 
-PING — deep survey - Interactive/Animated style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #04090b |  |
+| secondary | #071318 |  |
+| tertiary | #0e2b30 |  |
 
-- **Style:** Interactive/Animated
-- **Keywords:** sonar, deep, sea
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Cascadia Mono
 
-- **#04090b**
-- **#071318**
-- **#0e2b30**
-- **#39e6cf**
-- **#1d7f74**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Cascadia Mono**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Blend Modes, Keyframe Animations, Transforms, Gradients, Border Radius, Aspect Ratio, Writing Mode
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Gradients
 - Hover Effects
 - Noise/Grain
-
-## Use Case
-
-Interactive/Animated apps, Landing pages, Experimental projects.

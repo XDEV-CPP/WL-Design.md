@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "GATEWORKS — a logic circuit lab"
-description: "Industrial/Technical style with Flexbox and Transitions."
+description: "逻辑门实验室：，主色 #14161c，标题字体 Courier New，卡片圆角 16px。"
 colors:
   primary: "#14161c"
   secondary: "#c8ccd8"
@@ -25,39 +25,39 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 逻辑门实验室 · GATEWORKS — a logic circuit lab
 
-GATEWORKS — a logic circuit lab - Industrial/Technical style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #14161c |  |
+| secondary | #c8ccd8 |  |
+| tertiary | #262a34 |  |
 
-- **Style:** Industrial/Technical
-- **Keywords:** logic, circuit, lab
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Courier New
 
-- **#14161c**
-- **#c8ccd8**
-- **#262a34**
-- **#e8e8f0**
-- **#5a5f70**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Transitions, Transforms, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Hover Effects
-
-## Use Case
-
-Industrial/Technical apps, Landing pages, Experimental projects.

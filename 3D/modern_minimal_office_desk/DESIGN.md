@@ -112,3 +112,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C03"
 ---
+
+## 速读
+
+- 资产：M022 办公桌（Office Desk），类别 FURNITURE，用途 WORKSTATION_DESK，风格 MODERN_MINIMAL
+- 几何：MANIFOLD_HARD_SURFACE，3400 三角面，2210 顶点，2 级 LOD
+- 材质：2 槽，主色 #C9A97A，贴图 1024×1024
+- 尺寸：1.6 × 0.75 × 0.8 m
+- 动画：2 段（DRAWER_OPEN 0-30 帧 @30fps；DRAWER_CLOSE 31-58 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `office_desk`
+- 限制：≤4250 三角面，≤1024 贴图，≤2 材质槽

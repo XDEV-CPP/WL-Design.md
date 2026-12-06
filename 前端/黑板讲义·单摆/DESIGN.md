@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "LECTURE 3 — on pendulums"
-description: "Interactive/Game style with Flexbox and Keyframe Animations."
+description: "黑板讲义·单摆：，主色 #20301f，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#20301f"
   secondary: "#e8ecd8"
@@ -25,42 +25,40 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 黑板讲义·单摆 · LECTURE 3 — on pendulums
 
-LECTURE 3 — on pendulums - Interactive/Game style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #20301f |  |
+| secondary | #e8ecd8 |  |
+| tertiary | #26381f |  |
 
-- **Style:** Interactive/Game
-- **Keywords:** chalkboard, physics, lecture
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#20301f**
-- **#e8ecd8**
-- **#26381f**
-- **#7a5a34**
-- **#6a4a2a**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Keyframe Animations, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Neumorphism
 - Gradients
-
-## Use Case
-
-Interactive/Game apps, Landing pages, Experimental projects.

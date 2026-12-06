@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "AEOLIA — a garden that plays itself"
-description: "Minimal/Zen style with Flexbox and Transitions."
+description: "风铃庭园：，主色 #dfe8dd，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#dfe8dd"
   secondary: "#c9d8c6"
@@ -25,41 +25,40 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 风铃庭园 · AEOLIA — a garden that plays itself
 
-AEOLIA — a garden that plays itself - Minimal/Zen style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #dfe8dd |  |
+| secondary | #c9d8c6 |  |
+| tertiary | #b8ccb4 |  |
 
-- **Style:** Minimal/Zen
-- **Keywords:** wind, chime, garden
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#dfe8dd**
-- **#c9d8c6**
-- **#b8ccb4**
-- **#3d4a3c**
-- **#1a2230**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Transitions, Transforms, Gradients, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Minimal/Zen apps, Landing pages, Experimental projects.

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Acubi"
-description: "Acubi visual system, translated from the Claude Artisan catalog for use in digital products. Cool-toned grey, silver, black, white; Minimal cyber-Y2K, low-rise sleek"
+description: "韩系极简阿库比：深色界面，画布 #121316，主色 #c7ccd4，正文色 #f2f3f5，标题字体 'Helvetica Neue', 'Pretendard', sans-serif，卡片圆角 8px。"
 colors:
   primary: "#c7ccd4"
   background: "#121316"
@@ -56,61 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Acubi visual system, translated from the Claude Artisan catalog for use in digital products. Cool-toned grey, silver, black, white; Minimal cyber-Y2K, low-rise sleek
+# 韩系极简阿库比 · Acubi
 
-- **Category:** niche
-- **Era:** 2022–present
-- **Origin:** Korean-origin sleek minimal-Y2K fashion aesthetic.
-- **Reference:** Acubi TikTok/Korean fashion.
-- **Structural base:** superfície material com conteúdo em camadas
+## 颜色
 
-**Defining traits:**
-- Cool-toned grey, silver, black, white
-- Minimal cyber-Y2K, low-rise sleek
-- Metallic + muted, clean lines
-- Edgy, futuristic, understated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #c7ccd4 |  |
+| background | #121316 |  |
+| surface | #1c1e22 |  |
+| text | #f2f3f5 |  |
+| accent | #7dd3fc |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #121316
-- **surface** — #1c1e22
-- **surface-strong** — #26282d
-- **border** — #35383f
-- **text** — #f2f3f5
-- **text-muted** — #a7abb3
-- **primary** — #c7ccd4
-- **accent** — #7dd3fc
+字体族：'Helvetica Neue', 'Pretendard', sans-serif、'Helvetica Neue', 'Pretendard', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Helvetica Neue', 'Pretendard', sans-serif
-- Body: 'Helvetica Neue', 'Pretendard', system-ui, sans-serif
-- Mono: 'IBM Plex Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- superfície material com conteúdo em camadas
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Cool-toned grey, silver, black, white; Minimal cyber-Y2K, low-rise sleek; Metallic + muted, clean lines; Edgy, futuristic, understated; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 4px |  |
+| lg | 8px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 4px, 8px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #c7ccd4 | #000000 |  | 4px | 16px |  |  |
+| button-secondary | #7dd3fc | #000000 |  | 4px | 16px |  |  |
+| card | #1c1e22 | #FFFFFF |  | 8px | 24px |  |  |
+| page | #121316 | #f2f3f5 |  |  | 16px |  |  |

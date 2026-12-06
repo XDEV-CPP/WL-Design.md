@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "wander. — a daydream of planets"
-description: "Space/Cosmic style with Backdrop Filter and CSS Filters."
+description: "漫游·浮空白日梦：，主色 #f6efe7，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#f6efe7"
   secondary: "#efe4ef"
@@ -25,42 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 漫游·浮空白日梦 · wander. — a daydream of planets
 
-wander. — a daydream of planets - Space/Cosmic style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #f6efe7 |  |
+| secondary | #efe4ef |  |
+| tertiary | #e3e9f6 |  |
 
-- **Style:** Space/Cosmic
-- **Keywords:** floating, planets
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#f6efe7**
-- **#efe4ef**
-- **#e3e9f6**
-- **#ffd3b6**
-- **#ffc9d9**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Backdrop Filter, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Neumorphism
 - Gradients
-
-## Use Case
-
-Space/Cosmic apps, Landing pages, Experimental projects.

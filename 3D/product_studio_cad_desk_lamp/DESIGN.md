@@ -120,3 +120,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C08"
 ---
+
+## 速读
+
+- 资产：M080 台灯（Desk Lamp），类别 ELECTRONICS，用途 CONSUMER_TASK_LIGHTING，风格 PRODUCT_STUDIO_CAD
+- 几何：MANIFOLD_HARD_SURFACE，4800 三角面，3120 顶点，3 级 LOD
+- 材质：3 槽，主色 #EDEBE6，贴图 2048×2048
+- 尺寸：0.22 × 0.48 × 0.22 m
+- 动画：2 段（ARM_SWIVEL 0-36 帧 @30fps；DIM_LOOP 37-90 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `desk_lamp`
+- 限制：≤6000 三角面，≤2048 贴图，≤3 材质槽

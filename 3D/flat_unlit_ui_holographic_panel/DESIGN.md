@@ -120,3 +120,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C09"
 ---
+
+## 速读
+
+- 资产：M090 全息面板（Holographic Panel），类别 UI_ABSTRACT，用途 UI_HUD_CONTAINER，风格 FLAT_UNLIT_UI
+- 几何：CLEAN_MANIFOLD_LOW_POLY，1400 三角面，910 顶点，2 级 LOD
+- 材质：3 槽，主色 #2E6A8C，贴图 512×512
+- 尺寸：0.6 × 0.4 × 0.02 m
+- 动画：2 段（SCAN_LOOP 0-120 帧 @60fps；DEPLOY_ONCE 121-160 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `holographic_panel`
+- 限制：≤1750 三角面，≤512 贴图，≤3 材质槽

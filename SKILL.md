@@ -58,9 +58,9 @@ for d in 2D视频 3D 3D视频 前端 写作; do echo "$d $(find "$d" -mindepth 2
 | 领域 | 格式 | 先读 | 参数在哪 |
 | --- | --- | --- | --- |
 | 2D 视频 | 中文 Markdown + 表格 | `文档信息` 表（编号 `2DV-xxx`、风格分组、关键词、基准帧率） | 色彩系统、动效时长、字体、间距各章 |
-| 3D 资产 | YAML front matter | `model`（`id` `slug` `name_zh` `style`）、`purpose` | `geometry` `materials` `dimensions` `animation` `export` `constraints` |
+| 3D 资产 | YAML front matter + 速读 | 文末 `速读`（中文摘要，7 行内看完） | `geometry` `materials` `dimensions` `animation` `export` `constraints` |
 | 3D 视频 | 中文规格书，十四节 | ST 组：`0. 概览` 表 + 一句话定位；纯数字组：`0. 风格速览` | ST 组汇总在 `10. 参数速查`、禁用项在 `12. 禁止事项`；纯数字组参数散在 `0. 风格速览` 与各章、禁用项在 `11. 禁忌与常见误区` |
-| 前端 | YAML design tokens | front matter 的 `name` `description` | 同一 front matter：`colors` `typography` `rounded` `spacing` `components` |
+| 前端 | YAML design tokens + 正文表格 | front matter 的 `name` `description`，再看正文 `定位` | front matter：`colors` `typography` `rounded` `spacing` `components`；正文表格已把 token 展开成具体值 |
 | 写作 | 中文规则卡 | `一句话内核` | 全文即规则：`必须` `禁止` `要点` `注意事项` `结构统一`，无量化参数 |
 
 3D 视频和前端两类的规范书都很长（前者十四节，后者正文四百行以上）。按需跳章节，不要整份塞进上下文。

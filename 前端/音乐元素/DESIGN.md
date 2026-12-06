@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Elementos Musicais"
-description: "Musical elements infographic. Ideal for landing pages, modern websites. AI-ready template."
+description: "音乐元素：深色界面，画布 #9B59B6，主色 #FFFFFF，标题字体 System UI stack。"
 colors:
   primary: "#FFFFFF"
   secondary: "#2C2C2C"
@@ -29,107 +29,54 @@ components:
     padding: 12px
 ---
 
-## Overview
+# 音乐元素 · Elementos Musicais
 
-Musical elements infographic. Ideal for landing pages, modern websites. AI-ready template. SoundCloud changed everything. Before 2008, audio on the web was a play button and a progress bar — maybe a spinning disc if you were lucky. Then those orange waveforms appeared, and suddenly you could *see* where the drop hits, where the quiet part lives, where someone left a comment at 2:34. It was metadata made tangible.
+## 颜色
 
-Spotify took a different route. Less literal, more atmospheric — color extraction from album art, those behind-the-lyrics animations, the year-wrapped visualizations that turned listening habits into shareable identity. The insight was sharp: people don't just want to hear music, they want to see themselves in it.
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #FFFFFF |  |
+| secondary | #2C2C2C |  |
+| tertiary | #E74C3C |  |
+| neutral | #3498DB |  |
+| surface | #9B59B6 |  |
+| accent | #F39C12 |  |
 
-The fundamental tension hasn't changed though. Sound is temporal. It exists in time, not space. Every audio visualization is a translation — frequency to height, amplitude to brightness, tempo to motion. The best ones don't try to be accurate representations. They're interpretations. They give you a feeling that matches what your ears already know. The worst ones look like screensavers from 2003.
+## 字体
 
-- Density: 5/10 — Balanced
-- Variance: 8/10 — Expressive
-- Motion: 6/10 — Expressive
+字体族：System UI stack
 
-- **Style:** Infographic
-- **Keywords:** Musical notes, sound waves, instruments, audio visualization, rhythm patterns, dynamic flow, creative, artistic, engaging
-- **Era:** Creative Musical
-- **Light/Dark:** ✓ Full / ✓ Full
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.25rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
+| label-caps | 0.75rem | 500 |  |  |  |
 
-## Colors
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **White** (#FFFFFF) — Light surface, card backgrounds
-- **Dark Text** (#2C2C2C) — Dark surface, primary background
-- **Red** (#E74C3C) — Error states, destructive actions
-- **Blue** (#3498DB) — Accent highlight, links and focus states
-- **Purple** (#9B59B6) — Accent color, emphasis elements
-- **Amber** (#F39C12) — Warning states, attention indicators
-- **Green** (#27AE60) — Success states, positive indicators
-- **Dark Slate** (#34495E) — Deep contrast surface
+## 间距与布局
 
+- Grid: CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
+- Spacing rhythm: Balanced. Base unit: 0.5rem (8px).
+- Section vertical gaps: clamp(4rem, 8vw, 8rem).
+- Feature sections: Asymmetric grid with varied card sizes. No 3-equal-columns.
+- Mobile collapse: All multi-column layouts collapse below 768px. No horizontal overflow.
+- z-index contract: base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
 
-## Typography
+## 组件
 
-- **Display / Hero:** System UI stack (-apple-system, sans-serif) — Weight 700, tight tracking, used for headline impact
-- **Body:** System UI stack (-apple-system, sans-serif) — Weight 400, 16px/1.6 line-height, max 72ch per line
-- **UI Labels / Captions:** System UI stack (-apple-system, sans-serif) — 0.875rem, weight 500, slight letter-spacing
-- **Monospace:** JetBrains Mono — Used for code, metadata, and technical values
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #FFFFFF | #3498DB |  |  | 12px |  |  |
 
-Scale:
+## 其他参数
+
+- UI Labels / Captions: System UI stack (-apple-system, sans-serif) — 0.875rem, weight 500, slight letter-spacing
 - Hero: clamp(2.5rem, 5vw, 4rem)
-- H1: 2.25rem
-- H2: 1.5rem
-- Body: 1rem / 1.6
-- Small: 0.875rem
-
-
-## Layout
-
-- **Grid:** CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
-- **Spacing rhythm:** Balanced. Base unit: 0.5rem (8px).
-- **Section vertical gaps:** clamp(4rem, 8vw, 8rem).
-- **Hero layout:** Asymmetric composition.
-- **Feature sections:** Asymmetric grid with varied card sizes. No 3-equal-columns.
-- **Mobile collapse:** All multi-column layouts collapse below 768px. No horizontal overflow.
-- **z-index contract:** base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
-
-
-## Elevation & Depth
-
-Vibrant energetic illumination, sound wave animations, note floating effects, rhythm-based transitions, frequency visualization, beat-synced reveals
-
-- **Physics:** Spring — stiffness 120, damping 20. Confident, weighted transitions.
-- **Entry animations:** Fade + translate-Y (16px → 0) over 480ms ease-out. Staggered cascades for lists: 100ms between items.
-- **Hover states:** Scale(1.03) + shadow lift over 200ms.
-- **Page transitions:** Fade + slide (300ms).
-- **Performance:** Only transform and opacity animated. No layout-triggering properties.
-
-
-## Shapes
-
-Base corner radius: 8px. See rounded tokens in front matter for the full scale.
-
-
-## Components
-
-- **Primary Button:** Subtly rounded (0.5rem) shape. Accent color fill. Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press. Font weight 600. No outer glows.
-- **Secondary / Ghost Button:** Outline variant. 1.5px border in muted color. Text in primary color. Hover: subtle background fill.
-- **Cards:** Subtly rounded (0.5rem) corners. Surface background. Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
-- **Inputs:** Label above input. 1px border stroke. Focus ring: 2px accent color offset 2px. Error text below in semantic red. No floating labels.
-- **Navigation:** Primary surface background. Active item: accent color indicator. Font weight 500 when active.
-- **Skeletons:** Shimmer animation matching component dimensions. No circular spinners.
-- **Empty States:** Icon-based composition with descriptive text and action button.
-
-
-## Do's and Don'ts
-
-- No emojis in UI — use icon system only (Lucide, Heroicons)
-- No pure black (#000000) — use off-black or charcoal variants
+- Entry animations: Fade + translate-Y (16px → 0) over 480ms ease-out. Staggered cascades for lists: 100ms between items.
+- Hover states: Scale(1.03) + shadow lift over 200ms.
+- Page transitions: Fade + slide (300ms).
+- Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press.
+- 1.5px border in muted color.
+- Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
 - No oversaturated accent colors (saturation cap: 80%)
-- No 3-column equal-width feature layouts — use zig-zag or asymmetric grid
-- No `h-screen` — use `min-h-[100dvh]`
-- No AI copywriting clichés: "Elevate", "Seamless", "Unleash", "Next-Gen"
-- No broken external image links — use picsum.photos or inline SVG
-- No generic lorem ipsum in demos
-
-- Do Musical notes present
-- Do Sound waves visible
-- Do Instrument icons
-- Do Rhythm-based layout
-- Do Vibrant colors
-- Do Dynamic energy feel
-
-
-## Use Case
-
-Landing pages, Modern websites

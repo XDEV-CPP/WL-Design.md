@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "EMBER — a focus ritual"
-description: "Neumorphism style with CSS Grid and Flexbox."
+description: "余烬·专注仪式：，主色 #2A1614，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#2A1614"
   secondary: "#C4552D"
@@ -25,44 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 余烬·专注仪式 · EMBER — a focus ritual
 
-EMBER — a focus ritual - Neumorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #2A1614 |  |
+| secondary | #C4552D |  |
+| tertiary | #E8A87C |  |
 
-- **Style:** Neumorphism
-- **Keywords:** terracotta, pomodoro
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#2A1614**
-- **#C4552D**
-- **#E8A87C**
-- **#F4E9DC**
-- **#8A6F60**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glow
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Neumorphism apps, Landing pages, Experimental projects.

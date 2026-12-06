@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "VERDURE — a garden at dusk"
-description: "Nature/Organic style with Flexbox and Keyframe Animations."
+description: "暮色庭园：，主色 #f3ecd9，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#f3ecd9"
   secondary: "#7d9273"
@@ -25,43 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 暮色庭园 · VERDURE — a garden at dusk
 
-VERDURE — a garden at dusk - Nature/Organic style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #f3ecd9 |  |
+| secondary | #7d9273 |  |
+| tertiary | #55673f |  |
 
-- **Style:** Nature/Organic
-- **Keywords:** verdure, nouveau
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#f3ecd9**
-- **#7d9273**
-- **#55673f**
-- **#b08d3e**
-- **#c98d8d**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **inherit**
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Gradients
 - Hover Effects
 - Noise/Grain
-
-## Use Case
-
-Nature/Organic apps, Landing pages, Experimental projects.

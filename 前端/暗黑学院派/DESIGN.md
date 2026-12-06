@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Dark Academia"
-description: "Dark Academia visual system, translated from the Claude Artisan catalog for use in digital products. Moody browns, oxblood, forest green, cream; Serif type, old books, candlelight, tweed"
+description: "暗黑学院派：深色界面，画布 #1c1712，主色 #8b5e34，正文色 #e8ddc7，标题字体 'Cormorant Garamond', 'EB Garamond', serif，卡片圆角 6px。"
 colors:
   primary: "#8b5e34"
   background: "#1c1712"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Dark Academia visual system, translated from the Claude Artisan catalog for use in digital products. Moody browns, oxblood, forest green, cream; Serif type, old books, candlelight, tweed
+# 暗黑学院派 · Dark Academia
 
-- **Category:** niche
-- **Era:** 2015–present (peak 2020)
-- **Origin:** Tumblr/TikTok subculture romanticizing classic scholarship.
-- **Reference:** 'Dead Poets Society' / 'The Secret History' moodboards.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Moody browns, oxblood, forest green, cream
-- Serif type, old books, candlelight, tweed
-- Gothic/Ivy-League architecture motifs
-- Scholarly, nostalgic, melancholic
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #8b5e34 |  |
+| background | #1c1712 |  |
+| surface | #26201a |  |
+| text | #e8ddc7 |  |
+| accent | #5a6b4f |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #1c1712
-- **surface** — #26201a
-- **surface-2** — #332a20
-- **text** — #e8ddc7
-- **text-muted** — #a99a7f
-- **primary** — #8b5e34
-- **accent** — #5a6b4f
-- **oxblood** — #6e2b2b
-- **gold** — #b89b5e
+字体族：'Cormorant Garamond', 'EB Garamond', serif、'EB Garamond', Georgia, serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Cormorant Garamond', 'EB Garamond', serif
-- Body: 'EB Garamond', Georgia, serif
-- Mono: 'Courier Prime', monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Moody browns, oxblood, forest green, cream; Serif type, old books, candlelight, tweed; Gothic/Ivy-League architecture motifs; Scholarly, nostalgic, melancholic; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 4px |  |
+| lg | 6px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 4px, 6px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #8b5e34 | #FFFFFF |  | 4px | 16px |  |  |
+| button-secondary | #5a6b4f | #FFFFFF |  | 4px | 16px |  |  |
+| card | #26201a | #FFFFFF |  | 6px | 24px |  |  |
+| page | #1c1712 | #e8ddc7 |  |  | 16px |  |  |

@@ -110,3 +110,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C09"
 ---
+
+## 速读
+
+- 资产：M082 齿轮图标（Gear Icon），类别 UI_ABSTRACT，用途 UI_SETTINGS_AFFORDANCE，风格 FLAT_UNLIT_UI
+- 几何：CLEAN_MANIFOLD_LOW_POLY，640 三角面，416 顶点，1 级 LOD
+- 材质：2 槽，主色 #2F7DF4，贴图 512×512
+- 尺寸：0.16 × 0.16 × 0.03 m
+- 动画：2 段（ROTATE_LOOP 0-120 帧 @60fps；ACTIVATE_POP 121-150 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `gear_icon`
+- 限制：≤800 三角面，≤512 贴图，≤2 材质槽

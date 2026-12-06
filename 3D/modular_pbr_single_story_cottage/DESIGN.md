@@ -113,3 +113,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C04"
 ---
+
+## 速读
+
+- 资产：M031 单层小屋（Single Story Cottage），类别 ARCHITECTURE，用途 RESIDENTIAL_COTTAGE_MODULE，风格 MODULAR_PBR
+- 几何：MANIFOLD_GRID_ALIGNED，14000 三角面，9100 顶点，3 级 LOD
+- 材质：3 槽，主色 #DCD3BF，贴图 2048×2048
+- 尺寸：8 × 5 × 7 m
+- 动画：1 段（DOOR_OPEN 0-40 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `single_story_cottage`
+- 限制：≤17500 三角面，≤2048 贴图，≤3 材质槽

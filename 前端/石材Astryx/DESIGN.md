@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Astryx Stone"
-description: "Warm stone and slate theme from Meta Astryx Design System. Montserrat + Figtree typography with mineral-inspired palette."
+description: "石材Astryx：浅色界面，画布 #FFFFFF，主色 #647685，标题字体 Montserrat，卡片圆角 16px。"
 colors:
   primary: "#647685"
   secondary: "#8494A3"
@@ -37,58 +37,52 @@ components:
     padding: 12px
 ---
 
-## Overview
+# 石材Astryx · Astryx Stone
 
-Warm stone and slate theme from Meta Astryx Design System. Montserrat + Figtree typography with mineral-inspired palette. Astryx Stone draws from mineral and geological inspiration — warm grays and slate tones that feel grounded and substantial. Montserrat headings add geometric precision.
+## 颜色
 
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #647685 |  |
+| secondary | #8494A3 |  |
+| tertiary | #2C3640 |  |
+| neutral | #F4F2EF |  |
+| surface | #FFFFFF |  |
 
+## 字体
 
-## Colors
-- **Stone Gray:** #647685
-- **Slate:** #8494A3
-- **Warm Dark:** #2C3640
-- **Light Stone:** #B8C4CE
-- **Background:** #F4F2EF (warm white)
-- **Charcoal:** #1E272F
+字体族：Montserrat、Figtree
 
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.25rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
+| label-caps | 0.75rem | 500 |  |  |  |
 
-## Typography
-- **Heading:** Montserrat 600/700 (geométrica bold)
-- **Body:** Figtree 400/500
-- **Code:** SF Mono
-- **Scale:** base 14px (0.875rem), ratio 1.2
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
+## 间距与布局
 
-## Layout
-- **Spacing scale:** 0/2/4/6/8/12/16/20/24/28/32/36/40/44/48 px
-- **Radius:** inner 8px, element 12px, container 16px, page 32px
-- **Element sizes:** sm 28px, md 32px, lg 36px
+间距阶梯：1.0rem / 1.5rem / 2.0rem
 
+- Spacing scale: 0/2/4/6/8/12/16/20/24/28/32/36/40/44/48 px
+- Radius: inner 8px, element 12px, container 16px, page 32px
+- Element sizes: sm 28px, md 32px, lg 36px
 
-## Elevation & Depth
-- Sombras com tom slate frio-quente.
-- Camadas diferenciadas por intensidade de cinza.
-- Borders em light stone para separação suave.
+## 圆角
 
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 8px |  |
+| md | 12px |  |
+| lg | 16px |  |
 
-## Shapes
+## 组件
 
-Base corner radius: 8px. See rounded tokens in front matter for the full scale.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #2C3640 | #F4F2EF |  | 12px | 12px |  |  |
 
+## 其他参数
 
-## Components
-- Buttons em charcoal #2C3640 com texto warm white
-- Cards com surface branca e sombra stone
-- Headlines em Montserrat bold para peso visual
-
-
-## Do's and Don'ts
-- ✓ Use Montserrat bold para impacto em headlines
-- ✓ Mantenha hierarquia com tons de cinza
-- ✗ Não adicione cores vibrantes à paleta
-- ✗ Não use Montserrat light (perde o caráter)
-
-
-## Use Case
-
-Architecture firms, real estate platforms, professional services, luxury minimalism, construction tech, and premium B2B.
+- Scale: base 14px (0.875rem), ratio 1.2

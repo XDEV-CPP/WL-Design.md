@@ -110,3 +110,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C09"
 ---
+
+## 速读
+
+- 资产：M088 六边形模块（Hexagon Module），类别 UI_ABSTRACT，用途 UI_MODULAR_TILE，风格 FLAT_UNLIT_UI
+- 几何：CLEAN_MANIFOLD_LOW_POLY，540 三角面，351 顶点，1 级 LOD
+- 材质：2 槽，主色 #4A6FA5，贴图 512×512
+- 尺寸：0.2 × 0.18 × 0.04 m
+- 动画：2 段（FLIP_ONCE 0-40 帧 @60fps；GLOW_LOOP 41-100 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `hexagon_module`
+- 限制：≤675 三角面，≤512 贴图，≤2 材质槽

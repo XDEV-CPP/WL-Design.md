@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "SOFTWAVE — neumorphic player"
-description: "Neumorphism style with Flexbox and Keyframe Animations."
+description: "软波·拟物播放器：，主色 #E6E1D8，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#E6E1D8"
   secondary: "#c9c2b5"
@@ -25,40 +25,40 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 软波·拟物播放器 · SOFTWAVE — neumorphic player
 
-SOFTWAVE — neumorphic player - Neumorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #E6E1D8 |  |
+| secondary | #c9c2b5 |  |
+| tertiary | #fdfbf7 |  |
 
-- **Style:** Neumorphism
-- **Keywords:** neumorph, music, player
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#E6E1D8**
-- **#c9c2b5**
-- **#fdfbf7**
-- **#E9897E**
-- **#5a5348**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Neumorphism
 - Gradients
-
-## Use Case
-
-Neumorphism apps, Landing pages, Experimental projects.

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Arts & Crafts"
-description: "Arts & Crafts visual system, translated from the Claude Artisan catalog for use in digital products. Intricate botanical patterns and repeats; Handcraft over machine production"
+description: "工艺美术运动：浅色界面，画布 #ece2cd，主色 #7a2e2e，正文色 #2b2013，标题字体 'IM Fell English', 'Crimson Text', Georgia, serif，卡片圆角 6px。"
 colors:
   primary: "#7a2e2e"
   background: "#ece2cd"
@@ -56,61 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Arts & Crafts visual system, translated from the Claude Artisan catalog for use in digital products. Intricate botanical patterns and repeats; Handcraft over machine production
+# 工艺美术运动 · Arts & Crafts
 
-- **Category:** historical
-- **Era:** 1880s–1910
-- **Origin:** UK (William Morris, John Ruskin).
-- **Reference:** Morris & Co wallpapers; Kelmscott Press.
-- **Structural base:** superfície material com conteúdo em camadas
+## 颜色
 
-**Defining traits:**
-- Intricate botanical patterns and repeats
-- Handcraft over machine production
-- Earthy natural palettes
-- Ornamental borders, medieval revival type
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #7a2e2e |  |
+| background | #ece2cd |  |
+| surface | #fbf5e6 |  |
+| text | #2b2013 |  |
+| accent | #4a6741 |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #ece2cd
-- **surface** — #fbf5e6
-- **surface-strong** — #e3d3ac
-- **border** — #6b4a2b
-- **text** — #2b2013
-- **text-muted** — #5c4a30
-- **primary** — #7a2e2e
-- **accent** — #4a6741
+字体族：'IM Fell English', 'Crimson Text', Georgia, serif、'Crimson Text', 'EB Garamond', Georgia, serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'IM Fell English', 'Crimson Text', Georgia, serif
-- Body: 'Crimson Text', 'EB Garamond', Georgia, serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- superfície material com conteúdo em camadas
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Intricate botanical patterns and repeats; Handcraft over machine production; Earthy natural palettes; Ornamental borders, medieval revival type; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 3px |  |
+| md | 4px |  |
+| lg | 6px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 3px, 4px, 6px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #7a2e2e | #FFFFFF |  | 4px | 16px |  |  |
+| button-secondary | #4a6741 | #FFFFFF |  | 4px | 16px |  |  |
+| card | #fbf5e6 | #000000 |  | 6px | 24px |  |  |
+| page | #ece2cd | #2b2013 |  |  | 16px |  |  |

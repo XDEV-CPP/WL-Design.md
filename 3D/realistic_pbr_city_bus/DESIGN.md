@@ -139,3 +139,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C05"
 ---
+
+## 速读
+
+- 资产：M044 城市公交车（City Bus），类别 VEHICLE，用途 URBAN_TRANSIT_BUS，风格 REALISTIC_PBR
+- 几何：QUAD_DOMINANT_MANIFOLD，30000 三角面，19500 顶点，4 级 LOD
+- 材质：4 槽，主色 #A83232，贴图 2048×2048
+- 尺寸：2.55 × 3.1 × 11.5 m
+- 动画：3 段（WHEEL_ROLL 0-60 帧 @30fps；DOOR_FOLD 61-95 帧 @30fps；KNEEL_ONCE 96-120 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `city_bus`
+- 限制：≤37500 三角面，≤2048 贴图，≤4 材质槽

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Base Web"
-description: "Base Web visual system, translated from the Claude Artisan catalog for use in digital products. Highly themeable primitives; Neutral, functional, mobility-app roots"
+description: "Base Web设计系统：浅色界面，画布 #ffffff，主色 #276ef1，正文色 #000000，标题字体 'Uber Move', 'Helvetica Neue', Arial, sans-serif，卡片圆角 12px。"
 colors:
   primary: "#276ef1"
   background: "#ffffff"
@@ -56,61 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Base Web visual system, translated from the Claude Artisan catalog for use in digital products. Highly themeable primitives; Neutral, functional, mobility-app roots
+# Base Web设计系统 · Base Web
 
-- **Category:** flat-platform
-- **Era:** 2018–present
-- **Origin:** Uber.
-- **Reference:** Uber web products.
-- **Structural base:** shell de aplicação com navegação e cartões
+## 颜色
 
-**Defining traits:**
-- Highly themeable primitives
-- Neutral, functional, mobility-app roots
-- Strong theming tokens
-- Accessible components
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #276ef1 |  |
+| background | #ffffff |  |
+| surface | #ffffff |  |
+| text | #000000 |  |
+| accent | #06c167 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #ffffff
-- **surface** — #ffffff
-- **surface-strong** — #f6f6f6
-- **border** — #e2e2e2
-- **text** — #000000
-- **text-muted** — #5e5e5e
-- **primary** — #276ef1
-- **accent** — #06c167
+字体族：'Uber Move', 'Helvetica Neue', Arial, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Uber Move', 'Helvetica Neue', Arial, sans-serif
-- Body: 'Uber Move', 'Helvetica Neue', Arial, sans-serif
-- Mono: 'Uber Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- shell de aplicação com navegação e cartões
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Highly themeable primitives; Neutral, functional, mobility-app roots; Strong theming tokens; Accessible components; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 12px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 4px, 8px, 12px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #276ef1 | #000000 |  | 8px | 16px |  |  |
+| button-secondary | #06c167 | #000000 |  | 8px | 16px |  |  |
+| card | #ffffff | #000000 |  | 12px | 24px |  |  |
+| page | #ffffff | #000000 |  |  | 16px |  |  |

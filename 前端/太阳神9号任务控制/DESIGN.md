@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "HELIOS-9 // MISSION CONTROL"
-description: "Interactive/Animated style with CSS Grid and Flexbox."
+description: "太阳神9号任务控制：，主色 #0C0F14，标题字体 var(--sys)，卡片圆角 16px。"
 colors:
   primary: "#0C0F14"
   secondary: "#11151C"
@@ -25,50 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 太阳神9号任务控制 · HELIOS-9 // MISSION CONTROL
 
-HELIOS-9 // MISSION CONTROL - Interactive/Animated style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0C0F14 |  |
+| secondary | #11151C |  |
+| tertiary | #141922 |  |
 
-- **Style:** Interactive/Animated
-- **Keywords:** helios, mission, control
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：var(--sys)
 
-- **#0C0F14**
-- **#11151C**
-- **#141922**
-- **#FFB347**
-- **#E8DCC8**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **var(--sys)**
-- **var(--mono)**
-- **var(--mono)}
+## 间距与布局
 
-  /* ————— module grid ————— */
-  main.grid{
-    display:grid**
-- **var(--mono)}
-  .odo b{
-    display:inline-block**
+间距阶梯：1rem / 2rem / 4rem
 
-## Layout
+## 圆角
 
-- **Features:** CSS Grid, Flexbox, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Border Radius, Aspect Ratio
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
 
-## Effects
+## 特效
 
 - Gradients
 - Micro-animations
 - Hover Effects
-
-## Use Case
-
-Interactive/Animated apps, Landing pages, Experimental projects.

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "KITE FESTIVAL — paper winds"
-description: "Interactive/Game style with Flexbox and Backdrop Filter."
+description: "纸鸢节：，主色 #ffb27a，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#ffb27a"
   secondary: "#e88a9a"
@@ -25,43 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 纸鸢节 · KITE FESTIVAL — paper winds
 
-KITE FESTIVAL — paper winds - Interactive/Game style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #ffb27a |  |
+| secondary | #e88a9a |  |
+| tertiary | #b06a9a |  |
 
-- **Style:** Interactive/Game
-- **Keywords:** kite, festival, physics
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#ffb27a**
-- **#e88a9a**
-- **#b06a9a**
-- **#6a4a8a**
-- **#4a2438**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Gradients, Text Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Interactive/Game apps, Landing pages, Experimental projects.

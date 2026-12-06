@@ -111,3 +111,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C07"
 ---
+
+## 速读
+
+- 资产：M068 脚手架（Scaffold），类别 INDUSTRIAL，用途 CONSTRUCTION_SCAFFOLD_MODULE，风格 HARD_SURFACE_INDUSTRIAL
+- 几何：TUBULAR_FRAME，5200 三角面，3380 顶点，3 级 LOD
+- 材质：3 槽，主色 #9AA0A4，贴图 2048×2048
+- 尺寸：2.5 × 3 × 1.2 m
+- 动画：1 段（STATIC 0-1 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `scaffold`
+- 限制：≤6500 三角面，≤2048 贴图，≤3 材质槽

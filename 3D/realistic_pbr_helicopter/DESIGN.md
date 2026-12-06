@@ -139,3 +139,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C05"
 ---
+
+## 速读
+
+- 资产：M048 直升机（Helicopter），类别 VEHICLE，用途 FLIGHT_SIM_ROTORCRAFT，风格 REALISTIC_PBR
+- 几何：MANIFOLD_HARD_SURFACE，28000 三角面，18200 顶点，4 级 LOD
+- 材质：4 槽，主色 #4A5A38，贴图 2048×2048
+- 尺寸：12.5 × 3.6 × 12 m
+- 动画：3 段（ROTOR_SPIN 0-60 帧 @30fps；HOVER_LOOP 61-110 帧 @30fps；TAIL_YAW 111-140 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `helicopter`
+- 限制：≤35000 三角面，≤2048 贴图，≤4 材质槽

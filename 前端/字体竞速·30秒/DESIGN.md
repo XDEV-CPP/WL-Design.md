@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "TYPE RUNNER — 30 second dash"
-description: "Brutalism style with CSS Grid and Flexbox."
+description: "字体竞速·30秒：，主色 #f2efe6，标题字体 Arial Narrow，卡片圆角 16px。"
 colors:
   primary: "#f2efe6"
   secondary: "#141414"
@@ -25,41 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 字体竞速·30秒 · TYPE RUNNER — 30 second dash
 
-TYPE RUNNER — 30 second dash - Brutalism style from the 2010s Web Brutalism era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #f2efe6 |  |
+| secondary | #141414 |  |
+| tertiary | #e32636 |  |
 
-- **Style:** Brutalism
-- **Keywords:** brutal, typography, speedrun
-- **Era:** 2010s Web Brutalism
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Arial Narrow
 
-- **#f2efe6**
-- **#141414**
-- **#e32636**
-- **#141414f0**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Arial Narrow**
-- **inherit**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, CSS Filters, Keyframe Animations, Transitions, Transforms, Box Shadows, Text Shadows
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Neumorphism
 - Micro-animations
-
-## Use Case
-
-Brutalism apps, Landing pages, Experimental projects.

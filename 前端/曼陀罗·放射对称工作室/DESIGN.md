@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "MANDALA — radial symmetry studio"
-description: "Artistic/Creative style with Flexbox and Backdrop Filter."
+description: "曼陀罗·放射对称工作室：，主色 #171a2b，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#171a2b"
   secondary: "#1d2140"
@@ -25,43 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 曼陀罗·放射对称工作室 · MANDALA — radial symmetry studio
 
-MANDALA — radial symmetry studio - Artistic/Creative style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #171a2b |  |
+| secondary | #1d2140 |  |
+| tertiary | #141628 |  |
 
-- **Style:** Artistic/Creative
-- **Keywords:** mandala, studio
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#171a2b**
-- **#1d2140**
-- **#141628**
-- **#0d0e1c**
-- **#c9cdea**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glow
 - Glass Effect
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Artistic/Creative apps, Landing pages, Experimental projects.

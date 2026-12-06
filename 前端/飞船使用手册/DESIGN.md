@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Spaceship Instruction Manual"
-description: "Landing page that looks like a spaceship instruction manual or engineering blueprint. Ideal for produtos de hardware, startups deep-tech, apis e ferramentas dev, plataformas de engenharia, documentacao tecnica, cybersecurity. AI-ready template."
+description: "飞船使用手册：浅色界面，画布 #FFB800，主色 #0A1628，标题字体 JetBrains Mono。"
 colors:
   primary: "#0A1628"
   secondary: "#E8ECF1"
@@ -29,108 +29,54 @@ components:
     padding: 12px
 ---
 
-## Overview
+# 飞船使用手册 · Spaceship Instruction Manual
 
-Landing page that looks like a spaceship instruction manual or engineering blueprint. Ideal for produtos de hardware, startups deep-tech, apis e ferramentas dev, plataformas de engenharia, documentacao tecnica, cybersecurity. AI-ready template. The spaceship manual aesthetic didn't start as a design trend — it started as necessity. NASA's technical documentation from the 1960s and 70s had to communicate life-or-death procedures through dense diagrams, monospace type, and ruthlessly structured layouts. Every page was a blueprint for survival. There was no room for decoration, only clarity.
+## 颜色
 
-Then Hollywood got hold of it. Prop designers for Alien, 2001, and later Blade Runner built fictional interfaces that borrowed heavily from real aerospace documentation. They added grid overlays, section numbering systems, and that unmistakable combination of technical illustration with sparse, uppercase labeling. The fictional manuals looked more compelling than the real ones because they were designed to be seen, not just read.
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0A1628 |  |
+| secondary | #E8ECF1 |  |
+| tertiary | #00D4FF |  |
+| neutral | #6B7B8D |  |
+| surface | #FFB800 |  |
+| accent | #00E676 |  |
 
-What we have now is the convergence: designers pulling from both the authentic NASA lineage and the cinematic interpretation. The result is a UI language that feels simultaneously functional and aspirational — like you're operating something that matters.
+## 字体
 
-- Density: 7/10 — Compact
-- Variance: 4/10 — Moderate
-- Motion: 1/10 — Static
+字体族：JetBrains Mono
 
-- **Style:** Technical Blueprint, Monospace, Sci-Fi Engineering, Deconstructed, Callout Lines
-- **Keywords:** spaceship manual, blueprint, monospace, technical drawing, callout lines, engineering labels, exploded view, sci-fi technical, low-fi schematic, deconstructed, technical credibility, specification sheet
-- **Era:** 2025-2026 Sci-Fi Technical
-- **Light/Dark:** ✗ None / ✓ Full
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Colors
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Azul Blueprint** (#0A1628) — Accent highlight, links and focus states
-- **Branco Tecnico** (#E8ECF1) — Light surface, card backgrounds
-- **Ciano Linha** (#00D4FF) — Supporting palette color
-- **Cinza Anotacao** (#6B7B8D) — Secondary text, borders, muted elements
-- **Amarelo Alerta** (#FFB800) — Error states, destructive actions
-- **Verde Status** (#00E676) — Success states, positive indicators
-- **Vermelho Critico** (#FF3D00) — Error states, destructive actions
+## 间距与布局
 
+间距阶梯：0.5rem / 1.0rem / 2.0rem
 
-## Typography
+- Grid: CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
+- Spacing rhythm: Balanced. Base unit: 0.5rem (8px).
+- Section vertical gaps: clamp(4rem, 8vw, 8rem).
+- Feature sections: Zig-zag alternating text+image rows. No 3-equal-columns.
+- Mobile collapse: All multi-column layouts collapse below 768px. No horizontal overflow.
+- z-index contract: base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
 
-- **Display / Hero:** JetBrains Mono — Weight 700, tight tracking, used for headline impact
-- **Accent:** Fira Code — Used for decorative or emphasis text
-- **Body:** JetBrains Mono — Weight 400, 16px/1.6 line-height, max 72ch per line
-- **UI Labels / Captions:** JetBrains Mono — 0.875rem, weight 500, slight letter-spacing
-- **Monospace:** JetBrains Mono — Used for code, metadata, and technical values
+## 组件
 
-Scale:
-- Hero: clamp(2.5rem, 5vw, 4rem)
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #0A1628 | #6B7B8D |  |  | 12px |  |  |
+
+## 其他参数
+
+- Body: JetBrains Mono — Weight 400, 16px/1.6 line-height, max 72ch per line
+- UI Labels / Captions: JetBrains Mono — 0.875rem, weight 500, slight letter-spacing
 - H1: 2.25rem
-- H2: 1.5rem
-- Body: 1rem / 1.6
-- Small: 0.875rem
-
-
-## Layout
-
-- **Grid:** CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
-- **Spacing rhythm:** Balanced. Base unit: 0.5rem (8px).
-- **Section vertical gaps:** clamp(4rem, 8vw, 8rem).
-- **Hero layout:** Split-screen (text left, visual right).
-- **Feature sections:** Zig-zag alternating text+image rows. No 3-equal-columns.
-- **Mobile collapse:** All multi-column layouts collapse below 768px. No horizontal overflow.
-- **z-index contract:** base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
-
-
-## Elevation & Depth
-
-Fontes monoespaçadas transmitindo rigor tecnico, linhas finas conectoras (callouts) ligando dados a imagens com SVG paths, rotulos e legendas tecnicas decorativas em uppercase com letter-spacing largo, ilustracoes esquematicas low-fi imitando vistas em explosao de pecas internas, grid com linhas visiveis tipo blueprint, numeracao de secoes estilo manual tecnico (01. 02. 03.), bordas tracejadas finas
-
-- Minimal motion design. Hover states use color transitions only (150ms).
-- No entry animations. No page transitions. Instant, utilitarian feedback.
-- Performance: No animation overhead. Static-first approach.
-
-
-## Shapes
-
-Base corner radius: 8px. See rounded tokens in front matter for the full scale.
-
-
-## Components
-
-- **Primary Button:** Subtly rounded (0.5rem) shape. Accent color fill. Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press. Font weight 600. No outer glows.
-- **Secondary / Ghost Button:** Outline variant. 1.5px border in muted color. Text in primary color. Hover: subtle background fill.
-- **Cards:** Subtly rounded (0.5rem) corners. Surface background. Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
-- **Inputs:** Label above input. 1px border stroke. Focus ring: 2px accent color offset 2px. Error text below in semantic red. No floating labels.
-- **Navigation:** Primary surface background. Active item: accent color indicator. Font weight 500 when active.
-- **Skeletons:** Shimmer animation matching component dimensions. No circular spinners.
-- **Empty States:** Icon-based composition with descriptive text and action button.
-
-
-## Do's and Don'ts
-
-- No emojis in UI — use icon system only (Lucide, Heroicons)
-- No pure black (#000000) — use off-black or charcoal variants
+- Hover states use color transitions only (150ms).
+- Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press.
+- 1.5px border in muted color.
+- Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
 - No oversaturated accent colors (saturation cap: 80%)
-- No 3-column equal-width feature layouts — use zig-zag or asymmetric grid
-- No `h-screen` — use `min-h-[100dvh]`
-- No AI copywriting clichés: "Elevate", "Seamless", "Unleash", "Next-Gen"
-- No broken external image links — use picsum.photos or inline SVG
-- No generic lorem ipsum in demos
-
-- Do Fonte monoespaçada em TODO o texto
-- Do Fundo azul blueprint escuro
-- Do Linhas conectoras SVG (callouts) com setas
-- Do Rotulos tecnicos uppercase com letter-spacing largo
-- Do Grid de fundo visivel sutil
-- Do Numeracao de secoes estilo manual (01. 02.)
-- Do Bordas tracejadas finas
-- Do Indicadores de status coloridos
-- Do Estetica de engenharia profunda
-
-
-## Use Case
-
-Hardware products, Deep-tech startups, APIs and dev tools, Engineering platforms, Technical documentation, Cybersecurity

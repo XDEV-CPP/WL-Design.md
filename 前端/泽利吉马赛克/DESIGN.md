@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "ZELLIGE — the mosaic maker"
-description: "Artistic/Creative style with CSS Grid and Flexbox."
+description: "泽利吉马赛克：，主色 #241a12，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#241a12"
   secondary: "#e8dcc8"
@@ -25,43 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 泽利吉马赛克 · ZELLIGE — the mosaic maker
 
-ZELLIGE — the mosaic maker - Artistic/Creative style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #241a12 |  |
+| secondary | #e8dcc8 |  |
+| tertiary | #f2e6d0 |  |
 
-- **Style:** Artistic/Creative
-- **Keywords:** tiled, mosaic, mandala
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#241a12**
-- **#e8dcc8**
-- **#f2e6d0**
-- **#a08c6e**
-- **#8a795f**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Gradients, Box Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Artistic/Creative apps, Landing pages, Experimental projects.

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Suprematism"
-description: "Suprematism visual system, translated from the Claude Artisan catalog for use in digital products. Pure geometric abstraction floating in space; Limited palette, often on white ground"
+description: "至上主义：浅色界面，画布 #f7f7f5，主色 #d21f1f，正文色 #16161a，标题字体 'Futura', 'Helvetica Neue', sans-serif，卡片圆角 0px。"
 colors:
   primary: "#d21f1f"
   background: "#f7f7f5"
@@ -56,63 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Suprematism visual system, translated from the Claude Artisan catalog for use in digital products. Pure geometric abstraction floating in space; Limited palette, often on white ground
+# 至上主义 · Suprematism
 
-- **Category:** historical
-- **Era:** 1913–1920s
-- **Origin:** Russia (Kazimir Malevich).
-- **Reference:** Malevich 'Black Square'; 'Suprematist Composition'.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Pure geometric abstraction floating in space
-- Limited palette, often on white ground
-- Feeling over representation
-- Circles, rectangles, crosses, tilted planes
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #d21f1f |  |
+| background | #f7f7f5 |  |
+| surface | #ffffff |  |
+| text | #16161a |  |
+| accent | #1c4fa0 |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f7f7f5
-- **surface** — #ffffff
-- **surface-strong** — #efefec
-- **border** — #16161a
-- **text** — #16161a
-- **text-muted** — #55555c
-- **primary** — #d21f1f
-- **accent** — #1c4fa0
-- **black** — #16161a
-- **ochre** — #e0a415
+字体族：'Futura', 'Helvetica Neue', sans-serif、'Futura', 'Helvetica Neue', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Futura', 'Helvetica Neue', sans-serif
-- Body: 'Futura', 'Helvetica Neue', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Pure geometric abstraction floating in space; Limited palette, often on white ground; Feeling over representation; Circles, rectangles, crosses, tilted planes; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 0px |  |
+| md | 0px |  |
+| lg | 0px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 0px, 0px, 0px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #d21f1f | #FFFFFF |  | 0px | 16px |  |  |
+| button-secondary | #1c4fa0 | #FFFFFF |  | 0px | 16px |  |  |
+| card | #ffffff | #000000 |  | 0px | 24px |  |  |
+| page | #f7f7f5 | #16161a |  |  | 16px |  |  |

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Traumacore"
-description: "Traumacore visual system, translated from the Claude Artisan catalog for use in digital products. Childlike imagery (stickers, pastel) + heavy text; Faded nostalgic photos"
+description: "创伤核：浅色界面，画布 #f5e1ea，主色 #ff4d6d，正文色 #1a1a1a，标题字体 'Permanent Marker', 'Caveat', cursive，卡片圆角 6px。"
 colors:
   primary: "#ff4d6d"
   background: "#f5e1ea"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Traumacore visual system, translated from the Claude Artisan catalog for use in digital products. Childlike imagery (stickers, pastel) + heavy text; Faded nostalgic photos
+# 创伤核 · Traumacore
 
-- **Category:** niche
-- **Era:** 2020–present
-- **Origin:** Bittersweet childhood-nostalgia-with-pain aesthetic.
-- **Reference:** Traumacore edits (sensitive-content subculture).
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Childlike imagery (stickers, pastel) + heavy text
-- Faded nostalgic photos
-- Juxtaposition of innocence and distress
-- Emotionally raw
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #ff4d6d |  |
+| background | #f5e1ea |  |
+| surface | #fdf3f7 |  |
+| text | #1a1a1a |  |
+| accent | #9ec9e8 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f5e1ea
-- **surface** — #fdf3f7
-- **surface-strong** — #efd0de
-- **border** — #1a1a1a
-- **text** — #1a1a1a
-- **text-muted** — #6b5560
-- **primary** — #ff4d6d
-- **accent** — #9ec9e8
-- **sticker** — #fff27a
+字体族：'Permanent Marker', 'Caveat', cursive、'Comic Neue', 'Chalkboard', 'Comic Sans MS', sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Permanent Marker', 'Caveat', cursive
-- Body: 'Comic Neue', 'Chalkboard', 'Comic Sans MS', sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Childlike imagery (stickers, pastel) + heavy text; Faded nostalgic photos; Juxtaposition of innocence and distress; Emotionally raw; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 4px |  |
+| lg | 6px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 4px, 6px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #ff4d6d | #000000 |  | 4px | 16px |  |  |
+| button-secondary | #9ec9e8 | #000000 |  | 4px | 16px |  |  |
+| card | #fdf3f7 | #000000 |  | 6px | 24px |  |  |
+| page | #f5e1ea | #1a1a1a |  |  | 16px |  |  |

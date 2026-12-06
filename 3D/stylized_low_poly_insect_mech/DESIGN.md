@@ -125,3 +125,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C01"
 ---
+
+## 速读
+
+- 资产：M009 昆虫机甲（Insect Mech），类别 CHARACTER，用途 GAME_BOSS_MECH，风格 STYLIZED_LOW_POLY
+- 几何：MANIFOLD_HARD_SURFACE，14500 三角面，9425 顶点，3 级 LOD
+- 材质：3 槽，主色 #3B4A3F，贴图 2048×2048
+- 尺寸：1.2 × 0.85 × 1.6 m
+- 动画：3 段（CRAWL_LOOP 0-90 帧 @30fps；WING_DEPLOY 91-130 帧 @30fps；STRIKE_ONCE 131-155 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `insect_mech`
+- 限制：≤18125 三角面，≤2048 贴图，≤3 材质槽

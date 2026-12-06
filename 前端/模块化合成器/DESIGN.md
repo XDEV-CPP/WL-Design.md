@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "MODULAR — the patchbay synth"
-description: "Audio/Music style with Flexbox and Transforms."
+description: "模块化合成器：，主色 #171310，标题字体 Courier New，卡片圆角 16px。"
 colors:
   primary: "#171310"
   secondary: "#d8cfc0"
@@ -25,41 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 模块化合成器 · MODULAR — the patchbay synth
 
-MODULAR — the patchbay synth - Audio/Music style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #171310 |  |
+| secondary | #d8cfc0 |  |
+| tertiary | #3e2c1a |  |
 
-- **Style:** Audio/Music
-- **Keywords:** modular, synth, patchbay
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Courier New
 
-- **#171310**
-- **#d8cfc0**
-- **#3e2c1a**
-- **#2c1e10**
-- **#1c130a**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Audio/Music apps, Landing pages, Experimental projects.

@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C02"
 ---
+
+## 速读
+
+- 资产：M020 弓箭组（Bow And Arrow Set），类别 PROPS，用途 RANGED_WEAPON_SET，风格 HAND_PAINTED_FANTASY
+- 几何：TRIANGULATED_ORGANIC，2400 三角面，1560 顶点，2 级 LOD
+- 材质：3 槽，主色 #7A4B2A，贴图 1024×1024
+- 尺寸：0.1 × 1.4 × 0.12 m
+- 动画：2 段（DRAW_ONCE 0-30 帧 @30fps；RELEASE_ONCE 31-48 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `bow_arrow_set`
+- 限制：≤3000 三角面，≤1024 贴图，≤3 材质槽

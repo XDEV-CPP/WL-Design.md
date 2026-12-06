@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "CHROMA LAB — a color theory bench"
-description: "Scientific style with CSS Grid and Flexbox."
+description: "色彩实验室：，主色 #F5F4F0，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#F5F4F0"
   secondary: "#FFFFFF"
@@ -25,42 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 色彩实验室 · CHROMA LAB — a color theory bench
 
-CHROMA LAB — a color theory bench - Scientific style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #F5F4F0 |  |
+| secondary | #FFFFFF |  |
+| tertiary | #1C1B18 |  |
 
-- **Style:** Scientific
-- **Keywords:** color, lab, mixer
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#F5F4F0**
-- **#FFFFFF**
-- **#1C1B18**
-- **#8B887F**
-- **#E3E1D8**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
-- **var(--mono)**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Blend Modes, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Scientific apps, Landing pages, Experimental projects.

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "THE DARKROOM — a film development timer"
-description: "Time/Clock style with Flexbox and Keyframe Animations."
+description: "暗房·胶片冲洗计时：，主色 #0d0503，标题字体 Courier New，卡片圆角 16px。"
 colors:
   primary: "#0d0503"
   secondary: "#e8a06a"
@@ -25,41 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 暗房·胶片冲洗计时 · THE DARKROOM — a film development timer
 
-THE DARKROOM — a film development timer - Time/Clock style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0d0503 |  |
+| secondary | #e8a06a |  |
+| tertiary | #ff8a4a |  |
 
-- **Style:** Time/Clock
-- **Keywords:** darkroom, film, timer
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Courier New
 
-- **#0d0503**
-- **#e8a06a**
-- **#ff8a4a**
-- **#8a4a2a**
-- **#ffb88a**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Time/Clock apps, Landing pages, Experimental projects.

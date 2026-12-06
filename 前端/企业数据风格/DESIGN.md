@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Estilo de Dados Empresariais"
-description: "Robust and secure landing page for an Autonomous Database. Ideal for landing pages, modern websites. AI-ready template."
+description: "企业数据风格：浅色界面，画布 #ADD8E6，主色 #F80000，标题字体 Helvetica。"
 colors:
   primary: "#F80000"
   secondary: "#000080"
@@ -25,107 +25,53 @@ components:
     padding: 12px
 ---
 
-## Overview
+# 企业数据风格 · Estilo de Dados Empresariais
 
-Robust and secure landing page for an Autonomous Database. Ideal for landing pages, modern websites. AI-ready template. Enterprise data interfaces spent decades looking like they hated their users. Gray rows, tiny monospace type, zero hierarchy. The database was powerful — the UI was punishment. Then Snowflake showed up and proved you could wrap petabyte-scale queries in something that didn't feel like a mainframe terminal. Databricks followed, leaning into notebooks and collaborative workflows. Suddenly data platforms had opinions about whitespace.
+## 颜色
 
-The shift wasn't cosmetic. It was philosophical. These tools recognized that the people querying data weren't all DBAs anymore — they were analysts, PMs, marketers. The interface had to flatten the learning curve without dumbing down the power. That's a brutal design constraint.
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #F80000 |  |
+| secondary | #000080 |  |
+| tertiary | #FFFFFF |  |
+| neutral | #666666 |  |
+| surface | #ADD8E6 |  |
+| accent | #008000 |  |
 
-What emerged is a distinct aesthetic: structured density with breathing room. Dark-mode-first palettes that reduce eye strain during long sessions. Tables that actually communicate hierarchy through subtle color shifts rather than heavy borders. Status indicators that parse at a glance. The futuristic feel isn't decoration — it signals competence. When you're trusting a tool with your company's data infrastructure, it better look like it knows what it's doing.
+## 字体
 
-- Density: 5/10 — Balanced
-- Variance: 2/10 — Structured
-- Motion: 4/10 — Subtle
+字体族：Helvetica
 
-- **Style:** Robust, Secure, Professional
-- **Keywords:** database, cloud, enterprise, autonomous, AI, secure, scalable, reliable, professional, structured
-- **Era:** 2026+ Data Intelligence
-- **Light/Dark:** ✓ Full / ✗ No
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Colors
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Vermelho Corporativo** (#F80000) — Error states, destructive actions
-- **Azul Escuro** (#000080) — Dark surface, primary background
-- **Branco** (#FFFFFF) — Light surface, card backgrounds
-- **Cinza** (#666666) — Secondary text, borders, muted elements
-- **Azul Claro** (#ADD8E6) — Secondary accent
-- **Verde** (#008000) — Success states, positive indicators
-- **Laranja** (#FFA500) — Warm accent, call-to-action secondary
-- **Preto** (#000000) — Deep contrast surface
+## 间距与布局
 
+- Grid: CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
+- Spacing rhythm: Balanced. Base unit: 0.5rem (8px).
+- Section vertical gaps: clamp(4rem, 8vw, 8rem).
+- Feature sections: Zig-zag alternating text+image rows. No 3-equal-columns.
+- Mobile collapse: All multi-column layouts collapse below 768px. No horizontal overflow.
+- z-index contract: base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
 
-## Typography
+## 组件
 
-- **Display / Hero:** Helvetica — Weight 700, tight tracking, used for headline impact
-- **Body:** Helvetica — Weight 400, 16px/1.6 line-height, max 72ch per line
-- **UI Labels / Captions:** Helvetica — 0.875rem, weight 500, slight letter-spacing
-- **Monospace:** JetBrains Mono — Used for code, metadata, and technical values
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #F80000 | #666666 |  |  | 12px |  |  |
 
-Scale:
-- Hero: clamp(2.5rem, 5vw, 4rem)
+## 其他参数
+
+- UI Labels / Captions: Helvetica — 0.875rem, weight 500, slight letter-spacing
 - H1: 2.25rem
-- H2: 1.5rem
-- Body: 1rem / 1.6
-- Small: 0.875rem
-
-
-## Layout
-
-- **Grid:** CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
-- **Spacing rhythm:** Balanced. Base unit: 0.5rem (8px).
-- **Section vertical gaps:** clamp(4rem, 8vw, 8rem).
-- **Hero layout:** Split-screen (text left, visual right).
-- **Feature sections:** Zig-zag alternating text+image rows. No 3-equal-columns.
-- **Mobile collapse:** All multi-column layouts collapse below 768px. No horizontal overflow.
-- **z-index contract:** base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
-
-
-## Elevation & Depth
-
-Visualizações de dados complexos, diagramas de arquitetura de nuvem, brilhos sutis em elementos de segurança, tipografia corporativa e limpa, micro-interações de status de sistema, elementos modulares, animações de fluxo de dados.
-
-- **Physics:** Ease-out curves, 200-300ms duration. Smooth and predictable.
-- **Entry animations:** Fade + translate-Y (16px → 0) over 420ms ease-out. Staggered cascades for lists: 80ms between items.
-- **Hover states:** Subtle color shift + shadow adjustment over 200ms.
-- **Page transitions:** Fade only (200ms).
-- **Performance:** Only transform and opacity animated. No layout-triggering properties.
-
-
-## Shapes
-
-Base corner radius: 8px. See rounded tokens in front matter for the full scale.
-
-
-## Components
-
-- **Primary Button:** Subtly rounded (0.5rem) shape. Accent color fill. Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press. Font weight 600. No outer glows.
-- **Secondary / Ghost Button:** Outline variant. 1.5px border in muted color. Text in primary color. Hover: subtle background fill.
-- **Cards:** Subtly rounded (0.5rem) corners. Surface background. Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
-- **Inputs:** Label above input. 1px border stroke. Focus ring: 2px accent color offset 2px. Error text below in semantic red. No floating labels.
-- **Navigation:** Primary surface background. Active item: accent color indicator. Font weight 500 when active.
-- **Skeletons:** Shimmer animation matching component dimensions. No circular spinners.
-- **Empty States:** Icon-based composition with descriptive text and action button.
-
-
-## Do's and Don'ts
-
-- No emojis in UI — use icon system only (Lucide, Heroicons)
-- No pure black (#000000) — use off-black or charcoal variants
+- Physics: Ease-out curves, 200-300ms duration.
+- Entry animations: Fade + translate-Y (16px → 0) over 420ms ease-out. Staggered cascades for lists: 80ms between items.
+- Hover states: Subtle color shift + shadow adjustment over 200ms.
+- Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press.
+- 1.5px border in muted color.
+- Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
 - No oversaturated accent colors (saturation cap: 80%)
-- No 3-column equal-width feature layouts — use zig-zag or asymmetric grid
-- No `h-screen` — use `min-h-[100dvh]`
-- No AI copywriting clichés: "Elevate", "Seamless", "Unleash", "Next-Gen"
-- No broken external image links — use picsum.photos or inline SVG
-- No generic lorem ipsum in demos
-
-- Do Visualizações de dados
-- Do Diagramas de arquitetura
-- Do Brilhos de segurança
-- Do Tipografia corporativa
-- Do Micro-interações de status
-- Do Animações de fluxo de dados.
-
-
-## Use Case
-
-Landing pages, Modern websites

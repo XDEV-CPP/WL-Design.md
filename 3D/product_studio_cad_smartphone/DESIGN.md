@@ -121,3 +121,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C08"
 ---
+
+## 速读
+
+- 资产：M071 智能手机（Smartphone），类别 ELECTRONICS，用途 CONSUMER_PRODUCT_HERO_SHOT，风格 PRODUCT_STUDIO_CAD
+- 几何：MANIFOLD_HARD_SURFACE，9800 三角面，6370 顶点，3 级 LOD
+- 材质：3 槽，主色 #4A4E55，贴图 2048×2048
+- 尺寸：0.075 × 0.155 × 0.008 m
+- 动画：2 段（SCREEN_ON 0-30 帧 @30fps；BUTTON_PRESS 31-45 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `smartphone`
+- 限制：≤12250 三角面，≤2048 贴图，≤3 材质槽

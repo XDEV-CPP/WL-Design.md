@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Woodcut / Linocut"
-description: "Woodcut / Linocut visual system, translated from the Claude Artisan catalog for use in digital products. Bold, thick, hand-carved black outlines on every shape; Visible gouge/cut-stroke texture filling color areas instead of flat fills"
+description: "木刻与麻胶版：浅色界面，画布 #f2e8d3，主色 #1c1712，正文色 #1c1712，标题字体 'Bebas Neue', 'Anton', 'Arial Black', sans-serif，卡片圆角 4px。"
 colors:
   primary: "#1c1712"
   background: "#f2e8d3"
@@ -56,61 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Woodcut / Linocut visual system, translated from the Claude Artisan catalog for use in digital products. Bold, thick, hand-carved black outlines on every shape; Visible gouge/cut-stroke texture filling color areas instead of flat fills
+# 木刻与麻胶版 · Woodcut / Linocut
 
-- **Category:** texture
-- **Era:** 15th century-present
-- **Origin:** Relief printmaking practiced across Europe and the Americas: an image is carved into wood or linoleum, inked, and pressed onto paper by hand or press.
-- **Reference:** Albrecht Dürer's woodcut prints; WPA-era American relief posters; contemporary linocut protest-poster illustration.
-- **Structural base:** composição editorial com grade tipográfica
+## 颜色
 
-**Defining traits:**
-- Bold, thick, hand-carved black outlines on every shape
-- Visible gouge/cut-stroke texture filling color areas instead of flat fills
-- High-contrast, limited palette: black/cream plus at most one spot color
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #1c1712 |  |
+| background | #f2e8d3 |  |
+| surface | #f8f1e0 |  |
+| text | #1c1712 |  |
+| accent | #a4271f |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f2e8d3
-- **surface** — #f8f1e0
-- **surface-2** — #e9dcbc
-- **text** — #1c1712
-- **text-muted** — #5a4a35
-- **primary** — #1c1712
-- **accent** — #a4271f
-- **cream** — #f2e8d3
-- **carve-line** — #241d16
+字体族：'Bebas Neue', 'Anton', 'Arial Black', sans-serif、'Space Grotesk', 'Helvetica Neue', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Bebas Neue', 'Anton', 'Arial Black', sans-serif
-- Body: 'Space Grotesk', 'Helvetica Neue', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- composição editorial com grade tipográfica
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Bold, thick, hand-carved black outlines on every shape; Visible gouge/cut-stroke texture filling color areas instead of flat fills; High-contrast, limited palette: black/cream plus at most one spot color; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 0px |  |
+| md | 2px |  |
+| lg | 4px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 0px, 2px, 4px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #1c1712 | #FFFFFF |  | 2px | 16px |  |  |
+| button-secondary | #a4271f | #FFFFFF |  | 2px | 16px |  |  |
+| card | #f8f1e0 | #000000 |  | 4px | 24px |  |  |
+| page | #f2e8d3 | #1c1712 |  |  | 16px |  |  |

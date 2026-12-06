@@ -121,3 +121,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C08"
 ---
+
+## 速读
+
+- 资产：M072 笔记本电脑（Laptop），类别 ELECTRONICS，用途 CONSUMER_PORTABLE_COMPUTE，风格 PRODUCT_STUDIO_CAD
+- 几何：MANIFOLD_HARD_SURFACE，14000 三角面，9100 顶点，3 级 LOD
+- 材质：3 槽，主色 #A8ACB0，贴图 2048×2048
+- 尺寸：0.32 × 0.22 × 0.22 m
+- 动画：2 段（LID_OPEN 0-45 帧 @30fps；LID_CLOSE 46-88 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `laptop`
+- 限制：≤17500 三角面，≤2048 贴图，≤3 材质槽

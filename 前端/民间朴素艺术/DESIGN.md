@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Folk Art / Naive Art"
-description: "Folk Art / Naive Art visual system, translated from the Claude Artisan catalog for use in digital products. Flattened perspective with no attempt at photographic realism; Bold, saturated flat color fields"
+description: "民间朴素艺术：浅色界面，画布 #fbf1de，主色 #d63b2f，正文色 #3a2317，标题字体 'Baloo 2', 'Fredoka', sans-serif，卡片圆角 24px。"
 colors:
   primary: "#d63b2f"
   background: "#fbf1de"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Folk Art / Naive Art visual system, translated from the Claude Artisan catalog for use in digital products. Flattened perspective with no attempt at photographic realism; Bold, saturated flat color fields
+# 民间朴素艺术 · Folk Art / Naive Art
 
-- **Category:** historical
-- **Era:** 18th–20th century
-- **Origin:** Self-taught, untrained visual traditions worldwide — rural painters, sign-makers, and craftspeople outside academic art institutions.
-- **Reference:** Grandma Moses farm scenes; Henri Rousseau jungle paintings; Pennsylvania Dutch hex signs.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Flattened perspective with no attempt at photographic realism
-- Bold, saturated flat color fields
-- Decorative repeating motifs: flowers, animals, everyday scenes
-- Thick, confident hand-drawn outlines and warm handmade charm
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #d63b2f |  |
+| background | #fbf1de |  |
+| surface | #fff8ec |  |
+| text | #3a2317 |  |
+| accent | #2f7a63 |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #fbf1de
-- **surface** — #fff8ec
-- **surface-2** — #f3e2bf
-- **text** — #3a2317
-- **text-muted** — #6b4a35
-- **primary** — #d63b2f
-- **accent** — #2f7a63
-- **mustard** — #e0a629
-- **outline-ink** — #2b1a10
+字体族：'Baloo 2', 'Fredoka', sans-serif、'Fredoka', 'Baloo 2', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Baloo 2', 'Fredoka', sans-serif
-- Body: 'Fredoka', 'Baloo 2', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Flattened perspective with no attempt at photographic realism; Bold, saturated flat color fields; Decorative repeating motifs: flowers, animals, everyday scenes; Thick, confident hand-drawn outlines and warm handmade charm; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 6px |  |
+| md | 14px |  |
+| lg | 24px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 6px, 14px, 24px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #d63b2f | #FFFFFF |  | 14px | 16px |  |  |
+| button-secondary | #2f7a63 | #FFFFFF |  | 14px | 16px |  |  |
+| card | #fff8ec | #000000 |  | 24px | 24px |  |  |
+| page | #fbf1de | #3a2317 |  |  | 16px |  |  |

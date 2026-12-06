@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Windows Aero Glass"
-description: "Windows Aero Glass visual system, translated from the Claude Artisan catalog for use in digital products. Translucent window chrome with Gaussian blur; Colored glass tint with reflective sheen"
+description: "Windows毛玻璃：深色界面，画布 #0d2a4a，主色 #3d8eeb，正文色 #f3faff，标题字体 'Segoe UI', Tahoma, sans-serif，卡片圆角 14px。"
 colors:
   primary: "#3d8eeb"
   background: "#0d2a4a"
@@ -56,63 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Windows Aero Glass visual system, translated from the Claude Artisan catalog for use in digital products. Translucent window chrome with Gaussian blur; Colored glass tint with reflective sheen
+# Windows毛玻璃 · Windows Aero Glass
 
-- **Category:** glass
-- **Era:** 2006–2012
-- **Origin:** Microsoft Windows Vista (2006) and Windows 7 Aero.
-- **Reference:** Windows Vista / 7 title bars and taskbar.
-- **Structural base:** grade modular responsiva
+## 颜色
 
-**Defining traits:**
-- Translucent window chrome with Gaussian blur
-- Colored glass tint with reflective sheen
-- Rounded window corners and glow
-- Live thumbnails / Flip 3D
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #3d8eeb |  |
+| background | #0d2a4a |  |
+| surface | #0d2a4a |  |
+| text | #f3faff |  |
+| accent | #8fd7ff |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #0d2a4a
-- **bg-gradient-a** — #14406e
-- **bg-gradient-b** — #0a1c33
-- **surface** — rgba(173, 216, 255, 0.22)
-- **surface-strong** — rgba(173, 216, 255, 0.35)
-- **border** — rgba(255, 255, 255, 0.55)
-- **text** — #f3faff
-- **text-muted** — rgba(243, 250, 255, 0.78)
-- **primary** — #3d8eeb
-- **accent** — #8fd7ff
+字体族：'Segoe UI', Tahoma, sans-serif、'Segoe UI', Tahoma, system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Segoe UI', Tahoma, sans-serif
-- Body: 'Segoe UI', Tahoma, system-ui, sans-serif
-- Mono: 'Consolas', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- grade modular responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Translucent window chrome with Gaussian blur; Colored glass tint with reflective sheen; Rounded window corners and glow; Live thumbnails / Flip 3D; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 6px |  |
+| md | 10px |  |
+| lg | 14px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 6px, 10px, 14px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #3d8eeb | #000000 |  | 10px | 16px |  |  |
+| button-secondary | #8fd7ff | #000000 |  | 10px | 16px |  |  |
+| card | #0d2a4a | #FFFFFF |  | 14px | 24px |  |  |
+| page | #0d2a4a | #f3faff |  |  | 16px |  |  |

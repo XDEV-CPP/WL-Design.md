@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "E-Ink / Paper"
-description: "Design an e-ink/paper style interface. Ideal for landing pages, saas. AI-ready template."
+description: "电子墨水纸感：浅色界面，画布 #FFFF00，主色 #FDFBF7，标题字体 serif for reading。"
 colors:
   primary: "#FDFBF7"
   secondary: "#F5F5F5"
@@ -28,104 +28,53 @@ components:
     padding: 12px
 ---
 
-## Overview
+# 电子墨水纸感 · E-Ink / Paper
 
-Design an e-ink/paper style interface. Ideal for landing pages, saas. AI-ready template. E-ink changed how we think about screens. Not by adding pixels — by removing everything that made screens exhausting. When Amazon shipped the Kindle in 2007, it wasn't just a reading device. It was a quiet argument: maybe interfaces don't need to glow.
+## 颜色
 
-The reMarkable tablet pushed this further. A $400 device that deliberately couldn't do most things. No color. No apps. No notifications. Just paper-like texture under a stylus. Designers noticed. If people were paying premium prices for *less*, something had shifted.
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #FDFBF7 |  |
+| secondary | #F5F5F5 |  |
+| tertiary | #1A1A1A |  |
+| neutral | #4A4A4A |  |
+| surface | #FFFF00 |  |
 
-By the early 2020s, digital well-being wasn't a niche concern — it was a design constraint. Screen Time reports made overuse visible. Grayscale mode became a wellness hack. And slowly, web designers started borrowing the vocabulary of paper: matte surfaces, generous whitespace, typography that breathes. Calm technology — Amber Case's term from 2015 — finally had a visual language. Not retro. Not skeuomorphic. Just... quiet. Interfaces that respect the reader's attention as a finite resource.
+## 字体
 
-- Density: 3/10 — Airy
-- Variance: 2/10 — Structured
-- Motion: 6/10 — Expressive
+字体族：serif for reading
 
-- **Style:** Paper-Like, Minimal, Calm, Readable
-- **Keywords:** Paper-like, matte, high contrast, texture, reading, calm, slow tech, monochrome
-- **Era:** 2020s Digital Well-being
-- **Light/Dark:** ✓ Full / ✗ Low (inverted only)
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.25rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
+| label-caps | 0.75rem | 500 |  |  |  |
 
-## Colors
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Off-White** (#FDFBF7) — Light surface, card backgrounds
-- **Paper White** (#F5F5F5) — Light surface, card backgrounds
-- **Ink Black** (#1A1A1A) — Dark surface, primary background
-- **Pencil Grey** (#4A4A4A) — Secondary text, borders, muted elements
-- **Highlighter Yellow** (#FFFF00) — Warning states, attention indicators
+## 间距与布局
 
+- Grid: CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
+- Spacing rhythm: Balanced. Base unit: 0.5rem (8px).
+- Section vertical gaps: clamp(4rem, 8vw, 8rem).
+- Feature sections: Zig-zag alternating text+image rows. No 3-equal-columns.
+- Mobile collapse: All multi-column layouts collapse below 768px. No horizontal overflow.
+- z-index contract: base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
 
-## Typography
+## 组件
 
-- **Display / Hero:** serif for reading — Weight 700, tight tracking, used for headline impact
-- **Body:** serif for reading — Weight 400, 16px/1.6 line-height, max 72ch per line
-- **UI Labels / Captions:** serif for reading — 0.875rem, weight 500, slight letter-spacing
-- **Monospace:** JetBrains Mono — Used for code, metadata, and technical values
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #FDFBF7 | #4A4A4A |  |  | 12px |  |  |
 
-Scale:
+## 其他参数
+
+- UI Labels / Captions: serif for reading — 0.875rem, weight 500, slight letter-spacing
 - Hero: clamp(2.5rem, 5vw, 4rem)
-- H1: 2.25rem
-- H2: 1.5rem
-- Body: 1rem / 1.6
-- Small: 0.875rem
-
-
-## Layout
-
-- **Grid:** CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
-- **Spacing rhythm:** Balanced. Base unit: 0.5rem (8px).
-- **Section vertical gaps:** clamp(4rem, 8vw, 8rem).
-- **Hero layout:** Split-screen (text left, visual right).
-- **Feature sections:** Zig-zag alternating text+image rows. No 3-equal-columns.
-- **Mobile collapse:** All multi-column layouts collapse below 768px. No horizontal overflow.
-- **z-index contract:** base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
-
-
-## Elevation & Depth
-
-No motion blur, distinct page turns, grain/noise texture, sharp transitions (no fade)
-
-- **Physics:** Spring — stiffness 120, damping 20. Confident, weighted transitions.
-- **Entry animations:** Fade + translate-Y (16px → 0) over 480ms ease-out. Staggered cascades for lists: 100ms between items.
-- **Hover states:** Scale(1.03) + shadow lift over 200ms.
-- **Page transitions:** Fade + slide (300ms).
-- **Performance:** Only transform and opacity animated. No layout-triggering properties.
-
-
-## Shapes
-
-Base corner radius: 8px. See rounded tokens in front matter for the full scale.
-
-
-## Components
-
-- **Primary Button:** Subtly rounded (0.5rem) shape. Accent color fill. Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press. Font weight 600. No outer glows.
-- **Secondary / Ghost Button:** Outline variant. 1.5px border in muted color. Text in primary color. Hover: subtle background fill.
-- **Cards:** Subtly rounded (0.5rem) corners. Surface background. Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
-- **Inputs:** Label above input. 1px border stroke. Focus ring: 2px accent color offset 2px. Error text below in semantic red. No floating labels.
-- **Navigation:** Primary surface background. Active item: accent color indicator. Font weight 500 when active.
-- **Skeletons:** Shimmer animation matching component dimensions. No circular spinners.
-- **Empty States:** Icon-based composition with descriptive text and action button.
-
-
-## Do's and Don'ts
-
-- No emojis in UI — use icon system only (Lucide, Heroicons)
-- No pure black (#000000) — use off-black or charcoal variants
+- Entry animations: Fade + translate-Y (16px → 0) over 480ms ease-out. Staggered cascades for lists: 100ms between items.
+- Hover states: Scale(1.03) + shadow lift over 200ms.
+- Page transitions: Fade + slide (300ms).
+- Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press.
+- 1.5px border in muted color.
+- Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
 - No oversaturated accent colors (saturation cap: 80%)
-- No 3-column equal-width feature layouts — use zig-zag or asymmetric grid
-- No `h-screen` — use `min-h-[100dvh]`
-- No AI copywriting clichés: "Elevate", "Seamless", "Unleash", "Next-Gen"
-- No broken external image links — use picsum.photos or inline SVG
-- No generic lorem ipsum in demos
-
-- Do Paper background color
-- Do High contrast text
-- Do No animations
-- Do Reading optimized
-- Do Distraction-free
-- Do Print-friendly
-
-
-## Use Case
-
-Landing pages, SaaS

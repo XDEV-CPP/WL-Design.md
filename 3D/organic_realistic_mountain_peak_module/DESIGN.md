@@ -113,3 +113,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C06"
 ---
+
+## 速读
+
+- 资产：M056 山峰模块（Mountain Peak Module），类别 NATURE，用途 TERRAIN_ALPINE_MODULE，风格 ORGANIC_REALISTIC
+- 几何：TRIANGULATED_ORGANIC，22000 三角面，14300 顶点，4 级 LOD
+- 材质：3 槽，主色 #7A7870，贴图 1024×1024
+- 尺寸：60 × 42 × 60 m
+- 动画：1 段（STATIC 0-1 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `mountain_peak_module`
+- 限制：≤27500 三角面，≤1024 贴图，≤3 材质槽

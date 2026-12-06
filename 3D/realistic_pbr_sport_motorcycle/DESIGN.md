@@ -138,3 +138,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C05"
 ---
+
+## 速读
+
+- 资产：M045 运动摩托车（Sport Motorcycle），类别 VEHICLE，用途 GAME_DRIVABLE_MOTORCYCLE，风格 REALISTIC_PBR
+- 几何：QUAD_DOMINANT_MANIFOLD，16000 三角面，10400 顶点，4 级 LOD
+- 材质：4 槽，主色 #C42B2B，贴图 2048×2048
+- 尺寸：0.78 × 1.15 × 2.1 m
+- 动画：3 段（WHEEL_ROLL 0-60 帧 @30fps；LEAN_LEFT 61-90 帧 @30fps；WHEELIE_ONCE 91-120 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `sport_motorcycle`
+- 限制：≤20000 三角面，≤2048 贴图，≤4 材质槽

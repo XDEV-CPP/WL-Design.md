@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "VSCO Girl"
-description: "VSCO Girl visual system, translated from the Claude Artisan catalog for use in digital products. Faded warm film-filter photos; Scrunchies, Hydro Flasks, seashells"
+description: "VSCO女孩：浅色界面，画布 #f3ece1，主色 #6fa8a3，正文色 #4a4038，标题字体 'Caveat', 'Poppins', cursive，卡片圆角 28px。"
 colors:
   primary: "#6fa8a3"
   background: "#f3ece1"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-VSCO Girl visual system, translated from the Claude Artisan catalog for use in digital products. Faded warm film-filter photos; Scrunchies, Hydro Flasks, seashells
+# VSCO女孩 · VSCO Girl
 
-- **Category:** niche
-- **Era:** 2019
-- **Origin:** Summer-2019 teen aesthetic (named after VSCO app).
-- **Reference:** 2019 VSCO/TikTok trend.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Faded warm film-filter photos
-- Scrunchies, Hydro Flasks, seashells
-- Beige/teal beachy palette
-- Casual, sunny, laid-back
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #6fa8a3 |  |
+| background | #f3ece1 |  |
+| surface | #fbf7f0 |  |
+| text | #4a4038 |  |
+| accent | #e8a598 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f3ece1
-- **surface** — #fbf7f0
-- **surface-strong** — #ece2d0
-- **border** — #d8c9ae
-- **text** — #4a4038
-- **text-muted** — #8a7c68
-- **primary** — #6fa8a3
-- **accent** — #e8a598
-- **shell** — #f0d9c0
+字体族：'Caveat', 'Poppins', cursive、'Poppins', 'Segoe UI', sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Caveat', 'Poppins', cursive
-- Body: 'Poppins', 'Segoe UI', sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Faded warm film-filter photos; Scrunchies, Hydro Flasks, seashells; Beige/teal beachy palette; Casual, sunny, laid-back; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 10px |  |
+| md | 18px |  |
+| lg | 28px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 10px, 18px, 28px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #6fa8a3 | #000000 |  | 18px | 16px |  |  |
+| button-secondary | #e8a598 | #000000 |  | 18px | 16px |  |  |
+| card | #fbf7f0 | #000000 |  | 28px | 24px |  |  |
+| page | #f3ece1 | #4a4038 |  |  | 16px |  |  |

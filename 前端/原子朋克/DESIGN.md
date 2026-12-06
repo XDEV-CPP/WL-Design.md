@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Atompunk"
-description: "Atompunk visual system, translated from the Claude Artisan catalog for use in digital products. Googie curves, boomerangs, starbursts; Space-race optimism, atoms and rockets"
+description: "原子朋克：浅色界面，画布 #f7ecd2，主色 #e0692b，正文色 #14262b，标题字体 'Trend Sans', 'Bank Gothic', 'Century Gothic', sans-serif，卡片圆角 16px。"
 colors:
   primary: "#e0692b"
   background: "#f7ecd2"
@@ -56,62 +56,57 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Atompunk visual system, translated from the Claude Artisan catalog for use in digital products. Googie curves, boomerangs, starbursts; Space-race optimism, atoms and rockets
+# 原子朋克 · Atompunk
 
-- **Category:** retrofuturism
-- **Era:** 1998–present
-- **Origin:** Retrofuturism of the atomic age (1945–1965).
-- **Reference:** Fallout series UI; The Jetsons; mid-century ads.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Googie curves, boomerangs, starbursts
-- Space-race optimism, atoms and rockets
-- Teal, orange, chrome, formica
-- Populuxe consumer futurism
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #e0692b |  |
+| background | #f7ecd2 |  |
+| surface | #ffffff |  |
+| text | #14262b |  |
+| accent | #1c8c8c |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f7ecd2
-- **surface** — #ffffff
-- **surface-strong** — #fdd9a5
-- **border** — #1c3f4a
-- **text** — #14262b
-- **text-muted** — #3d5a61
-- **primary** — #e0692b
-- **accent** — #1c8c8c
-- **chrome** — #9fb4b8
+字体族：'Trend Sans', 'Bank Gothic', 'Century Gothic', sans-serif、'Century Gothic', 'Futura', 'Poppins', sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Trend Sans', 'Bank Gothic', 'Century Gothic', sans-serif
-- Body: 'Century Gothic', 'Futura', 'Poppins', sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Googie curves, boomerangs, starbursts; Space-race optimism, atoms and rockets; Teal, orange, chrome, formica; Populuxe consumer futurism; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
 
-## Shapes
+## 组件
+
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #e0692b | #000000 |  | 8px | 16px |  |  |
+| button-secondary | #1c8c8c | #000000 |  | 8px | 16px |  |  |
+| card | #ffffff | #000000 |  | 16px | 24px |  |  |
+| page | #f7ecd2 | #14262b |  |  | 16px |  |  |
+
+## 其他参数
 
 - Radius scale: 4px, 40px 4px 40px 4px, 60px 8px 60px 8px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.

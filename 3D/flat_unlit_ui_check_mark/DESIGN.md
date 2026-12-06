@@ -99,3 +99,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C09"
 ---
+
+## 速读
+
+- 资产：M083 勾选标记（Check Mark），类别 UI_ABSTRACT，用途 UI_CONFIRMATION_AFFORDANCE，风格 FLAT_UNLIT_UI
+- 几何：CLEAN_MANIFOLD_LOW_POLY，180 三角面，117 顶点，1 级 LOD
+- 材质：2 槽，主色 #28A86A，贴图 512×512
+- 尺寸：0.14 × 0.12 × 0.02 m
+- 动画：1 段（DRAW_ONCE 0-30 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `check_mark`
+- 限制：≤225 三角面，≤512 贴图，≤2 材质槽

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Stipple / Pointillism"
-description: "Stipple / Pointillism visual system, translated from the Claude Artisan catalog for use in digital products. Tone built from dots of varying density; Fine detailed dotwork portraits"
+description: "点描点彩：浅色界面，画布 #f7f5ef，主色 #2b2620，正文色 #1e1c17，标题字体 'Playfair Display', 'Georgia', serif，卡片圆角 8px。"
 colors:
   primary: "#2b2620"
   background: "#f7f5ef"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Stipple / Pointillism visual system, translated from the Claude Artisan catalog for use in digital products. Tone built from dots of varying density; Fine detailed dotwork portraits
+# 点描点彩 · Stipple / Pointillism
 
-- **Category:** texture
-- **Era:** Print/art heritage
-- **Origin:** Engraving stipple and Seurat's pointillism.
-- **Reference:** Wall Street Journal hedcuts; Seurat.
-- **Structural base:** composição editorial com grade tipográfica
+## 颜色
 
-**Defining traits:**
-- Tone built from dots of varying density
-- Fine detailed dotwork portraits
-- WSJ 'hedcut' style
-- Refined, editorial, tactile
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #2b2620 |  |
+| background | #f7f5ef |  |
+| surface | #ffffff |  |
+| text | #1e1c17 |  |
+| accent | #a1361c |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f7f5ef
-- **surface** — #ffffff
-- **surface-strong** — #ece8dc
-- **border** — #cfc9b8
-- **text** — #1e1c17
-- **text-muted** — #5e594c
-- **primary** — #2b2620
-- **accent** — #a1361c
-- **dot** — #1e1c17
+字体族：'Playfair Display', 'Georgia', serif、'Georgia', 'Source Serif Pro', serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Playfair Display', 'Georgia', serif
-- Body: 'Georgia', 'Source Serif Pro', serif
-- Mono: 'Courier Prime', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- composição editorial com grade tipográfica
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Tone built from dots of varying density; Fine detailed dotwork portraits; WSJ 'hedcut' style; Refined, editorial, tactile; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 4px |  |
+| lg | 8px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 4px, 8px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #2b2620 | #FFFFFF |  | 4px | 16px |  |  |
+| button-secondary | #a1361c | #FFFFFF |  | 4px | 16px |  |  |
+| card | #ffffff | #000000 |  | 8px | 24px |  |  |
+| page | #f7f5ef | #1e1c17 |  |  | 16px |  |  |

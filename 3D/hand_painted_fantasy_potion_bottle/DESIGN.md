@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C02"
 ---
+
+## 速读
+
+- 资产：M014 药水玻璃瓶（Potion Bottle），类别 PROPS，用途 CONSUMABLE_ITEM，风格 HAND_PAINTED_FANTASY
+- 几何：MANIFOLD_HARD_SURFACE，1400 三角面，910 顶点，2 级 LOD
+- 材质：3 槽，主色 #6FB6A8，贴图 1024×1024
+- 尺寸：0.12 × 0.24 × 0.12 m
+- 动画：2 段（SHAKE_ONCE 0-30 帧 @30fps；GLOW_LOOP 31-90 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `potion_bottle`
+- 限制：≤1750 三角面，≤1024 贴图，≤3 材质槽

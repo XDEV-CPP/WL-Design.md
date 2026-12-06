@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Comic / Manga"
-description: "Comic / Manga visual system, translated from the Claude Artisan catalog for use in digital products. Bold ink outlines, cel shading; Speech bubbles, action lines, SFX lettering"
+description: "漫画：浅色界面，画布 #fef9e7，主色 #e8272c，正文色 #101010，标题字体 'Bangers', 'Anton', 'Impact', sans-serif，卡片圆角 14px。"
 colors:
   primary: "#e8272c"
   background: "#fef9e7"
@@ -56,63 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Comic / Manga visual system, translated from the Claude Artisan catalog for use in digital products. Bold ink outlines, cel shading; Speech bubbles, action lines, SFX lettering
+# 漫画 · Comic / Manga
 
-- **Category:** texture
-- **Era:** 20th c. → present
-- **Origin:** Comic-book and manga illustration conventions.
-- **Reference:** Comic-styled marketing; webtoon UIs.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Bold ink outlines, cel shading
-- Speech bubbles, action lines, SFX lettering
-- Halftone/screentone shading
-- Dynamic paneling
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #e8272c |  |
+| background | #fef9e7 |  |
+| surface | #ffffff |  |
+| text | #101010 |  |
+| accent | #ffd400 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #fef9e7
-- **surface** — #ffffff
-- **surface-strong** — #fff6cc
-- **border** — #101010
-- **text** — #101010
-- **text-muted** — #43423f
-- **primary** — #e8272c
-- **accent** — #ffd400
-- **blue** — #1c4fd6
-- **halftone** — rgba(16, 16, 16, 0.14)
+字体族：'Bangers', 'Anton', 'Impact', sans-serif、'Anton', 'Bangers', 'Arial Black', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Bangers', 'Anton', 'Impact', sans-serif
-- Body: 'Anton', 'Bangers', 'Arial Black', system-ui, sans-serif
-- Mono: 'Comic Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Bold ink outlines, cel shading; Speech bubbles, action lines, SFX lettering; Halftone/screentone shading; Dynamic paneling; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 14px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 4px, 8px, 14px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #e8272c | #000000 |  | 8px | 16px |  |  |
+| button-secondary | #ffd400 | #000000 |  | 8px | 16px |  |  |
+| card | #ffffff | #000000 |  | 14px | 24px |  |  |
+| page | #fef9e7 | #101010 |  |  | 16px |  |  |

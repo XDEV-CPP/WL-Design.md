@@ -111,3 +111,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C06"
 ---
+
+## 速读
+
+- 资产：M054 岩石组（Rock Cluster），类别 NATURE，用途 ENVIRONMENT_ROCK_FORMATION，风格 ORGANIC_REALISTIC
+- 几何：TRIANGULATED_ORGANIC，4600 三角面，2990 顶点，3 级 LOD
+- 材质：3 槽，主色 #8A8A86，贴图 1024×1024
+- 尺寸：2.8 × 1.6 × 2.4 m
+- 动画：1 段（STATIC 0-1 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `rock_cluster`
+- 限制：≤5750 三角面，≤1024 贴图，≤3 材质槽

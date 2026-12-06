@@ -111,3 +111,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C03"
 ---
+
+## 速读
+
+- 资产：M025 双人床（Double Bed），类别 FURNITURE，用途 BEDROOM_FURNISHING，风格 MODERN_MINIMAL
+- 几何：QUAD_DOMINANT_MANIFOLD，5800 三角面，3770 顶点，3 级 LOD
+- 材质：3 槽，主色 #D6C9B4，贴图 1024×1024
+- 尺寸：1.6 × 0.55 × 2.05 m
+- 动画：1 段（SHEET_SETTLE 0-28 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `double_bed`
+- 限制：≤7250 三角面，≤1024 贴图，≤3 材质槽

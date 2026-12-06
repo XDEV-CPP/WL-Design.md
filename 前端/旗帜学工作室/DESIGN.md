@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "BANNER & FIELD — a vexillology studio"
-description: "Neumorphism style with Flexbox and Keyframe Animations."
+description: "旗帜学工作室：，主色 #e8e2d4，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#e8e2d4"
   secondary: "#2a2620"
@@ -25,42 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 旗帜学工作室 · BANNER & FIELD — a vexillology studio
 
-BANNER & FIELD — a vexillology studio - Neumorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #e8e2d4 |  |
+| secondary | #2a2620 |  |
+| tertiary | #8a8274 |  |
 
-- **Style:** Neumorphism
-- **Keywords:** vexillology, flag, studio
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#e8e2d4**
-- **#2a2620**
-- **#8a8274**
-- **#b8b0a0**
-- **#e8dca0**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Neumorphism apps, Landing pages, Experimental projects.

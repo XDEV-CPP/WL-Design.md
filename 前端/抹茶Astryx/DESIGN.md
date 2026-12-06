@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Astryx Matcha"
-description: "Earthy green theme from Meta Astryx Design System. Natural palette with Figtree typography for sustainable brands."
+description: "抹茶Astryx：浅色界面，画布 #FFFFFF，主色 #0D8626，标题字体 Figtree，卡片圆角 16px。"
 colors:
   primary: "#0D8626"
   secondary: "#0B991F"
@@ -37,58 +37,52 @@ components:
     padding: 12px
 ---
 
-## Overview
+# 抹茶Astryx · Astryx Matcha
 
-Earthy green theme from Meta Astryx Design System. Natural palette with Figtree typography for sustainable brands. Astryx Matcha brings organic energy to the system through earthy greens and warm neutrals. Named after the Japanese tea, it balances vitality with calm — ideal for health-conscious products.
+## 颜色
 
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0D8626 |  |
+| secondary | #0B991F |  |
+| tertiary | #24BB5E |  |
+| neutral | #F8F5F0 |  |
+| surface | #FFFFFF |  |
 
+## 字体
 
-## Colors
-- **Primary Green:** #0D8626
-- **Bright Green:** #0B991F
-- **Light Green:** #24BB5E
-- **Background:** Earthy warm neutrals
-- **Surface:** #FFFFFF (light)
-- **Text:** Escuro sobre claro
+字体族：Figtree
 
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.25rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
+| label-caps | 0.75rem | 500 |  |  |  |
 
-## Typography
-- **Heading:** Figtree 600/700
-- **Body:** Figtree 400/500
-- **Code:** SF Mono
-- **Scale:** base 14px (0.875rem), ratio 1.2
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
+## 间距与布局
 
-## Layout
-- **Spacing scale:** 0/2/4/6/8/12/16/20/24/28/32/36/40/44/48 px
-- **Radius:** inner 8px, element 12px, container 16px, page 32px
-- **Element sizes:** sm 28px, md 32px, lg 36px
+间距阶梯：1.0rem / 1.5rem / 2.0rem
 
+- Spacing scale: 0/2/4/6/8/12/16/20/24/28/32/36/40/44/48 px
+- Radius: inner 8px, element 12px, container 16px, page 32px
+- Element sizes: sm 28px, md 32px, lg 36px
 
-## Elevation & Depth
-- Sombras neutras com leve tom quente.
-- Cards elevados com superfície branca sobre background cream.
-- Borders sutis para separação.
+## 圆角
 
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 8px |  |
+| md | 12px |  |
+| lg | 16px |  |
 
-## Shapes
+## 组件
 
-Base corner radius: 8px. See rounded tokens in front matter for the full scale.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #0D8626 | #F8F5F0 |  | 12px | 12px |  |  |
 
+## 其他参数
 
-## Components
-- Buttons primários em verde #0D8626 com texto branco
-- Cards com superfície branca e accent verde em ícones/badges
-- Progress bars e indicadores em gradiente verde
-
-
-## Do's and Don'ts
-- ✓ Use verde como accent para ações e destaques
-- ✓ Mantenha superfícies neutras como base
-- ✗ Não faça backgrounds inteiros em verde
-- ✗ Não misture verdes frios com a paleta quente
-
-
-## Use Case
-
-Sustainability platforms, health and wellness, organic products, eco-tech, gardening apps, and nature-focused brands.
+- Scale: base 14px (0.875rem), ratio 1.2

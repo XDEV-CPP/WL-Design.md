@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Kawaii Doodle Art"
-description: "Kawaii doodle art style landing page. Ideal for projetos infantis, lojas de presentes, apps de bem-estar, fan sites, blogs criativos. AI-ready template."
+description: "可爱涂鸦：浅色界面，画布 #FFDAB9，主色 #FFB7C5，标题字体 Nunito，卡片圆角 72px。"
 colors:
   primary: "#FFB7C5"
   secondary: "#89CFF0"
@@ -30,108 +30,62 @@ components:
     padding: 12px
 ---
 
-## Overview
+# 可爱涂鸦 · Kawaii Doodle Art
 
-Kawaii doodle art style landing page. Ideal for projetos infantis, lojas de presentes, apps de bem-estar, fan sites, blogs criativos. AI-ready template. Kawaii doodle art traces back to 1970s Japan, where the kawaii aesthetic emerged as a cultural rebellion — young women rejecting rigid formality by adopting rounded, childlike handwriting and illustration. This wasn't decoration; it was defiance dressed in soft lines.
+## 颜色
 
-The style crystallized through Sanrio's early character work and exploded globally via sticker culture, purikura booths, and eventually LINE and emoji ecosystems. What makes kawaii doodle distinct from generic cute illustration is the deliberate imperfection — wobbly outlines, slightly off-center eyes, proportions that feel sketched on a napkin rather than constructed in software. It's warmth through roughness.
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #FFB7C5 |  |
+| secondary | #89CFF0 |  |
+| tertiary | #98FB98 |  |
+| neutral | #E6E6FA |  |
+| surface | #FFDAB9 |  |
+| accent | #FFFACD |  |
 
-Today the style lives at the intersection of indie illustration and product design. Designers like Gudetama's creator Amy understood that kawaii works precisely because it refuses polish. The hand-drawn quality signals approachability in a way that vector-perfect illustration never can. When everything on screen feels manufactured, a wobbly doodle face becomes the most honest element in the interface.
+## 字体
 
-- Density: 5/10 — Balanced
-- Variance: 8/10 — Expressive
-- Motion: 6/10 — Expressive
+字体族：Nunito
 
-- **Style:** Cute, Playful, Hand-drawn, Japanese Pop
-- **Keywords:** kawaii, cute, doodle, hand-drawn, pastel, Japanese pop, chibi, stickers, sparkles, rounded
-- **Era:** Japanese Pop Culture (1970s-present)
-- **Light/Dark:** ✓ Full / ✗ No
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Colors
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Sakura Pink** (#FFB7C5) — Primary text color
-- **Baby Blue** (#89CFF0) — Accent highlight, links and focus states
-- **Mint Green** (#98FB98) — Supporting palette color
-- **Lavender** (#E6E6FA) — Extended palette, decorative use
-- **Peach** (#FFDAB9) — Extended palette, decorative use
-- **Lemon Yellow** (#FFFACD) — Warning states, attention indicators
-- **Coral** (#FF7F7F) — Extended palette, decorative use
-- **Lilac** (#DDA0DD) — Extended palette, decorative use
+## 间距与布局
 
+- Grid: CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
+- Spacing rhythm: Balanced. Base unit: 0.5rem (8px).
+- Section vertical gaps: clamp(4rem, 8vw, 8rem).
+- Feature sections: Asymmetric grid with varied card sizes. No 3-equal-columns.
+- Mobile collapse: All multi-column layouts collapse below 768px. No horizontal overflow.
+- z-index contract: base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
 
-## Typography
+## 圆角
 
-- **Display / Hero:** Nunito — Weight 700, tight tracking, used for headline impact
-- **Accent:** Quicksand — Used for decorative or emphasis text
-- **Body:** Nunito — Weight 400, 16px/1.6 line-height, max 72ch per line
-- **UI Labels / Captions:** Nunito — 0.875rem, weight 500, slight letter-spacing
-- **Monospace:** JetBrains Mono — Used for code, metadata, and technical values
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 24px |  |
+| md | 48px |  |
+| lg | 72px |  |
 
-Scale:
-- Hero: clamp(2.5rem, 5vw, 4rem)
+## 组件
+
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #FFB7C5 | #E6E6FA |  | 24px | 12px |  |  |
+
+## 其他参数
+
+- UI Labels / Captions: Nunito — 0.875rem, weight 500, slight letter-spacing
 - H1: 2.25rem
-- H2: 1.5rem
-- Body: 1rem / 1.6
-- Small: 0.875rem
-
-
-## Layout
-
-- **Grid:** CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
-- **Spacing rhythm:** Balanced. Base unit: 0.5rem (8px).
-- **Section vertical gaps:** clamp(4rem, 8vw, 8rem).
-- **Hero layout:** Asymmetric composition.
-- **Feature sections:** Asymmetric grid with varied card sizes. No 3-equal-columns.
-- **Mobile collapse:** All multi-column layouts collapse below 768px. No horizontal overflow.
-- **z-index contract:** base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
-
-
-## Elevation & Depth
-
-Doodle-style hand-drawn borders (wavy/irregular), sparkle/star decorations via CSS pseudo-elements, bouncy hover animations (scale + rotate), rounded everything (20-30px radius), subtle wobble animation on elements, pastel gradient backgrounds
-
-- **Physics:** Spring — stiffness 120, damping 20. Confident, weighted transitions.
-- **Entry animations:** Fade + translate-Y (16px → 0) over 480ms ease-out. Staggered cascades for lists: 100ms between items.
-- **Hover states:** Scale(1.03) + shadow lift over 200ms.
-- **Page transitions:** Fade + slide (300ms).
-- **Performance:** Only transform and opacity animated. No layout-triggering properties.
-
-
-## Shapes
-
-Base corner radius: 24px. See rounded tokens in front matter for the full scale.
-
-
-## Components
-
-- **Primary Button:** Generously rounded (1.5rem) shape. Accent color fill. Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press. Font weight 600. No outer glows.
-- **Secondary / Ghost Button:** Outline variant. 1.5px border in muted color. Text in primary color. Hover: subtle background fill.
-- **Cards:** Generously rounded (1.5rem) corners. Surface background. Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
-- **Inputs:** Label above input. 1px border stroke. Focus ring: 2px accent color offset 2px. Error text below in semantic red. No floating labels.
-- **Navigation:** Primary surface background. Active item: accent color indicator. Font weight 500 when active.
-- **Skeletons:** Shimmer animation matching component dimensions. No circular spinners.
-- **Empty States:** Icon-based composition with descriptive text and action button.
-
-
-## Do's and Don'ts
-
-- No emojis in UI — use icon system only (Lucide, Heroicons)
-- No pure black (#000000) — use off-black or charcoal variants
+- rounded everything (20-30px radius),
+- Entry animations: Fade + translate-Y (16px → 0) over 480ms ease-out. Staggered cascades for lists: 100ms between items.
+- Hover states: Scale(1.03) + shadow lift over 200ms.
+- Page transitions: Fade + slide (300ms).
+- Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press.
+- 1.5px border in muted color.
+- Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
 - No oversaturated accent colors (saturation cap: 80%)
-- No 3-column equal-width feature layouts — use zig-zag or asymmetric grid
-- No `h-screen` — use `min-h-[100dvh]`
-- No AI copywriting clichés: "Elevate", "Seamless", "Unleash", "Next-Gen"
-- No broken external image links — use picsum.photos or inline SVG
-- No generic lorem ipsum in demos
-
-- Do Pastel color palette consistent
-- Do Doodle-style wavy borders
-- Do Sparkle/star decorations
-- Do Super rounded corners 20-30px
-- Do Bouncy hover animations
-- Do Playful bubbly typography
-
-
-## Use Case
-
-Kids projects, Gift shops, Wellness apps, Fan sites, Creative blogs

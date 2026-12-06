@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Postmodern Graphic Design"
-description: "Postmodern Graphic Design visual system, translated from the Claude Artisan catalog for use in digital products. Rejects rigid grid and objectivity; Layering, collage, historical pastiche, irony"
+description: "后现代平面设计：浅色界面，画布 #efe9df，主色 #e0247a，正文色 #17171a，标题字体 Georgia, 'Times New Roman', serif，卡片圆角 16px。"
 colors:
   primary: "#e0247a"
   background: "#efe9df"
@@ -56,62 +56,57 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Postmodern Graphic Design visual system, translated from the Claude Artisan catalog for use in digital products. Rejects rigid grid and objectivity; Layering, collage, historical pastiche, irony
+# 后现代平面设计 · Postmodern Graphic Design
 
-- **Category:** historical
-- **Era:** 1970s–1990s
-- **Origin:** Reaction to Modernism (Wolfgang Weingart, April Greiman, David Carson).
-- **Reference:** Emigre magazine; MTV identity; Cranbrook work.
-- **Structural base:** grade modular responsiva
+## 颜色
 
-**Defining traits:**
-- Rejects rigid grid and objectivity
-- Layering, collage, historical pastiche, irony
-- Mixed type, texture, decoration
-- Expressive and subjective
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #e0247a |  |
+| background | #efe9df |  |
+| surface | #ffffff |  |
+| text | #17171a |  |
+| accent | #2b6df0 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #efe9df
-- **surface** — #ffffff
-- **surface-strong** — #fff2b8
-- **border** — #17171a
-- **text** — #17171a
-- **text-muted** — #514f52
-- **primary** — #e0247a
-- **accent** — #2b6df0
-- **clash** — #ffce00
+字体族：Georgia, 'Times New Roman', serif、'Helvetica Neue', Arial, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: Georgia, 'Times New Roman', serif
-- Body: 'Helvetica Neue', Arial, sans-serif
-- Mono: 'Courier New', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- grade modular responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Rejects rigid grid and objectivity; Layering, collage, historical pastiche, irony; Mixed type, texture, decoration; Expressive and subjective; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 0px |  |
+| md | 2px |  |
+| lg | 16px |  |
 
-## Shapes
+## 组件
+
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #e0247a | #000000 |  | 2px | 16px |  |  |
+| button-secondary | #2b6df0 | #FFFFFF |  | 2px | 16px |  |  |
+| card | #ffffff | #000000 |  | 16px | 24px |  |  |
+| page | #efe9df | #17171a |  |  | 16px |  |  |
+
+## 其他参数
 
 - Radius scale: 0px, 2px, 999px 4px 999px 4px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.

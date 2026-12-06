@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Art Hoe"
-description: "Art Hoe visual system, translated from the Claude Artisan catalog for use in digital products. Van Gogh/sunflower motifs, paint splatter; Warm earthy + bright accents"
+description: "艺术田园美学：浅色界面，画布 #f5ead9，主色 #c1440e，正文色 #3a2b1e，标题字体 'Playfair Display', 'Cormorant Garamond', Georgia, serif，卡片圆角 18px。"
 colors:
   primary: "#c1440e"
   background: "#f5ead9"
@@ -56,63 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Art Hoe visual system, translated from the Claude Artisan catalog for use in digital products. Van Gogh/sunflower motifs, paint splatter; Warm earthy + bright accents
+# 艺术田园美学 · Art Hoe
 
-- **Category:** niche
-- **Era:** 2015–present
-- **Origin:** Art-student creative-expression subculture.
-- **Reference:** Art Hoe Tumblr collective.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Van Gogh/sunflower motifs, paint splatter
-- Warm earthy + bright accents
-- Journals, film photos, collage
-- Creative, expressive, personal
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #c1440e |  |
+| background | #f5ead9 |  |
+| surface | #fdf3e0 |  |
+| text | #3a2b1e |  |
+| accent | #d4a017 |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f5ead9
-- **surface** — #fdf3e0
-- **surface-strong** — #f7e2c3
-- **border** — #3a2b1e
-- **text** — #3a2b1e
-- **text-muted** — #6b5847
-- **primary** — #c1440e
-- **accent** — #d4a017
-- **olive** — #6b7a3f
-- **clay** — #b5651d
+字体族：'Playfair Display', 'Cormorant Garamond', Georgia, serif、'Nunito Sans', 'Avenir Next', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Playfair Display', 'Cormorant Garamond', Georgia, serif
-- Body: 'Nunito Sans', 'Avenir Next', system-ui, sans-serif
-- Mono: 'Courier Prime', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Van Gogh/sunflower motifs, paint splatter; Warm earthy + bright accents; Journals, film photos, collage; Creative, expressive, personal; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 6px |  |
+| md | 12px |  |
+| lg | 18px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 6px, 12px, 18px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #c1440e | #FFFFFF |  | 12px | 16px |  |  |
+| button-secondary | #d4a017 | #000000 |  | 12px | 16px |  |  |
+| card | #fdf3e0 | #000000 |  | 18px | 24px |  |  |
+| page | #f5ead9 | #3a2b1e |  |  | 16px |  |  |

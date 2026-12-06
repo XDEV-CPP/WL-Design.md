@@ -120,3 +120,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C07"
 ---
+
+## 速读
+
+- 资产：M064 储罐（Storage Tank），类别 INDUSTRIAL，用途 PLANT_STORAGE_VESSEL，风格 HARD_SURFACE_INDUSTRIAL
+- 几何：MANIFOLD_HARD_SURFACE，12000 三角面，7800 顶点，3 级 LOD
+- 材质：3 槽，主色 #B0B4B8，贴图 2048×2048
+- 尺寸：4 × 6.5 × 4 m
+- 动画：2 段（FILL_CYCLE 0-120 帧 @30fps；VENT_ONCE 121-150 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `storage_tank`
+- 限制：≤15000 三角面，≤2048 贴图，≤3 材质槽

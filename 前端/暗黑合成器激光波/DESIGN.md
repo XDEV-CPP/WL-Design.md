@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Laserwave / Darksynth"
-description: "Laserwave / Darksynth visual system, translated from the Claude Artisan catalog for use in digital products. Aggressive neon on black, horror tones; Red/purple/cyan, chrome skulls"
+description: "暗黑合成器激光波：深色界面，画布 #0a0014，主色 #ff2b53，正文色 #f5e9ff，标题字体 'Orbitron', 'Rajdhani', system-ui, sans-serif，卡片圆角 8px。"
 colors:
   primary: "#ff2b53"
   background: "#0a0014"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Laserwave / Darksynth visual system, translated from the Claude Artisan catalog for use in digital products. Aggressive neon on black, horror tones; Red/purple/cyan, chrome skulls
+# 暗黑合成器激光波 · Laserwave / Darksynth
 
-- **Category:** retrofuturism
-- **Era:** 2013–present
-- **Origin:** Darker, harder subgenre of synthwave.
-- **Reference:** Perturbator; Carpenter Brut visuals.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Aggressive neon on black, horror tones
-- Red/purple/cyan, chrome skulls
-- Cinematic, ominous
-- VHS grain and glow
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #ff2b53 |  |
+| background | #0a0014 |  |
+| surface | #170a2e |  |
+| text | #f5e9ff |  |
+| accent | #9b30ff |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #0a0014
-- **surface** — #170a2e
-- **surface-strong** — #23103f
-- **border** — rgba(255,43,109,0.35)
-- **text** — #f5e9ff
-- **text-muted** — #b48ecf
-- **primary** — #ff2b53
-- **accent** — #9b30ff
-- **glow-2** — #ff2b6d
+字体族：'Orbitron', 'Rajdhani', system-ui, sans-serif、'Rajdhani', 'Barlow Condensed', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Orbitron', 'Rajdhani', system-ui, sans-serif
-- Body: 'Rajdhani', 'Barlow Condensed', system-ui, sans-serif
-- Mono: 'Share Tech Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Aggressive neon on black, horror tones; Red/purple/cyan, chrome skulls; Cinematic, ominous; VHS grain and glow; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 4px |  |
+| lg | 8px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 4px, 8px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #ff2b53 | #000000 |  | 4px | 16px |  |  |
+| button-secondary | #9b30ff | #FFFFFF |  | 4px | 16px |  |  |
+| card | #170a2e | #FFFFFF |  | 8px | 24px |  |  |
+| page | #0a0014 | #f5e9ff |  |  | 16px |  |  |

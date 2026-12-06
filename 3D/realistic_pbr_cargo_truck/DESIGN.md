@@ -139,3 +139,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C05"
 ---
+
+## 速读
+
+- 资产：M043 货运卡车（Cargo Truck），类别 VEHICLE，用途 LOGISTICS_SIMULATION_TRUCK，风格 REALISTIC_PBR
+- 几何：MANIFOLD_HARD_SURFACE，26000 三角面，16900 顶点，4 级 LOD
+- 材质：4 槽，主色 #2C4A7A，贴图 2048×2048
+- 尺寸：2.5 × 3.4 × 8.6 m
+- 动画：3 段（WHEEL_ROLL 0-60 帧 @30fps；TAILGATE_LIFT 61-100 帧 @30fps；UNLOAD_CYCLE 101-150 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `cargo_truck`
+- 限制：≤32500 三角面，≤2048 贴图，≤4 材质槽

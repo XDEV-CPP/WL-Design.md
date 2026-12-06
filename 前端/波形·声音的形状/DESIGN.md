@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "WAVEFORM — the shape of sound"
-description: "Audio/Music style with CSS Grid and Flexbox."
+description: "波形·声音的形状：，主色 #f3eee2，标题字体 Iowan Old Style，卡片圆角 16px。"
 colors:
   primary: "#f3eee2"
   secondary: "#eae3d2"
@@ -25,44 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 波形·声音的形状 · WAVEFORM — the shape of sound
 
-WAVEFORM — the shape of sound - Audio/Music style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #f3eee2 |  |
+| secondary | #eae3d2 |  |
+| tertiary | #26241f |  |
 
-- **Style:** Audio/Music
-- **Keywords:** oscilloscope, waveform, lab
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Iowan Old Style
 
-- **#f3eee2**
-- **#eae3d2**
-- **#26241f**
-- **#6b675c**
-- **#1c47c8**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Iowan Old Style**
-- **ui-monospace**
-- **inherit**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Transitions, Transforms, Gradients, Box Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Glow
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Audio/Music apps, Landing pages, Experimental projects.

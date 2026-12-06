@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "NAUTILUS — the drop"
-description: "Glassmorphism style with Flexbox and Backdrop Filter."
+description: "鹦鹉螺号·深潜：，主色 #d8e4f0，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#d8e4f0"
   secondary: "#0a2028"
@@ -25,45 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 鹦鹉螺号·深潜 · NAUTILUS — the drop
 
-NAUTILUS — the drop - Glassmorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #d8e4f0 |  |
+| secondary | #0a2028 |  |
+| tertiary | #4aa0b8 |  |
 
-- **Style:** Glassmorphism
-- **Keywords:** bathyscaphe, descent
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#d8e4f0**
-- **#0a2028**
-- **#4aa0b8**
-- **#0a3a4a**
-- **#051820**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glow
 - Glass Effect
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Glassmorphism apps, Landing pages, Experimental projects.

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Fairycore"
-description: "Fairycore visual system, translated from the Claude Artisan catalog for use in digital products. Ethereal pastels, wings, flowers, glow; Enchanted-forest whimsy"
+description: "精灵核：浅色界面，画布 #fdf3f8，主色 #c9679a，正文色 #4a2b45，标题字体 'Cormorant Garamond', 'Parisienne', 'Georgia', serif，卡片圆角 28px。"
 colors:
   primary: "#c9679a"
   background: "#fdf3f8"
@@ -56,64 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Fairycore visual system, translated from the Claude Artisan catalog for use in digital products. Ethereal pastels, wings, flowers, glow; Enchanted-forest whimsy
+# 精灵核 · Fairycore
 
-- **Category:** niche
-- **Era:** 2020–present
-- **Origin:** Whimsical fairy-tale nature aesthetic.
-- **Reference:** Fairycore Pinterest/TikTok.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Ethereal pastels, wings, flowers, glow
-- Enchanted-forest whimsy
-- Sparkle and soft light
-- Dreamy, magical, delicate
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #c9679a |  |
+| background | #fdf3f8 |  |
+| surface | #fffdfb |  |
+| text | #4a2b45 |  |
+| accent | #8fb98a |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #fdf3f8
-- **bg-gradient-a** — #f6e3f5
-- **bg-gradient-b** — #e3f0e6
-- **surface** — #fffdfb
-- **surface-strong** — #fbeaf3
-- **border** — #e7bfd9
-- **text** — #4a2b45
-- **text-muted** — #7a5573
-- **primary** — #c9679a
-- **accent** — #8fb98a
-- **glow** — #fff3c4
+字体族：'Cormorant Garamond', 'Parisienne', 'Georgia', serif、'Quicksand', 'Nunito', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Cormorant Garamond', 'Parisienne', 'Georgia', serif
-- Body: 'Quicksand', 'Nunito', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Ethereal pastels, wings, flowers, glow; Enchanted-forest whimsy; Sparkle and soft light; Dreamy, magical, delicate; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 10px |  |
+| md | 18px |  |
+| lg | 28px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 10px, 18px, 28px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #c9679a | #000000 |  | 18px | 16px |  |  |
+| button-secondary | #8fb98a | #000000 |  | 18px | 16px |  |  |
+| card | #fffdfb | #000000 |  | 28px | 24px |  |  |
+| page | #fdf3f8 | #4a2b45 |  |  | 16px |  |  |

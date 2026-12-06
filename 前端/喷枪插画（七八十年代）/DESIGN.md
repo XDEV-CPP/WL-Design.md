@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Airbrush / 70s-80s Illustration"
-description: "Airbrush / 70s-80s Illustration visual system, translated from the Claude Artisan catalog for use in digital products. Smooth gradient shading and soft glows; Chrome, lasers, fantasy sci-fi scenes"
+description: "喷枪插画（七八十年代）：深色界面，画布 #1a0f2e，主色 #ff6b35，正文色 #fdf3e7，标题字体 'Eurostile', 'Century Gothic', sans-serif，卡片圆角 32px。"
 colors:
   primary: "#ff6b35"
   background: "#1a0f2e"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Airbrush / 70s-80s Illustration visual system, translated from the Claude Artisan catalog for use in digital products. Smooth gradient shading and soft glows; Chrome, lasers, fantasy sci-fi scenes
+# 喷枪插画（七八十年代） · Airbrush / 70s-80s Illustration
 
-- **Category:** texture
-- **Era:** 1970s–1980s
-- **Origin:** Airbrush illustration golden age (sci-fi/van art).
-- **Reference:** 70s-80s sci-fi paperback covers; van murals.
-- **Structural base:** composição editorial com grade tipográfica
+## 颜色
 
-**Defining traits:**
-- Smooth gradient shading and soft glows
-- Chrome, lasers, fantasy sci-fi scenes
-- Highly polished rendered surfaces
-- Retro album/poster illustration
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #ff6b35 |  |
+| background | #1a0f2e |  |
+| surface | #2b1b3d |  |
+| text | #fdf3e7 |  |
+| accent | #ff2e88 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #1a0f2e
-- **surface** — #2b1b3d
-- **surface-strong** — #3d2554
-- **border** — #6b4a8a
-- **text** — #fdf3e7
-- **text-muted** — rgba(253, 243, 231, 0.72)
-- **primary** — #ff6b35
-- **accent** — #ff2e88
-- **chrome** — #cbd5e1
+字体族：'Eurostile', 'Century Gothic', sans-serif、'Avenir Next', 'Century Gothic', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Eurostile', 'Century Gothic', sans-serif
-- Body: 'Avenir Next', 'Century Gothic', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- composição editorial com grade tipográfica
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Smooth gradient shading and soft glows; Chrome, lasers, fantasy sci-fi scenes; Highly polished rendered surfaces; Retro album/poster illustration; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 8px |  |
+| md | 16px |  |
+| lg | 32px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 8px, 16px, 32px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #ff6b35 | #000000 |  | 16px | 16px |  |  |
+| button-secondary | #ff2e88 | #000000 |  | 16px | 16px |  |  |
+| card | #2b1b3d | #FFFFFF |  | 32px | 24px |  |  |
+| page | #1a0f2e | #fdf3e7 |  |  | 16px |  |  |

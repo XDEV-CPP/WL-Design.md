@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "WILDLINE — a savanna that draws itself"
-description: "Glassmorphism style with Flexbox and Backdrop Filter."
+description: "野生线条·自绘草原：，主色 #f2e8d4，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#f2e8d4"
   secondary: "#4a3a28"
@@ -25,42 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 野生线条·自绘草原 · WILDLINE — a savanna that draws itself
 
-WILDLINE — a savanna that draws itself - Glassmorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #f2e8d4 |  |
+| secondary | #4a3a28 |  |
+| tertiary | #5a4a32 |  |
 
-- **Style:** Glassmorphism
-- **Keywords:** vector, safari
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#f2e8d4**
-- **#4a3a28**
-- **#5a4a32**
-- **#a08c6a**
-- **#6a5a44**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Hover Effects
-
-## Use Case
-
-Glassmorphism apps, Landing pages, Experimental projects.

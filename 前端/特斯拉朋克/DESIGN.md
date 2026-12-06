@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Teslapunk"
-description: "Teslapunk visual system, translated from the Claude Artisan catalog for use in digital products. Crackling blue-white arc-lightning motifs; Polished copper and brass coil detailing"
+description: "特斯拉朋克：深色界面，画布 #060b1a，主色 #4fd8ff，正文色 #eaf4ff，标题字体 'Cinzel', 'Cormorant', serif，卡片圆角 22px。"
 colors:
   primary: "#4fd8ff"
   background: "#060b1a"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Teslapunk visual system, translated from the Claude Artisan catalog for use in digital products. Crackling blue-white arc-lightning motifs; Polished copper and brass coil detailing
+# 特斯拉朋克 · Teslapunk
 
-- **Category:** retrofuturism
-- **Era:** 1890s–1920s (imagined future, revival ongoing)
-- **Origin:** Retrofuturist genre built around Nikola Tesla-era electrical imagining — the turn-of-the-century dream of a 'wireless electrical future' powered by high-voltage coils, arc lightning, and wireless power transmission (Wardenclyffe Tower, the Tesla coil).
-- **Reference:** Tesla's Colorado Springs and Wardenclyffe experiments; period illustrations of induction coils and arc-lightning demonstrations.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Crackling blue-white arc-lightning motifs
-- Polished copper and brass coil detailing
-- Deep midnight-blue backgrounds
-- Glowing filament/vacuum-tube light sources; wireless-electrical-future optimism
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #4fd8ff |  |
+| background | #060b1a |  |
+| surface | #0d1830 |  |
+| text | #eaf4ff |  |
+| accent | #d98a3d |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #060b1a
-- **surface** — #0d1830
-- **surface-2** — #142544
-- **text** — #eaf4ff
-- **text-muted** — #9fb8d9
-- **primary** — #4fd8ff
-- **accent** — #d98a3d
-- **brass** — #c9a24b
-- **copper** — #a8622f
+字体族：'Cinzel', 'Cormorant', serif、'Cormorant', 'EB Garamond', system-ui, serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Cinzel', 'Cormorant', serif
-- Body: 'Cormorant', 'EB Garamond', system-ui, serif
-- Mono: 'JetBrains Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Crackling blue-white arc-lightning motifs; Polished copper and brass coil detailing; Deep midnight-blue backgrounds; Glowing filament/vacuum-tube light sources; wireless-electrical-future optimism; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 3px |  |
+| md | 10px |  |
+| lg | 22px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 3px, 10px, 22px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #4fd8ff | #000000 |  | 10px | 16px |  |  |
+| button-secondary | #d98a3d | #000000 |  | 10px | 16px |  |  |
+| card | #0d1830 | #FFFFFF |  | 22px | 24px |  |  |
+| page | #060b1a | #eaf4ff |  |  | 16px |  |  |

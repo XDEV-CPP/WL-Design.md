@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C03"
 ---
+
+## 速读
+
+- 资产：M026 落地灯（Floor Lamp），类别 FURNITURE，用途 AMBIENT_FLOOR_LIGHTING，风格 MODERN_MINIMAL
+- 几何：MANIFOLD_HARD_SURFACE，1900 三角面，1235 顶点，2 级 LOD
+- 材质：3 槽，主色 #B99A55，贴图 1024×1024
+- 尺寸：0.38 × 1.65 × 0.38 m
+- 动画：2 段（SWITCH_ON 0-20 帧 @30fps；DIM_LOOP 21-60 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `floor_lamp`
+- 限制：≤2375 三角面，≤1024 贴图，≤3 材质槽

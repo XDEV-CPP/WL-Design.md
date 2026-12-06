@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "PHILATELY — the stamp album"
-description: "Vintage/Nostalgic style with CSS Grid and Flexbox."
+description: "集邮册：，主色 #efe8d8，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#efe8d8"
   secondary: "#4a3c2c"
@@ -25,43 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 集邮册 · PHILATELY — the stamp album
 
-PHILATELY — the stamp album - Vintage/Nostalgic style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #efe8d8 |  |
+| secondary | #4a3c2c |  |
+| tertiary | #f6efe0 |  |
 
-- **Style:** Vintage/Nostalgic
-- **Keywords:** philately, stamp, album
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#efe8d8**
-- **#4a3c2c**
-- **#f6efe0**
-- **#ece2cc**
-- **#3c2f22**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Transitions, Transforms, Gradients, Box Shadows, Border Radius, CSS Masks
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Vintage/Nostalgic apps, Landing pages, Experimental projects.

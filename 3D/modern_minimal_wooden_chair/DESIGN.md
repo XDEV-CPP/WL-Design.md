@@ -104,3 +104,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C03"
 ---
+
+## 速读
+
+- 资产：M021 四腿木椅（Wooden Chair），类别 FURNITURE，用途 SEATING_DINING，风格 MODERN_MINIMAL
+- 几何：MANIFOLD_HARD_SURFACE，2800 三角面，1820 顶点，2 级 LOD
+- 材质：2 槽，主色 #B98A55，贴图 1024×1024
+- 尺寸：0.45 × 0.9 × 0.48 m
+- 动画：1 段（PULL_OUT_ONCE 0-24 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `wooden_chair`
+- 限制：≤3500 三角面，≤1024 贴图，≤2 材质槽

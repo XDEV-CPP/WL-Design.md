@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Mesh Gradient"
-description: "Mesh Gradient visual system, translated from the Claude Artisan catalog for use in digital products. Multi-point smooth gradients that blend many hues; Organic, cloud-like color transitions"
+description: "网格渐变：深色界面，画布 #0b0b16，主色 #7c6bff，正文色 #f5f4fb，标题字体 'Cabinet Grotesk', 'Inter', sans-serif，卡片圆角 26px。"
 colors:
   primary: "#7c6bff"
   background: "#0b0b16"
@@ -56,65 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Mesh Gradient visual system, translated from the Claude Artisan catalog for use in digital products. Multi-point smooth gradients that blend many hues; Organic, cloud-like color transitions
+# 网格渐变 · Mesh Gradient
 
-- **Category:** morphism
-- **Era:** 2021–present
-- **Origin:** Popularized by design tools (Mesh Gradient generators, Figma plugins).
-- **Reference:** Stripe backgrounds; Apple event key art.
-- **Structural base:** shell de aplicação com navegação e cartões
+## 颜色
 
-**Defining traits:**
-- Multi-point smooth gradients that blend many hues
-- Organic, cloud-like color transitions
-- Used as hero backgrounds
-- Often animated/shifting
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #7c6bff |  |
+| background | #0b0b16 |  |
+| surface | #0b0b16 |  |
+| text | #f5f4fb |  |
+| accent | #ff8fd6 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #0b0b16
-- **surface** — rgba(255, 255, 255, 0.06)
-- **surface-strong** — rgba(255, 255, 255, 0.11)
-- **border** — rgba(255, 255, 255, 0.14)
-- **text** — #f5f4fb
-- **text-muted** — rgba(245, 244, 251, 0.70)
-- **primary** — #7c6bff
-- **accent** — #ff8fd6
-- **mesh-a** — #4f46e5
-- **mesh-b** — #06b6d4
-- **mesh-c** — #f472b6
-- **mesh-d** — #fbbf24
+字体族：'Cabinet Grotesk', 'Inter', sans-serif、'Inter', system-ui, -apple-system, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Cabinet Grotesk', 'Inter', sans-serif
-- Body: 'Inter', system-ui, -apple-system, sans-serif
-- Mono: 'JetBrains Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- shell de aplicação com navegação e cartões
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Multi-point smooth gradients that blend many hues; Organic, cloud-like color transitions; Used as hero backgrounds; Often animated/shifting; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 10px |  |
+| md | 16px |  |
+| lg | 26px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 10px, 16px, 26px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #7c6bff | #000000 |  | 16px | 16px |  |  |
+| button-secondary | #ff8fd6 | #000000 |  | 16px | 16px |  |  |
+| card | #0b0b16 | #FFFFFF |  | 26px | 24px |  |  |
+| page | #0b0b16 | #f5f4fb |  |  | 16px |  |  |

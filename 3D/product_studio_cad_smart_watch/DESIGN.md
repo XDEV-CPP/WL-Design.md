@@ -120,3 +120,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C08"
 ---
+
+## 速读
+
+- 资产：M076 智能手表（Smart Watch），类别 ELECTRONICS，用途 CONSUMER_WEARABLE_DISPLAY，风格 PRODUCT_STUDIO_CAD
+- 几何：MANIFOLD_HARD_SURFACE，5400 三角面，3510 顶点，3 级 LOD
+- 材质：3 槽，主色 #B8BCC0，贴图 2048×2048
+- 尺寸：0.04 × 0.05 × 0.012 m
+- 动画：2 段（SCREEN_WAKE 0-24 帧 @30fps；HEARTBEAT_PULSE 25-80 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `smart_watch`
+- 限制：≤6750 三角面，≤2048 贴图，≤3 材质槽

@@ -113,3 +113,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C04"
 ---
+
+## 速读
+
+- 资产：M033 拱桥（Arch Bridge），类别 ARCHITECTURE，用途 CROSSING_BRIDGE_MODULE，风格 MODULAR_PBR
+- 几何：MANIFOLD_GRID_ALIGNED，9800 三角面，6370 顶点，3 级 LOD
+- 材质：3 槽，主色 #A8A49A，贴图 2048×2048
+- 尺寸：14 × 4.5 × 3.2 m
+- 动画：1 段（STATIC 0-1 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `arch_bridge`
+- 限制：≤12250 三角面，≤2048 贴图，≤3 材质槽

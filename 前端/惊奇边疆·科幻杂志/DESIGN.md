@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "PULP — amazing frontiers"
-description: "Creative/Experimental style with Flexbox and Transitions."
+description: "惊奇边疆·科幻杂志：，主色 #201810，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#201810"
   secondary: "#150f0a"
@@ -25,44 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 惊奇边疆·科幻杂志 · PULP — amazing frontiers
 
-PULP — amazing frontiers - Creative/Experimental style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #201810 |  |
+| secondary | #150f0a |  |
+| tertiary | #e8dcc8 |  |
 
-- **Style:** Creative/Experimental
-- **Keywords:** pulp, scifi, covers
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#201810**
-- **#150f0a**
-- **#e8dcc8**
-- **#ffd98a**
-- **#8a795c**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Transitions, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Glow
 - Gradients
 - 3D/Parallax
 - Hover Effects
-
-## Use Case
-
-Creative/Experimental apps, Landing pages, Experimental projects.

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "FOLD — one thousand cranes"
-description: "Artistic/Creative style with Flexbox and CSS Filters."
+description: "折·千纸鹤：，主色 #d8cbb0，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#d8cbb0"
   secondary: "#4a3a28"
@@ -25,43 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 折·千纸鹤 · FOLD — one thousand cranes
 
-FOLD — one thousand cranes - Artistic/Creative style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #d8cbb0 |  |
+| secondary | #4a3a28 |  |
+| tertiary | #5a4a32 |  |
 
-- **Style:** Artistic/Creative
-- **Keywords:** origami, folding, steps
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#d8cbb0**
-- **#4a3a28**
-- **#5a4a32**
-- **#9a8760**
-- **#7a6a4a**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Gradients
 - 3D/Parallax
 - Hover Effects
 - Noise/Grain
-
-## Use Case
-
-Artistic/Creative apps, Landing pages, Experimental projects.

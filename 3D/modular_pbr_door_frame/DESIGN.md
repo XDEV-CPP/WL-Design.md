@@ -120,3 +120,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C04"
 ---
+
+## 速读
+
+- 资产：M039 门框（Door Frame），类别 ARCHITECTURE，用途 PORTAL_DOOR_MODULE，风格 MODULAR_PBR
+- 几何：MANIFOLD_GRID_ALIGNED，2200 三角面，1430 顶点，2 级 LOD
+- 材质：3 槽，主色 #7A5230，贴图 2048×2048
+- 尺寸：1.2 × 2.4 × 0.25 m
+- 动画：2 段（DOOR_OPEN 0-40 帧 @30fps；DOOR_CLOSE 41-78 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `door_frame`
+- 限制：≤2750 三角面，≤2048 贴图，≤3 材质槽

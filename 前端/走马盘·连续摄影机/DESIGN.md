@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "ZOETROPE — chronophotography machine"
-description: "Neumorphism style with Flexbox and Transitions."
+description: "走马盘·连续摄影机：，主色 #1c1410，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#1c1410"
   secondary: "#120c08"
@@ -25,43 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 走马盘·连续摄影机 · ZOETROPE — chronophotography machine
 
-ZOETROPE — chronophotography machine - Neumorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #1c1410 |  |
+| secondary | #120c08 |  |
+| tertiary | #e8dcc8 |  |
 
-- **Style:** Neumorphism
-- **Keywords:** zoetrope, chronophoto
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#1c1410**
-- **#120c08**
-- **#e8dcc8**
-- **#e8c98f**
-- **#8a795c**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Transitions, Transforms, Gradients, Box Shadows, Border Radius, Aspect Ratio, CSS Masks
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Glow
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Neumorphism apps, Landing pages, Experimental projects.

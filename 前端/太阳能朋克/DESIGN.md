@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Solarpunk"
-description: "Solarpunk visual system, translated from the Claude Artisan catalog for use in digital products. Lush greenery fused with clean technology; Warm sunlit palette: greens, gold, sky blue, terracotta"
+description: "太阳能朋克：浅色界面，画布 #f5f9e8，主色 #2f9e6e，正文色 #1f3a2e，标题字体 'Fraunces', 'Quicksand', serif，卡片圆角 32px。"
 colors:
   primary: "#2f9e6e"
   background: "#f5f9e8"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Solarpunk visual system, translated from the Claude Artisan catalog for use in digital products. Lush greenery fused with clean technology; Warm sunlit palette: greens, gold, sky blue, terracotta
+# 太阳能朋克 · Solarpunk
 
-- **Category:** retrofuturism
-- **Era:** 2008–present
-- **Origin:** Emerged online ~2008 as optimistic counter to cyberpunk.
-- **Reference:** Solarpunk art collections; 'Chobani' Solarpunk ad (2021).
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Lush greenery fused with clean technology
-- Warm sunlit palette: greens, gold, sky blue, terracotta
-- Art-Nouveau-influenced organic linework
-- Hopeful, sustainable, community-centered
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #2f9e6e |  |
+| background | #f5f9e8 |  |
+| surface | #ffffff |  |
+| text | #1f3a2e |  |
+| accent | #f4b23e |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f5f9e8
-- **surface** — #ffffff
-- **text** — #1f3a2e
-- **text-muted** — #4f6f5f
-- **primary** — #2f9e6e
-- **accent** — #f4b23e
-- **leaf** — #6cbf6c
-- **sky** — #8fd0e6
-- **clay** — #d98a5c
+字体族：'Fraunces', 'Quicksand', serif、'Quicksand', 'Nunito', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Fraunces', 'Quicksand', serif
-- Body: 'Quicksand', 'Nunito', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Lush greenery fused with clean technology; Warm sunlit palette: greens, gold, sky blue, terracotta; Art-Nouveau-influenced organic linework; Hopeful, sustainable, community-centered; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 10px |  |
+| md | 20px |  |
+| lg | 32px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 10px, 20px, 32px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #2f9e6e | #000000 |  | 20px | 16px |  |  |
+| button-secondary | #f4b23e | #000000 |  | 20px | 16px |  |  |
+| card | #ffffff | #000000 |  | 32px | 24px |  |  |
+| page | #f5f9e8 | #1f3a2e |  |  | 16px |  |  |

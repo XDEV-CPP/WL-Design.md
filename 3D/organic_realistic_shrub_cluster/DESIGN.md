@@ -111,3 +111,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C06"
 ---
+
+## 速读
+
+- 资产：M053 灌木丛（Shrub Cluster），类别 NATURE，用途 ENVIRONMENT_UNDERSTORY_SHRUB，风格 ORGANIC_REALISTIC
+- 几何：CARD_BILLBOARD_VOLUME，3200 三角面，2080 顶点，2 级 LOD
+- 材质：3 槽，主色 #5A7A3E，贴图 1024×1024
+- 尺寸：1.8 × 1.2 × 1.7 m
+- 动画：1 段（WIND_RUSTLE 0-70 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `shrub_cluster`
+- 限制：≤4000 三角面，≤1024 贴图，≤3 材质槽

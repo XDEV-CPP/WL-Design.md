@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Cybergoth"
-description: "Cybergoth visual system, translated from the Claude Artisan catalog for use in digital products. Black + toxic neon (green, UV pink); Industrial, PVC, goggles, dreads"
+description: "赛博哥特：深色界面，画布 #08070a，主色 #b6ff1a，正文色 #f1e9ff，标题字体 'Orbitron', 'Rubik', sans-serif，卡片圆角 6px。"
 colors:
   primary: "#b6ff1a"
   background: "#08070a"
@@ -56,63 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Cybergoth visual system, translated from the Claude Artisan catalog for use in digital products. Black + toxic neon (green, UV pink); Industrial, PVC, goggles, dreads
+# 赛博哥特 · Cybergoth
 
-- **Category:** niche
-- **Era:** 1990s–2010s
-- **Origin:** Goth + rave + industrial fusion.
-- **Reference:** Early-2000s industrial/rave scene.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Black + toxic neon (green, UV pink)
-- Industrial, PVC, goggles, dreads
-- Rave energy meets goth darkness
-- Aggressive, futuristic
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #b6ff1a |  |
+| background | #08070a |  |
+| surface | #131018 |  |
+| text | #f1e9ff |  |
+| accent | #ff2fd0 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #08070a
-- **surface** — #131018
-- **surface-strong** — #1c1724
-- **border** — #3a2f47
-- **text** — #f1e9ff
-- **text-muted** — #b9a9d6
-- **primary** — #b6ff1a
-- **accent** — #ff2fd0
-- **uv** — #33f0ff
-- **toxic-glow** — rgba(182, 255, 26, 0.35)
+字体族：'Orbitron', 'Rubik', sans-serif、'Rubik', 'Eurostile', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Orbitron', 'Rubik', sans-serif
-- Body: 'Rubik', 'Eurostile', system-ui, sans-serif
-- Mono: 'Share Tech Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Black + toxic neon (green, UV pink); Industrial, PVC, goggles, dreads; Rave energy meets goth darkness; Aggressive, futuristic; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 4px |  |
+| lg | 6px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 4px, 6px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #b6ff1a | #000000 |  | 4px | 16px |  |  |
+| button-secondary | #ff2fd0 | #000000 |  | 4px | 16px |  |  |
+| card | #131018 | #FFFFFF |  | 6px | 24px |  |  |
+| page | #08070a | #f1e9ff |  |  | 16px |  |  |

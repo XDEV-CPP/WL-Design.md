@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "CARNIVAL — paper moon night"
-description: "Glassmorphism style with Flexbox and Backdrop Filter."
+description: "纸月亮狂欢夜：，主色 #141031，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#141031"
   secondary: "#241546"
@@ -25,43 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 纸月亮狂欢夜 · CARNIVAL — paper moon night
 
-CARNIVAL — paper moon night - Glassmorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #141031 |  |
+| secondary | #241546 |  |
+| tertiary | #38204e |  |
 
-- **Style:** Glassmorphism
-- **Keywords:** carnival, paper, moon
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#141031**
-- **#241546**
-- **#38204e**
-- **#f0e4d0**
-- **#ffe8c0**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Gradients, Text Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Glassmorphism apps, Landing pages, Experimental projects.

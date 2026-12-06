@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C02"
 ---
+
+## 速读
+
+- 资产：M016 背包（Backpack），类别 PROPS，用途 INVENTORY_CARRIER，风格 HAND_PAINTED_FANTASY
+- 几何：QUAD_DOMINANT_MANIFOLD，3100 三角面，2015 顶点，2 级 LOD
+- 材质：3 槽，主色 #5B6244，贴图 1024×1024
+- 尺寸：0.42 × 0.55 × 0.24 m
+- 动画：2 段（UNBUCKLE_ONCE 0-28 帧 @30fps；SWAY_LOOP 29-80 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `backpack`
+- 限制：≤3875 三角面，≤1024 贴图，≤3 材质槽

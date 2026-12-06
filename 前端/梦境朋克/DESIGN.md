@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Dreampunk"
-description: "Dreampunk visual system, translated from the Claude Artisan catalog for use in digital products. Hazy, ethereal, foggy gradients; Soft glow, indistinct forms"
+description: "梦境朋克：深色界面，画布 #171b2e，主色 #7c9cff，正文色 #eef1ff，标题字体 'Quicksand', 'Nunito Sans', sans-serif，卡片圆角 32px。"
 colors:
   primary: "#7c9cff"
   background: "#171b2e"
@@ -56,61 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Dreampunk visual system, translated from the Claude Artisan catalog for use in digital products. Hazy, ethereal, foggy gradients; Soft glow, indistinct forms
+# 梦境朋克 · Dreampunk
 
-- **Category:** retrofuturism
-- **Era:** 2010s–present
-- **Origin:** Surreal, dream-logic offshoot of vaporwave/ambient.
-- **Reference:** Dreampunk music visuals; 2814 album art.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Hazy, ethereal, foggy gradients
-- Soft glow, indistinct forms
-- Liminal, otherworldly calm
-- Ambient, hypnagogic
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #7c9cff |  |
+| background | #171b2e |  |
+| surface | #171b2e |  |
+| text | #eef1ff |  |
+| accent | #9df0e0 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #171b2e
-- **surface** — rgba(255, 255, 255, 0.06)
-- **surface-strong** — rgba(255, 255, 255, 0.11)
-- **border** — rgba(180, 200, 255, 0.22)
-- **text** — #eef1ff
-- **text-muted** — rgba(238, 241, 255, 0.68)
-- **primary** — #7c9cff
-- **accent** — #9df0e0
+字体族：'Quicksand', 'Nunito Sans', sans-serif、'Nunito Sans', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Quicksand', 'Nunito Sans', sans-serif
-- Body: 'Nunito Sans', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Hazy, ethereal, foggy gradients; Soft glow, indistinct forms; Liminal, otherworldly calm; Ambient, hypnagogic; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 12px |  |
+| md | 20px |  |
+| lg | 32px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 12px, 20px, 32px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #7c9cff | #000000 |  | 20px | 16px |  |  |
+| button-secondary | #9df0e0 | #000000 |  | 20px | 16px |  |  |
+| card | #171b2e | #FFFFFF |  | 32px | 24px |  |  |
+| page | #171b2e | #eef1ff |  |  | 16px |  |  |

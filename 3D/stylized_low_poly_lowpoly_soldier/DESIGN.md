@@ -124,3 +124,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C01"
 ---
+
+## 速读
+
+- 资产：M003 低模士兵（Low-Poly Soldier），类别 CHARACTER，用途 GAME_ENEMY_GRUNT，风格 STYLIZED_LOW_POLY
+- 几何：TRIANGULATED_LOW_POLY，4200 三角面，2730 顶点，3 级 LOD
+- 材质：3 槽，主色 #4A5A38，贴图 2048×2048
+- 尺寸：0.6 × 1.8 × 0.45 m
+- 动画：3 段（GUARD_IDLE 0-60 帧 @30fps；MARCH_LOOP 61-120 帧 @30fps；RIFLE_AIM 121-145 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `lowpoly_soldier`
+- 限制：≤5250 三角面，≤2048 贴图，≤3 材质槽

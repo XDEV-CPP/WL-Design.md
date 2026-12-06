@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "LOW TIDE — an interactive tide pool"
-description: "Weather/Nature style with Flexbox and Backdrop Filter."
+description: "低潮·互动潮池：，主色 #20323a，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#20323a"
   secondary: "#d8e8e4"
@@ -25,41 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 低潮·互动潮池 · LOW TIDE — an interactive tide pool
 
-LOW TIDE — an interactive tide pool - Weather/Nature style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #20323a |  |
+| secondary | #d8e8e4 |  |
+| tertiary | #9ab8b4 |  |
 
-- **Style:** Weather/Nature
-- **Keywords:** tidepool, lowtide
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#20323a**
-- **#d8e8e4**
-- **#9ab8b4**
-- **#cfe8e0**
-- **#7a9a94**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Gradients, Text Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Gradients
-
-## Use Case
-
-Weather/Nature apps, Landing pages, Experimental projects.

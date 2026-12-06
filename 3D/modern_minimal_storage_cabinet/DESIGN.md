@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C03"
 ---
+
+## 速读
+
+- 资产：M028 储物柜（Storage Cabinet），类别 FURNITURE，用途 ENCLOSED_STORAGE，风格 MODERN_MINIMAL
+- 几何：MANIFOLD_HARD_SURFACE，3900 三角面，2535 顶点，2 级 LOD
+- 材质：3 槽，主色 #EDEBE6，贴图 1024×1024
+- 尺寸：0.9 × 1.8 × 0.45 m
+- 动画：2 段（DOOR_OPEN 0-32 帧 @30fps；DOOR_CLOSE 33-62 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `storage_cabinet`
+- 限制：≤4875 三角面，≤1024 贴图，≤3 材质槽

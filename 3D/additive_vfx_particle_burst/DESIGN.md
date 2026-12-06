@@ -101,3 +101,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C10"
 ---
+
+## 速读
+
+- 资产：M093 粒子爆发（Particle Burst），类别 VFX_SCENE，用途 VFX_IMPACT_BURST，风格 ADDITIVE_VFX
+- 几何：CARD_BILLBOARD_VOLUME，480 三角面，312 顶点，1 级 LOD
+- 材质：2 槽，主色 #FFC44A，贴图 512×512
+- 尺寸：1.5 × 1.5 × 1.5 m
+- 动画：1 段（BURST_ONCE 0-45 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `particle_burst`
+- 限制：≤600 三角面，≤512 贴图，≤2 材质槽

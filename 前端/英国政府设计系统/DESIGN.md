@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "GOV.UK Design System"
-description: "GOV.UK Design System visual system, translated from the Claude Artisan catalog for use in digital products. Radically clear, task-focused, accessible; Transport/GDS typeface, black on white"
+description: "英国政府设计系统：浅色界面，画布 #ffffff，主色 #00703c，正文色 #0b0c0c，标题字体 'GDS Transport', 'Helvetica Neue', Arial, sans-serif，卡片圆角 0px。"
 colors:
   primary: "#00703c"
   background: "#ffffff"
@@ -56,63 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "20px"
 ---
-## Overview
 
-GOV.UK Design System visual system, translated from the Claude Artisan catalog for use in digital products. Radically clear, task-focused, accessible; Transport/GDS typeface, black on white
+# 英国政府设计系统 · GOV.UK Design System
 
-- **Category:** flat-platform
-- **Era:** 2012–present
-- **Origin:** UK Government Digital Service.
-- **Reference:** gov.uk.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Radically clear, task-focused, accessible
-- Transport/GDS typeface, black on white
-- No decoration; content and usability only
-- Rigorous WCAG compliance
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #00703c |  |
+| background | #ffffff |  |
+| surface | #f3f2f1 |  |
+| text | #0b0c0c |  |
+| accent | #1d70b8 |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #ffffff
-- **surface** — #f3f2f1
-- **surface-strong** — #ebeae9
-- **border** — #0b0c0c
-- **text** — #0b0c0c
-- **text-muted** — #505a5f
-- **primary** — #00703c
-- **accent** — #1d70b8
-- **focus** — #ffdd00
-- **error** — #d4351c
+字体族：'GDS Transport', 'Helvetica Neue', Arial, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'GDS Transport', 'Helvetica Neue', Arial, sans-serif
-- Body: 'GDS Transport', 'Helvetica Neue', Arial, sans-serif
-- Mono: 'GDS Transport Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：10px / 20px / 40px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Radically clear, task-focused, accessible; Transport/GDS typeface, black on white; No decoration; content and usability only; Rigorous WCAG compliance; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 0px |  |
+| md | 0px |  |
+| lg | 0px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 0px, 0px, 0px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #00703c | #FFFFFF |  | 0px | 20px |  |  |
+| button-secondary | #1d70b8 | #FFFFFF |  | 0px | 20px |  |  |
+| card | #f3f2f1 | #000000 |  | 0px | 30px |  |  |
+| page | #ffffff | #0b0c0c |  |  | 20px |  |  |

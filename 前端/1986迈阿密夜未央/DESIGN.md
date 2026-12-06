@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "AFTERHOURS — MIAMI 1986"
-description: "Retro style with Flexbox and Blend Modes."
+description: "1986迈阿密夜未央：，主色 #FF2E88，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#FF2E88"
   secondary: "#FF8A3D"
@@ -25,46 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 1986迈阿密夜未央 · AFTERHOURS — MIAMI 1986
 
-AFTERHOURS — MIAMI 1986 - Retro style from the 1980s Aesthetic Revival era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #FF2E88 |  |
+| secondary | #FF8A3D |  |
+| tertiary | #6C2BD9 |  |
 
-- **Style:** Retro
-- **Keywords:** vaporwave, sunset
-- **Era:** 1980s Aesthetic Revival
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#FF2E88**
-- **#FF8A3D**
-- **#6C2BD9**
-- **#19E3D2**
-- **#1A0B34**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
-- **Arial Narrow**
-- **Courier New**
-- **inherit**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Blend Modes, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius, Aspect Ratio, CSS Masks
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glow
 - Gradients
 - 3D/Parallax
 - Hover Effects
-
-## Use Case
-
-Retro apps, Landing pages, Experimental projects.

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Nostalgiacore"
-description: "Nostalgiacore visual system, translated from the Claude Artisan catalog for use in digital products. Faded photos of childhood/00s ephemera; Warm degraded color, timestamps"
+description: "怀旧核：浅色界面，画布 #e8dcc8，主色 #c17a4e，正文色 #4a3d2c，标题字体 'Courier New', 'Trebuchet MS', monospace，卡片圆角 10px。"
 colors:
   primary: "#c17a4e"
   background: "#e8dcc8"
@@ -56,63 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Nostalgiacore visual system, translated from the Claude Artisan catalog for use in digital products. Faded photos of childhood/00s ephemera; Warm degraded color, timestamps
+# 怀旧核 · Nostalgiacore
 
-- **Category:** niche
-- **Era:** 2019–present
-- **Origin:** Broad nostalgia for the recent past.
-- **Reference:** Nostalgiacore compilations.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Faded photos of childhood/00s ephemera
-- Warm degraded color, timestamps
-- Familiar objects and places
-- Wistful, comforting
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #c17a4e |  |
+| background | #e8dcc8 |  |
+| surface | #f2e9d8 |  |
+| text | #4a3d2c |  |
+| accent | #8a9a6b |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #e8dcc8
-- **surface** — #f2e9d8
-- **surface-strong** — #ede0c4
-- **border** — #b8a37e
-- **text** — #4a3d2c
-- **text-muted** — #7a6a52
-- **primary** — #c17a4e
-- **accent** — #8a9a6b
-- **sepia-tint** — rgba(163, 120, 63, 0.18)
-- **timestamp** — #e8622c
+字体族：'Courier New', 'Trebuchet MS', monospace、'Century Gothic', 'Trebuchet MS', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Courier New', 'Trebuchet MS', monospace
-- Body: 'Century Gothic', 'Trebuchet MS', system-ui, sans-serif
-- Mono: 'Courier New', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Faded photos of childhood/00s ephemera; Warm degraded color, timestamps; Familiar objects and places; Wistful, comforting; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 3px |  |
+| md | 6px |  |
+| lg | 10px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 3px, 6px, 10px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #c17a4e | #000000 |  | 6px | 16px |  |  |
+| button-secondary | #8a9a6b | #000000 |  | 6px | 16px |  |  |
+| card | #f2e9d8 | #000000 |  | 10px | 24px |  |  |
+| page | #e8dcc8 | #4a3d2c |  |  | 16px |  |  |

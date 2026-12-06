@@ -124,3 +124,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C01"
 ---
+
+## 速读
+
+- 资产：M005 飞行鸟类（Flying Bird），类别 CHARACTER，用途 AMBIENT_FLYING_WILDLIFE，风格 STYLIZED_LOW_POLY
+- 几何：TRIANGULATED_ORGANIC，3200 三角面，2080 顶点，2 级 LOD
+- 材质：3 槽，主色 #3E6EA8，贴图 2048×2048
+- 尺寸：0.62 × 0.28 × 0.48 m
+- 动画：3 段（GLIDE_LOOP 0-80 帧 @30fps；FLAP_LOOP 81-110 帧 @30fps；LAND_ONCE 111-140 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `flying_bird`
+- 限制：≤4000 三角面，≤2048 贴图，≤3 材质槽

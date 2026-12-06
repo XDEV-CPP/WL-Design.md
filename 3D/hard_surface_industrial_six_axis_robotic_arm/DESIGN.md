@@ -126,3 +126,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C07"
 ---
+
+## 速读
+
+- 资产：M061 六轴机械臂（Six Axis Robotic Arm），类别 INDUSTRIAL，用途 FACTORY_ROBOTIC_ARM，风格 HARD_SURFACE_INDUSTRIAL
+- 几何：MANIFOLD_HARD_SURFACE，24000 三角面，15600 顶点，4 级 LOD
+- 材质：3 槽，主色 #8C9096，贴图 2048×2048
+- 尺寸：1.4 × 2.6 × 1.1 m
+- 动画：3 段（PICK_CYCLE 0-120 帧 @30fps；ROTATE_CYCLE 121-240 帧 @30fps；ESTOP 241-260 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `six_axis_robotic_arm`
+- 限制：≤30000 三角面，≤2048 贴图，≤3 材质槽

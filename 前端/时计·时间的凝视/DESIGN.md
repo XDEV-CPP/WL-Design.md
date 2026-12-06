@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "HOROLOGÉ — Time, considered."
-description: "Time/Clock style with CSS Grid and Flexbox."
+description: "时计·时间的凝视：，主色 #0B0B0D，标题字体 var(--serif)，卡片圆角 16px。"
 colors:
   primary: "#0B0B0D"
   secondary: "#131316"
@@ -25,37 +25,40 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 时计·时间的凝视 · HOROLOGÉ — Time, considered.
 
-HOROLOGÉ — Time, considered. - Time/Clock style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0B0B0D |  |
+| secondary | #131316 |  |
+| tertiary | #C9A96A |  |
 
-- **Style:** Time/Clock
-- **Keywords:** horologe, watch
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：var(--serif)
 
-- **#0B0B0D**
-- **#131316**
-- **#C9A96A**
-- **#EDE8E0**
-- **#9B968E**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **var(--serif)**
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glow
@@ -63,7 +66,3 @@ HOROLOGÉ — Time, considered. - Time/Clock style from the 2020s Contemporary e
 - Gradients
 - 3D/Parallax
 - Hover Effects
-
-## Use Case
-
-Time/Clock apps, Landing pages, Experimental projects.

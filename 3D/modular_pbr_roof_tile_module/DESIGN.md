@@ -112,3 +112,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C04"
 ---
+
+## 速读
+
+- 资产：M038 屋顶瓦片模块（Roof Tile Module），类别 ARCHITECTURE，用途 ROOF_TILING_MODULE，风格 MODULAR_PBR
+- 几何：MANIFOLD_GRID_ALIGNED，1800 三角面，1170 顶点，2 级 LOD
+- 材质：3 槽，主色 #8A4B34，贴图 2048×2048
+- 尺寸：1 × 0.12 × 1 m
+- 动画：1 段（STATIC 0-1 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `roof_tile_module`
+- 限制：≤2250 三角面，≤2048 贴图，≤3 材质槽

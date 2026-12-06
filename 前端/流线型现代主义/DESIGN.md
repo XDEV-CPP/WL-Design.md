@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Streamline Moderne"
-description: "Streamline Moderne visual system, translated from the Claude Artisan catalog for use in digital products. Aerodynamic curves and horizontal speed lines; Rounded corners, nautical/machine forms"
+description: "流线型现代主义：浅色界面，画布 #f2efe9，主色 #16414d，正文色 #1c2226，标题字体 'Broadway', 'Bebas Neue', 'Poppins', system-ui, sans-serif，卡片圆角 40px。"
 colors:
   primary: "#16414d"
   background: "#f2efe9"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Streamline Moderne visual system, translated from the Claude Artisan catalog for use in digital products. Aerodynamic curves and horizontal speed lines; Rounded corners, nautical/machine forms
+# 流线型现代主义 · Streamline Moderne
 
-- **Category:** historical
-- **Era:** 1930s
-- **Origin:** Late Art Deco offshoot, US industrial design.
-- **Reference:** Chrysler Airflow; diners; ocean-liner graphics.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Aerodynamic curves and horizontal speed lines
-- Rounded corners, nautical/machine forms
-- Silver, cream, chrome accents
-- Sleek, futuristic-for-its-time
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #16414d |  |
+| background | #f2efe9 |  |
+| surface | #ffffff |  |
+| text | #1c2226 |  |
+| accent | #c9a34b |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f2efe9
-- **surface** — #ffffff
-- **surface-strong** — #e6e2d8
-- **border** — #b9c1c6
-- **text** — #1c2226
-- **text-muted** — #52605f
-- **primary** — #16414d
-- **accent** — #c9a34b
-- **chrome** — #9aa7ac
+字体族：'Broadway', 'Bebas Neue', 'Poppins', system-ui, sans-serif、'Century Gothic', 'Poppins', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Broadway', 'Bebas Neue', 'Poppins', system-ui, sans-serif
-- Body: 'Century Gothic', 'Poppins', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Aerodynamic curves and horizontal speed lines; Rounded corners, nautical/machine forms; Silver, cream, chrome accents; Sleek, futuristic-for-its-time; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 10px |  |
+| md | 20px |  |
+| lg | 40px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 10px, 20px, 40px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #16414d | #FFFFFF |  | 20px | 16px |  |  |
+| button-secondary | #c9a34b | #000000 |  | 20px | 16px |  |  |
+| card | #ffffff | #000000 |  | 40px | 24px |  |  |
+| page | #f2efe9 | #1c2226 |  |  | 16px |  |  |

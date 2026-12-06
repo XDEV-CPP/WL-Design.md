@@ -109,3 +109,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C10"
 ---
+
+## 速读
+
+- 资产：M098 光柱（Light Beam），类别 VFX_SCENE，用途 VFX_VOLUMETRIC_LIGHT，风格 ADDITIVE_VFX
+- 几何：CARD_BILLBOARD_VOLUME，160 三角面，104 顶点，1 级 LOD
+- 材质：2 槽，主色 #FFE3A8，贴图 512×512
+- 尺寸：1 × 8 × 1 m
+- 动画：2 段（SHIMMER_LOOP 0-90 帧 @60fps；FADE_ONCE 91-120 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `light_beam`
+- 限制：≤200 三角面，≤512 贴图，≤2 材质槽

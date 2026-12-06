@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "PETRICHOR — rain on a night window"
-description: "Glassmorphism style with Flexbox and Backdrop Filter."
+description: "雨后土香·夜窗雨滴：，主色 #05070c，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#05070c"
   secondary: "#dfe8ff"
@@ -25,41 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 雨后土香·夜窗雨滴 · PETRICHOR — rain on a night window
 
-PETRICHOR — rain on a night window - Glassmorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #05070c |  |
+| secondary | #dfe8ff |  |
+| tertiary | #c9d2e8 |  |
 
-- **Style:** Glassmorphism
-- **Keywords:** monsoon, rain, glass
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#05070c**
-- **#dfe8ff**
-- **#c9d2e8**
-- **#7a8699**
-- **#2a3350**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Box Shadows, Text Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Hover Effects
-
-## Use Case
-
-Glassmorphism apps, Landing pages, Experimental projects.

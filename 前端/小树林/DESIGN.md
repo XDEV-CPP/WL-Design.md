@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Grove"
-description: "Grove — Forest-green canvas with cream type, classical Playfair serifs, and a single rust accent. Playfair Display typography. deep forest green canvas with warm bone type and a single rust-red accent. Best for sustainability brand, wellness brand, outdoor / nature product. AI-ready design system."
+description: "小树林：浅色界面，画布 #e8e4d6，主色 #192b1b，标题字体 Playfair Display。"
 colors:
   primary: "#192b1b"
   secondary: "#1e3221"
@@ -32,106 +32,55 @@ components:
     padding: 12px
 ---
 
-## Overview
+# 小树林 · Grove
 
-Grove — Forest-green canvas with cream type, classical Playfair serifs, and a single rust accent. Playfair Display typography. deep forest green canvas with warm bone type and a single rust-red accent. Best for sustainability brand, wellness brand, outdoor / nature product. AI-ready design system. The pairing of deep greens with earthy rust tones isn't a trend — it's a return to something older than graphic design itself. William Morris built an entire movement around it in the 1870s, rejecting industrial aesthetics in favor of natural pigments and botanical forms. The Arts & Crafts palette was never about decoration; it was ideological. Green meant growth, craft, resistance to the machine.
+## 颜色
 
-Playfair Display carries that same tension between refinement and groundedness. Its high contrast and sharp serifs feel editorial, almost aristocratic, but paired with forest green it reads as something rooted rather than precious. The rust accent does the heavy lifting here — it stops the palette from feeling too pristine, too "wellness brand circa 2019." Rust is the color of iron oxidizing, of leaves turning, of things that have been outside long enough to earn their texture.
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #192b1b |  |
+| secondary | #1e3221 |  |
+| tertiary | #d4cfbf |  |
+| neutral | #c8524a |  |
+| surface | #e8e4d6 |  |
 
-This combination works because it doesn't try to aestheticize nature — it references the actual material reality of organic things. Soil, bark, lichen, patina. Designers who reach for mint and sage are decorating. Grove is documenting.
+## 字体
 
-- Density: 5/10 — Balanced
-- Variance: 6/10 — Dynamic
-- Motion: 2/10 — Minimal
+字体族：Playfair Display、Jost
 
-- **Style:** Organic, Forest, Classical-Serif, Considered
-- **Keywords:** Forest green, rust accent, Playfair serif, organic, natural, sustainability, classical, warm
-- **Era:** Mid-Century Modern
-- **Light/Dark:** ✓ Full / ◐ Partial
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.25rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
+| label-caps | 0.75rem | 500 |  |  |  |
 
-## Colors
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Bg** (#192b1b) — Primary surface or dominant color
-- **Bg Alt** (#1e3221) — Accent highlight, links and focus states
-- **Fg** (#d4cfbf) — Secondary accent
-- **Accent** (#c8524a) — Accent color, emphasis elements
-- **Bg Light** (#e8e4d6) — Extended palette, decorative use
+## 间距与布局
 
+间距阶梯：1.5rem / 3.0rem / 6.0rem
 
-## Typography
+- Grid: CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
+- Spacing rhythm: Balanced. Base unit: 0.5rem (8px).
+- Section vertical gaps: clamp(4rem, 8vw, 8rem).
+- Feature sections: Zig-zag alternating text+image rows. No 3-equal-columns.
+- Mobile collapse: All multi-column layouts collapse below 768px. No horizontal overflow.
+- z-index contract: base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
 
-- **Display / Hero:** Playfair Display — Weight 700, tight tracking, used for headline impact
-- **Body:** Jost — Weight 400, 16px/1.6 line-height, max 72ch per line
-- **UI Labels / Captions:** Jost — 0.875rem, weight 500, slight letter-spacing
-- **Monospace:** JetBrains Mono — Used for code, metadata, and technical values
+## 组件
 
-Scale:
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #192b1b | #c8524a |  |  | 12px |  |  |
+
+## 其他参数
+
+- UI Labels / Captions: Jost — 0.875rem, weight 500, slight letter-spacing
 - Hero: clamp(2.5rem, 5vw, 4rem)
-- H1: 2.25rem
-- H2: 1.5rem
-- Body: 1rem / 1.6
-- Small: 0.875rem
-
-
-## Layout
-
-- **Grid:** CSS Grid primary. Max-width containment: 1280px centered with 1.5rem side padding.
-- **Spacing rhythm:** Balanced. Base unit: 0.5rem (8px).
-- **Section vertical gaps:** clamp(4rem, 8vw, 8rem).
-- **Hero layout:** Split-screen (text left, visual right).
-- **Feature sections:** Zig-zag alternating text+image rows. No 3-equal-columns.
-- **Mobile collapse:** All multi-column layouts collapse below 768px. No horizontal overflow.
-- **z-index contract:** base (0) / sticky-nav (100) / overlay (200) / modal (300) / toast (500).
-
-
-## Elevation & Depth
-
-display font Playfair Display for hero headlines, subtle hover (opacity 0.8, 200ms), refined focus rings, alternating light/dark sections for rhythm, forest-green full-bleed hero, rust accent rule lines, cream text
-
-- **Physics:** Ease-out curves, 200-300ms duration. Smooth and predictable.
-- **Entry animations:** Fade + translate-Y (16px → 0) over 420ms ease-out. Staggered cascades for lists: 80ms between items.
-- **Hover states:** Subtle color shift + shadow adjustment over 200ms.
-- **Page transitions:** Fade only (200ms).
-- **Performance:** Only transform and opacity animated. No layout-triggering properties.
-
-
-## Shapes
-
-Base corner radius: 4px. See rounded tokens in front matter for the full scale.
-
-
-## Components
-
-- **Primary Button:** 4px border-radius. Accent color fill. Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press. Font weight 600. No outer glows.
-- **Secondary / Ghost Button:** Outline variant. 1.5px border in muted color. Text in primary color. Hover: subtle background fill.
-- **Cards:** 4px corners. Surface background. Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
-- **Inputs:** Label above input. 1px border stroke. Focus ring: 2px accent color offset 2px. Error text below in semantic red. No floating labels.
-- **Navigation:** Primary surface background. Active item: accent color indicator. Font weight 500 when active.
-- **Skeletons:** Shimmer animation matching component dimensions. No circular spinners.
-- **Empty States:** Icon-based composition with descriptive text and action button.
-
-
-## Do's and Don'ts
-
-- No emojis in UI — use icon system only (Lucide, Heroicons)
-- No pure black (#000000) — use off-black or charcoal variants
+- 200ms),
+- Physics: Ease-out curves, 200-300ms duration.
+- Entry animations: Fade + translate-Y (16px → 0) over 420ms ease-out. Staggered cascades for lists: 80ms between items.
+- Primary Button: 4px border-radius. Hover: 8% darken + subtle lift shadow. Active: -1px translate tactile press.
+- 1.5px border in muted color.
+- Cards: 4px corners. Subtle shadow (0 2px 12px rgba(0,0,0,0.06)). 1px border stroke.
 - No oversaturated accent colors (saturation cap: 80%)
-- No 3-column equal-width feature layouts — use zig-zag or asymmetric grid
-- No `h-screen` — use `min-h-[100dvh]`
-- No AI copywriting clichés: "Elevate", "Seamless", "Unleash", "Next-Gen"
-- No broken external image links — use picsum.photos or inline SVG
-- No generic lorem ipsum in demos
-
-- Do Playfair Display display font loaded via Google Fonts
-- Do Color palette variables applied consistently
-- Do Typography scale: hero clamp(2.5rem,5vw,4rem)
-- Do H1 2.25rem
-- Do body 1rem/1.6
-- Do WCAG AA contrast ratio verified (4.5:1 body text)
-- Do Serif typography hierarchy clear (display vs body)
-- Do Mobile responsive layout (stack below 768px)
-
-
-## Use Case
-
-sustainability brand, wellness brand, outdoor / nature product, winery or restaurant, literary or arts deck, advisory deliverable, bilingual EN/CN deck

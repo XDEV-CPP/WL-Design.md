@@ -105,3 +105,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C04"
 ---
+
+## 速读
+
+- 资产：M035 石阶楼梯（Stone Staircase），类别 ARCHITECTURE，用途 VERTICAL_CIRCULATION_STAIR，风格 MODULAR_PBR
+- 几何：MANIFOLD_GRID_ALIGNED，4200 三角面，2730 顶点，3 级 LOD
+- 材质：2 槽，主色 #C2BCAE，贴图 2048×2048
+- 尺寸：2.4 × 1.8 × 4 m
+- 动画：1 段（STATIC 0-1 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `stone_staircase`
+- 限制：≤5250 三角面，≤2048 贴图，≤2 材质槽

@@ -121,3 +121,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C08"
 ---
+
+## 速读
+
+- 资产：M075 游戏手柄（Game Controller），类别 ELECTRONICS，用途 CONSUMER_GAMING_INPUT，风格 PRODUCT_STUDIO_CAD
+- 几何：MANIFOLD_HARD_SURFACE，8600 三角面，5590 顶点，3 级 LOD
+- 材质：3 槽，主色 #2A2E32，贴图 2048×2048
+- 尺寸：0.16 × 0.1 × 0.06 m
+- 动画：2 段（STICK_TILT 0-30 帧 @30fps；RUMBLE_LOOP 31-80 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `game_controller`
+- 限制：≤10750 三角面，≤2048 贴图，≤3 材质槽

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Blackletter / Gothic Type"
-description: "Blackletter / Gothic Type visual system, translated from the Claude Artisan catalog for use in digital products. Dense angular condensed letterforms; Ornate capitals, heavy vertical strokes"
+description: "哥特黑体字：深色界面，画布 #14110d，主色 #a8232f，正文色 #ece4d0，标题字体 'UnifrakturMaguntia', 'Old English Text MT', 'Cloister Black', serif，卡片圆角 0px。"
 colors:
   primary: "#a8232f"
   background: "#14110d"
@@ -56,61 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Blackletter / Gothic Type visual system, translated from the Claude Artisan catalog for use in digital products. Dense angular condensed letterforms; Ornate capitals, heavy vertical strokes
+# 哥特黑体字 · Blackletter / Gothic Type
 
-- **Category:** historical
-- **Era:** 1150–1500 (revived)
-- **Origin:** Medieval European calligraphy; Gutenberg's type.
-- **Reference:** The New York Times masthead; metal-band logos.
-- **Structural base:** superfície material com conteúdo em camadas
+## 颜色
 
-**Defining traits:**
-- Dense angular condensed letterforms
-- Ornate capitals, heavy vertical strokes
-- Newspaper mastheads, tattoo, metal-band use
-- Solemn, historic, dramatic
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #a8232f |  |
+| background | #14110d |  |
+| surface | #1e1a13 |  |
+| text | #ece4d0 |  |
+| accent | #c9a227 |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #14110d
-- **surface** — #1e1a13
-- **surface-strong** — #29231a
-- **border** — #6b5b3a
-- **text** — #ece4d0
-- **text-muted** — #b9ac8a
-- **primary** — #a8232f
-- **accent** — #c9a227
+字体族：'UnifrakturMaguntia', 'Old English Text MT', 'Cloister Black', serif、'Century Old Style', Georgia, 'Iowan Old Style', serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'UnifrakturMaguntia', 'Old English Text MT', 'Cloister Black', serif
-- Body: 'Century Old Style', Georgia, 'Iowan Old Style', serif
-- Mono: 'Courier Prime', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- superfície material com conteúdo em camadas
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Dense angular condensed letterforms; Ornate capitals, heavy vertical strokes; Newspaper mastheads, tattoo, metal-band use; Solemn, historic, dramatic; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 0px |  |
+| md | 0px |  |
+| lg | 0px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 0px, 0px, 0px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #a8232f | #FFFFFF |  | 0px | 16px |  |  |
+| button-secondary | #c9a227 | #000000 |  | 0px | 16px |  |  |
+| card | #1e1a13 | #FFFFFF |  | 0px | 24px |  |  |
+| page | #14110d | #ece4d0 |  |  | 16px |  |  |

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Goblincore"
-description: "Goblincore visual system, translated from the Claude Artisan catalog for use in digital products. Mushrooms, moss, frogs, snails, shiny trinkets; Muddy greens and browns"
+description: "小妖精核：深色界面，画布 #3a3222，主色 #7c9a4a，正文色 #f1ead2，标题字体 'Fredericka the Great', 'Amatic SC', 'Georgia', serif，卡片圆角 16px。"
 colors:
   primary: "#7c9a4a"
   background: "#3a3222"
@@ -56,62 +56,57 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Goblincore visual system, translated from the Claude Artisan catalog for use in digital products. Mushrooms, moss, frogs, snails, shiny trinkets; Muddy greens and browns
+# 小妖精核 · Goblincore
 
-- **Category:** niche
-- **Era:** 2019–present
-- **Origin:** Earthy 'ugly-cute' nature subculture.
-- **Reference:** Goblincore Tumblr/TikTok.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Mushrooms, moss, frogs, snails, shiny trinkets
-- Muddy greens and browns
-- Chaotic natural collecting
-- Anti-perfection, whimsical
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #7c9a4a |  |
+| background | #3a3222 |  |
+| surface | #4a4128 |  |
+| text | #f1ead2 |  |
+| accent | #d4a72c |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #3a3222
-- **surface** — #4a4128
-- **surface-strong** — #574c2e
-- **border** — #6b5c34
-- **text** — #f1ead2
-- **text-muted** — #c9bd97
-- **primary** — #7c9a4a
-- **accent** — #d4a72c
-- **moss** — #556b2f
+字体族：'Fredericka the Great', 'Amatic SC', 'Georgia', serif、'Atkinson Hyperlegible', 'Nunito', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Fredericka the Great', 'Amatic SC', 'Georgia', serif
-- Body: 'Atkinson Hyperlegible', 'Nunito', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Mushrooms, moss, frogs, snails, shiny trinkets; Muddy greens and browns; Chaotic natural collecting; Anti-perfection, whimsical; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 6px |  |
+| md | 8px |  |
+| lg | 16px |  |
 
-## Shapes
+## 组件
+
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #7c9a4a | #000000 |  | 8px | 16px |  |  |
+| button-secondary | #d4a72c | #000000 |  | 8px | 16px |  |  |
+| card | #4a4128 | #FFFFFF |  | 16px | 24px |  |  |
+| page | #3a3222 | #f1ead2 |  |  | 16px |  |  |
+
+## 其他参数
 
 - Radius scale: 6px, 40% 60% 55% 45% / 45% 40% 60% 55%, 55% 45% 40% 60% / 50% 55% 45% 50%.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.

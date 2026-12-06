@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Metro / Microsoft Design Language"
-description: "Metro / Microsoft Design Language visual system, translated from the Claude Artisan catalog for use in digital products. Live Tiles grid; content over chrome; Bold Segoe typography, edge-to-edge"
+description: "Metro微软设计语言：深色界面，画布 #0d0d0d，主色 #2d89ef，正文色 #ffffff，标题字体 'Segoe UI Light', 'Segoe UI', system-ui, sans-serif，卡片圆角 0px。"
 colors:
   primary: "#2d89ef"
   background: "#0d0d0d"
@@ -56,64 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Metro / Microsoft Design Language visual system, translated from the Claude Artisan catalog for use in digital products. Live Tiles grid; content over chrome; Bold Segoe typography, edge-to-edge
+# Metro微软设计语言 · Metro / Microsoft Design Language
 
-- **Category:** flat-platform
-- **Era:** 2010–2017
-- **Origin:** Microsoft, Windows Phone 7 (2010), Windows 8.
-- **Reference:** Windows Phone 7/8; Windows 8 Start screen.
-- **Structural base:** composição editorial com grade tipográfica
+## 颜色
 
-**Defining traits:**
-- Live Tiles grid; content over chrome
-- Bold Segoe typography, edge-to-edge
-- Motion and typographic hierarchy
-- Flat, colorful, no skeuomorphism
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #2d89ef |  |
+| background | #0d0d0d |  |
+| surface | #1a1a1a |  |
+| text | #ffffff |  |
+| accent | #e51400 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #0d0d0d
-- **surface** — #1a1a1a
-- **surface-strong** — #262626
-- **border** — #3a3a3a
-- **text** — #ffffff
-- **text-muted** — #a6a6a6
-- **primary** — #2d89ef
-- **accent** — #e51400
-- **tile-purple** — #6a00ff
-- **tile-green** — #00a300
-- **tile-teal** — #00aba9
+字体族：'Segoe UI Light', 'Segoe UI', system-ui, sans-serif、'Segoe UI', 'Segoe UI Light', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Segoe UI Light', 'Segoe UI', system-ui, sans-serif
-- Body: 'Segoe UI', 'Segoe UI Light', system-ui, sans-serif
-- Mono: 'Consolas', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- composição editorial com grade tipográfica
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Live Tiles grid; content over chrome; Bold Segoe typography, edge-to-edge; Motion and typographic hierarchy; Flat, colorful, no skeuomorphism; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 0px |  |
+| md | 0px |  |
+| lg | 0px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 0px, 0px, 0px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #2d89ef | #000000 |  | 0px | 16px |  |  |
+| button-secondary | #e51400 | #FFFFFF |  | 0px | 16px |  |  |
+| card | #1a1a1a | #FFFFFF |  | 0px | 24px |  |  |
+| page | #0d0d0d | #ffffff |  |  | 16px |  |  |

@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C07"
 ---
+
+## 速读
+
+- 资产：M067 电机外壳（Motor Housing），类别 INDUSTRIAL，用途 INDUSTRIAL_MOTOR_CASING，风格 HARD_SURFACE_INDUSTRIAL
+- 几何：MANIFOLD_HARD_SURFACE，5800 三角面，3770 顶点，3 级 LOD
+- 材质：3 槽，主色 #8C9096，贴图 2048×2048
+- 尺寸：0.7 × 0.65 × 1.1 m
+- 动画：2 段（ROTOR_SPIN 0-90 帧 @30fps；THERMAL_STOP 91-120 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `motor_housing`
+- 限制：≤7250 三角面，≤2048 贴图，≤3 材质槽

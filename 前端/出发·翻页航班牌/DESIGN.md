@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "DEPARTURES — the split-flap board"
-description: "Artistic/Creative style with CSS Grid and Flexbox."
+description: "出发·翻页航班牌：，主色 #16130e，标题字体 Courier New，卡片圆角 16px。"
 colors:
   primary: "#16130e"
   secondary: "#0d0b08"
@@ -25,42 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 出发·翻页航班牌 · DEPARTURES — the split-flap board
 
-DEPARTURES — the split-flap board - Artistic/Creative style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #16130e |  |
+| secondary | #0d0b08 |  |
+| tertiary | #e8dcc0 |  |
 
-- **Style:** Artistic/Creative
-- **Keywords:** flight, departures, board
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Courier New
 
-- **#16130e**
-- **#0d0b08**
-- **#e8dcc0**
-- **#ffb52e**
-- **#8a7a58**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Neumorphism
 - Gradients
 - 3D/Parallax
 - Hover Effects
-
-## Use Case
-
-Artistic/Creative apps, Landing pages, Experimental projects.

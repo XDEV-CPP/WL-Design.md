@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Goth / Gothic"
-description: "Goth / Gothic visual system, translated from the Claude Artisan catalog for use in digital products. Black-dominant, deep reds/purples; Ornate Victorian/ecclesiastical motifs"
+description: "哥特暗黑：深色界面，画布 #0a0508，主色 #7a1128，正文色 #ece3e6，标题字体 'UnifrakturCook', 'Pirata One', 'Cinzel Decorative', serif，卡片圆角 6px。"
 colors:
   primary: "#7a1128"
   background: "#0a0508"
@@ -56,63 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Goth / Gothic visual system, translated from the Claude Artisan catalog for use in digital products. Black-dominant, deep reds/purples; Ornate Victorian/ecclesiastical motifs
+# 哥特暗黑 · Goth / Gothic
 
-- **Category:** niche
-- **Era:** 1980s–present
-- **Origin:** Post-punk goth subculture.
-- **Reference:** Goth music/fashion; The Cure-era visuals.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Black-dominant, deep reds/purples
-- Ornate Victorian/ecclesiastical motifs
-- Blackletter/serif type, crosses, roses
-- Romantic, dark, dramatic
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #7a1128 |  |
+| background | #0a0508 |  |
+| surface | #150c11 |  |
+| text | #ece3e6 |  |
+| accent | #9c6b3f |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #0a0508
-- **surface** — #150c11
-- **surface-strong** — #1f1218
-- **border** — #4a1f2e
-- **text** — #ece3e6
-- **text-muted** — #b79aa5
-- **primary** — #7a1128
-- **accent** — #9c6b3f
-- **blood** — #5c0e1f
-- **rose** — #b83a52
+字体族：'UnifrakturCook', 'Pirata One', 'Cinzel Decorative', serif、'Cormorant Garamond', 'EB Garamond', Georgia, serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'UnifrakturCook', 'Pirata One', 'Cinzel Decorative', serif
-- Body: 'Cormorant Garamond', 'EB Garamond', Georgia, serif
-- Mono: 'Courier Prime', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Black-dominant, deep reds/purples; Ornate Victorian/ecclesiastical motifs; Blackletter/serif type, crosses, roses; Romantic, dark, dramatic; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 4px |  |
+| lg | 6px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 4px, 6px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #7a1128 | #FFFFFF |  | 4px | 16px |  |  |
+| button-secondary | #9c6b3f | #000000 |  | 4px | 16px |  |  |
+| card | #150c11 | #FFFFFF |  | 6px | 24px |  |  |
+| page | #0a0508 | #ece3e6 |  |  | 16px |  |  |

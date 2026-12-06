@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Cluttercore"
-description: "Cluttercore visual system, translated from the Claude Artisan catalog for use in digital products. Densely layered objects, books, trinkets; Warm eclectic clutter, no empty space"
+description: "杂芜核美学：浅色界面，画布 #e8d9c0，主色 #b23a48，正文色 #2b1d14，标题字体 'Fraunces', 'DM Serif Display', Georgia, serif，卡片圆角 22px。"
 colors:
   primary: "#b23a48"
   background: "#e8d9c0"
@@ -56,63 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Cluttercore visual system, translated from the Claude Artisan catalog for use in digital products. Densely layered objects, books, trinkets; Warm eclectic clutter, no empty space
+# 杂芜核美学 · Cluttercore
 
-- **Category:** niche
-- **Era:** 2020–present
-- **Origin:** Cozy maximalist embrace of visible stuff.
-- **Reference:** Cluttercore home tours.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Densely layered objects, books, trinkets
-- Warm eclectic clutter, no empty space
-- Personal, lived-in, collected
-- Comfort in abundance
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #b23a48 |  |
+| background | #e8d9c0 |  |
+| surface | #fff8ec |  |
+| text | #2b1d14 |  |
+| accent | #d99a2b |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #e8d9c0
-- **surface** — #fff8ec
-- **surface-strong** — #f4e8d0
-- **border** — #2b1d14
-- **text** — #2b1d14
-- **text-muted** — #5c4632
-- **primary** — #b23a48
-- **accent** — #d99a2b
-- **teal** — #2f6f6a
-- **forest** — #4c7a5e
+字体族：'Fraunces', 'DM Serif Display', Georgia, serif、'Nunito', 'Poppins', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Fraunces', 'DM Serif Display', Georgia, serif
-- Body: 'Nunito', 'Poppins', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Densely layered objects, books, trinkets; Warm eclectic clutter, no empty space; Personal, lived-in, collected; Comfort in abundance; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 8px |  |
+| md | 14px |  |
+| lg | 22px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 8px, 14px, 22px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #b23a48 | #FFFFFF |  | 14px | 16px |  |  |
+| button-secondary | #d99a2b | #000000 |  | 14px | 16px |  |  |
+| card | #fff8ec | #000000 |  | 22px | 24px |  |  |
+| page | #e8d9c0 | #2b1d14 |  |  | 16px |  |  |

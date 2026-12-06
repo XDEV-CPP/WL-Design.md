@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C03"
 ---
+
+## 速读
+
+- 资产：M029 吧台凳（Bar Stool），类别 FURNITURE，用途 COUNTER_SEATING，风格 MODERN_MINIMAL
+- 几何：MANIFOLD_HARD_SURFACE，1700 三角面，1105 顶点，2 级 LOD
+- 材质：3 槽，主色 #7A3E32，贴图 1024×1024
+- 尺寸：0.38 × 0.75 × 0.38 m
+- 动画：2 段（SWIVEL_LOOP 0-60 帧 @30fps；HEIGHT_ADJUST 61-90 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `bar_stool`
+- 限制：≤2125 三角面，≤1024 贴图，≤3 材质槽

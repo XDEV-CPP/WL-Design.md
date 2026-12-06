@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "GNOMON — the sundial garden"
-description: "Minimal/Zen style with Flexbox and Backdrop Filter."
+description: "日晷花园：，主色 #4a3a28，标题字体 Georgia，卡片圆角 16px。"
 colors:
   primary: "#4a3a28"
   secondary: "#5a4a32"
@@ -25,43 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 日晷花园 · GNOMON — the sundial garden
 
-GNOMON — the sundial garden - Minimal/Zen style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #4a3a28 |  |
+| secondary | #5a4a32 |  |
+| tertiary | #a08c6a |  |
 
-- **Style:** Minimal/Zen
-- **Keywords:** gnomon, sundial, garden
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Georgia
 
-- **#4a3a28**
-- **#5a4a32**
-- **#a08c6a**
-- **#c9b896**
-- **#f6eee0**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Georgia**
-- **system-ui**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Hover Effects
-
-## Use Case
-
-Minimal/Zen apps, Landing pages, Experimental projects.

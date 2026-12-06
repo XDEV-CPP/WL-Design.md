@@ -125,3 +125,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C01"
 ---
+
+## 速读
+
+- 资产：M006 机器人角色（Robot Character），类别 CHARACTER，用途 GAME_BOSS_ROBOT，风格 STYLIZED_LOW_POLY
+- 几何：MANIFOLD_HARD_SURFACE，16000 三角面，10400 顶点，4 级 LOD
+- 材质：3 槽，主色 #B0B6BD，贴图 2048×2048
+- 尺寸：0.7 × 1.95 × 0.55 m
+- 动画：3 段（POWER_ON 0-45 帧 @30fps；PATROL_LOOP 46-120 帧 @30fps；SHUTDOWN 121-160 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `robot_character`
+- 限制：≤20000 三角面，≤2048 贴图，≤3 材质槽

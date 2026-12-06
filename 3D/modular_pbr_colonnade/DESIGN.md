@@ -112,3 +112,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C04"
 ---
+
+## 速读
+
+- 资产：M036 廊柱（Colonnade），类别 ARCHITECTURE，用途 CLASSICAL_COLONNADE，风格 MODULAR_PBR
+- 几何：MANIFOLD_GRID_ALIGNED，6800 三角面，4420 顶点，3 级 LOD
+- 材质：3 槽，主色 #E4E1D8，贴图 2048×2048
+- 尺寸：6 × 5.5 × 1.2 m
+- 动画：1 段（STATIC 0-1 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `colonnade`
+- 限制：≤8500 三角面，≤2048 贴图，≤3 材质槽

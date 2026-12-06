@@ -109,3 +109,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C10"
 ---
+
+## 速读
+
+- 资产：M099 能量护盾（Energy Shield），类别 VFX_SCENE，用途 VFX_PROTECTIVE_BARRIER，风格 ADDITIVE_VFX
+- 几何：CARD_BILLBOARD_VOLUME，900 三角面，585 顶点，1 级 LOD
+- 材质：2 槽，主色 #3FA9F5，贴图 512×512
+- 尺寸：2.4 × 2.6 × 2.4 m
+- 动画：2 段（IDLE_SHIMMER 0-90 帧 @60fps；IMPACT_RIPPLE 91-120 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `energy_shield`
+- 限制：≤1125 三角面，≤512 贴图，≤2 材质槽

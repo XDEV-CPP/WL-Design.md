@@ -120,3 +120,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C08"
 ---
+
+## 速读
+
+- 资产：M073 无线耳机（Wireless Earbuds），类别 ELECTRONICS，用途 CONSUMER_WEARABLE_AUDIO，风格 PRODUCT_STUDIO_CAD
+- 几何：MANIFOLD_HARD_SURFACE，6200 三角面，4030 顶点，3 级 LOD
+- 材质：3 槽，主色 #F0EFEA，贴图 2048×2048
+- 尺寸：0.06 × 0.05 × 0.03 m
+- 动画：2 段（CASE_OPEN 0-30 帧 @30fps；PAIR_BLINK 31-80 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `wireless_earbuds`
+- 限制：≤7750 三角面，≤2048 贴图，≤3 材质槽

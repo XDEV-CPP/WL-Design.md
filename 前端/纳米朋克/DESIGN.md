@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Nanopunk"
-description: "Nanopunk visual system, translated from the Claude Artisan catalog for use in digital products. Swarming particle/grey-goo motifs; Clinical near-future tech"
+description: "纳米朋克：深色界面，画布 #050a09，主色 #33f2c0，正文色 #e6fff8，标题字体 'Orbitron', 'Eurostile', sans-serif，卡片圆角 12px。"
 colors:
   primary: "#33f2c0"
   background: "#050a09"
@@ -56,63 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Nanopunk visual system, translated from the Claude Artisan catalog for use in digital products. Swarming particle/grey-goo motifs; Clinical near-future tech
+# 纳米朋克 · Nanopunk
 
-- **Category:** retrofuturism
-- **Era:** 2000s–present
-- **Origin:** Cyberpunk offshoot centered on nanotechnology.
-- **Reference:** Prey; various near-future sci-fi UIs.
-- **Structural base:** grade modular responsiva
+## 颜色
 
-**Defining traits:**
-- Swarming particle/grey-goo motifs
-- Clinical near-future tech
-- Molecular grid overlays
-- Smart-material morphing surfaces
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #33f2c0 |  |
+| background | #050a09 |  |
+| surface | #0d1917 |  |
+| text | #e6fff8 |  |
+| accent | #a6ff3d |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #050a09
-- **surface** — #0d1917
-- **surface-strong** — #142622
-- **border** — rgba(180, 255, 232, 0.22)
-- **text** — #e6fff8
-- **text-muted** — #8fc9bc
-- **primary** — #33f2c0
-- **accent** — #a6ff3d
-- **swarm** — #5ad1ff
-- **danger** — #ff4f6d
+字体族：'Orbitron', 'Eurostile', sans-serif、'Eurostile', 'Orbitron', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Orbitron', 'Eurostile', sans-serif
-- Body: 'Eurostile', 'Orbitron', system-ui, sans-serif
-- Mono: 'Share Tech Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- grade modular responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Swarming particle/grey-goo motifs; Clinical near-future tech; Molecular grid overlays; Smart-material morphing surfaces; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 6px |  |
+| lg | 12px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 6px, 12px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #33f2c0 | #000000 |  | 6px | 16px |  |  |
+| button-secondary | #a6ff3d | #000000 |  | 6px | 16px |  |  |
+| card | #0d1917 | #FFFFFF |  | 12px | 24px |  |  |
+| page | #050a09 | #e6fff8 |  |  | 16px |  |  |

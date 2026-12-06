@@ -111,3 +111,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C03"
 ---
+
+## 速读
+
+- 资产：M030 室内盆栽（Indoor Potted Plant），类别 FURNITURE，用途 INTERIOR_GREENERY，风格 MODERN_MINIMAL
+- 几何：TRIANGULATED_ORGANIC，2400 三角面，1560 顶点，2 级 LOD
+- 材质：3 槽，主色 #B46A45，贴图 1024×1024
+- 尺寸：0.55 × 1.1 × 0.55 m
+- 动画：1 段（SWAY_LOOP 0-90 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `indoor_potted_plant`
+- 限制：≤3000 三角面，≤1024 贴图，≤3 材质槽

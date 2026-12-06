@@ -121,3 +121,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C08"
 ---
+
+## 速读
+
+- 资产：M074 机械键盘（Mechanical Keyboard），类别 ELECTRONICS，用途 CONSUMER_INPUT_PERIPHERAL，风格 PRODUCT_STUDIO_CAD
+- 几何：MANIFOLD_HARD_SURFACE，12000 三角面，7800 顶点，3 级 LOD
+- 材质：3 槽，主色 #E4E2DC，贴图 2048×2048
+- 尺寸：0.44 × 0.035 × 0.14 m
+- 动画：2 段（KEY_PRESS 0-20 帧 @30fps；RGB_CYCLE 21-120 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `mechanical_keyboard`
+- 限制：≤15000 三角面，≤2048 贴图，≤3 材质槽

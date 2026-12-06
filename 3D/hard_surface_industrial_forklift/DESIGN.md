@@ -138,3 +138,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C07"
 ---
+
+## 速读
+
+- 资产：M069 叉车（Forklift），类别 INDUSTRIAL，用途 WAREHOUSE_FORKLIFT，风格 HARD_SURFACE_INDUSTRIAL
+- 几何：MANIFOLD_HARD_SURFACE，18000 三角面，11700 顶点，4 级 LOD
+- 材质：4 槽，主色 #E0A017，贴图 2048×2048
+- 尺寸：1.3 × 2.2 × 2.8 m
+- 动画：3 段（DRIVE_LOOP 0-60 帧 @30fps；MAST_LIFT 61-110 帧 @30fps；TILT_ONCE 111-135 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `forklift`
+- 限制：≤22500 三角面，≤2048 贴图，≤4 材质槽

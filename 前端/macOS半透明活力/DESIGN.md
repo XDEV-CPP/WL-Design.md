@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "macOS Vibrancy / Translucency"
-description: "macOS Vibrancy / Translucency visual system, translated from the Claude Artisan catalog for use in digital products. Sidebar/toolbar materials that sample and blur the desktop; Vibrant text/icons that adapt to backdrop"
+description: "macOS半透明活力：浅色界面，画布 #dfe6ee，主色 #007aff，正文色 #1d1d1f，标题字体 -apple-system, 'SF Pro Display', system-ui, sans-serif，卡片圆角 14px。"
 colors:
   primary: "#007aff"
   background: "#dfe6ee"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-macOS Vibrancy / Translucency visual system, translated from the Claude Artisan catalog for use in digital products. Sidebar/toolbar materials that sample and blur the desktop; Vibrant text/icons that adapt to backdrop
+# macOS半透明活力 · macOS Vibrancy / Translucency
 
-- **Category:** glass
-- **Era:** 2014–present
-- **Origin:** Apple OS X Yosemite (2014).
-- **Reference:** macOS Finder sidebar; Notification Center.
-- **Structural base:** superfície material com conteúdo em camadas
+## 颜色
 
-**Defining traits:**
-- Sidebar/toolbar materials that sample and blur the desktop
-- Vibrant text/icons that adapt to backdrop
-- Subtle luminance blending
-- System-level material tiers (menu, sidebar, HUD)
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #007aff |  |
+| background | #dfe6ee |  |
+| surface | #dfe6ee |  |
+| text | #1d1d1f |  |
+| accent | #ff9f0a |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #dfe6ee
-- **surface** — rgba(255,255,255,0.55)
-- **surface-strong** — rgba(255,255,255,0.78)
-- **border** — rgba(0,0,0,0.08)
-- **text** — #1d1d1f
-- **text-muted** — rgba(29,29,31,0.6)
-- **primary** — #007aff
-- **accent** — #ff9f0a
-- **scrim** — rgba(255,255,255,0.4)
+字体族：-apple-system, 'SF Pro Display', system-ui, sans-serif、-apple-system, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: -apple-system, 'SF Pro Display', system-ui, sans-serif
-- Body: -apple-system, 'SF Pro Text', 'Helvetica Neue', system-ui, sans-serif
-- Mono: 'SF Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- superfície material com conteúdo em camadas
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Sidebar/toolbar materials that sample and blur the desktop; Vibrant text/icons that adapt to backdrop; Subtle luminance blending; System-level material tiers (menu, sidebar, HUD); sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 8px |  |
+| md | 10px |  |
+| lg | 14px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 8px, 10px, 14px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #007aff | #000000 |  | 10px | 16px |  |  |
+| button-secondary | #ff9f0a | #000000 |  | 10px | 16px |  |  |
+| card | #dfe6ee | #000000 |  | 14px | 24px |  |  |
+| page | #dfe6ee | #1d1d1f |  |  | 16px |  |  |

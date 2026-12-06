@@ -120,3 +120,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C06"
 ---
+
+## 速读
+
+- 资产：M051 阔叶树（Broadleaf Tree），类别 NATURE，用途 ENVIRONMENT_CANOPY_TREE，风格 ORGANIC_REALISTIC
+- 几何：TRIANGULATED_ORGANIC，9800 三角面，6370 顶点，3 级 LOD
+- 材质：3 槽，主色 #5A4632，贴图 1024×1024
+- 尺寸：5.2 × 9.5 × 5.2 m
+- 动画：2 段（WIND_SWAY 0-90 帧 @30fps；SEASON_TURN 91-160 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `broadleaf_tree`
+- 限制：≤12250 三角面，≤1024 贴图，≤3 材质槽

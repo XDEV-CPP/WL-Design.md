@@ -110,3 +110,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C09"
 ---
+
+## 速读
+
+- 资产：M089 数据柱（Data Bar），类别 UI_ABSTRACT，用途 UI_CHART_ELEMENT，风格 FLAT_UNLIT_UI
+- 几何：CLEAN_MANIFOLD_LOW_POLY，300 三角面，195 顶点，1 级 LOD
+- 材质：2 槽，主色 #2F7DF4，贴图 512×512
+- 尺寸：0.06 × 0.3 × 0.06 m
+- 动画：2 段（GROW_LOOP 0-60 帧 @60fps；SHRINK_ONCE 61-90 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `data_bar`
+- 限制：≤375 三角面，≤512 贴图，≤2 材质槽

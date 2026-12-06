@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Scandinavian / Nordic"
-description: "Scandinavian / Nordic visual system, translated from the Claude Artisan catalog for use in digital products. Warm minimalism: light woods, soft neutrals; Functional, cozy (hygge), uncluttered"
+description: "北欧斯堪的纳维亚：浅色界面，画布 #f7f4ef，主色 #3a5a40，正文色 #2b2b2b，标题字体 'Fraunces', 'Poppins', serif，卡片圆角 20px。"
 colors:
   primary: "#3a5a40"
   background: "#f7f4ef"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "32px"
 ---
-## Overview
 
-Scandinavian / Nordic visual system, translated from the Claude Artisan catalog for use in digital products. Warm minimalism: light woods, soft neutrals; Functional, cozy (hygge), uncluttered
+# 北欧斯堪的纳维亚 · Scandinavian / Nordic
 
-- **Category:** minimal-organic
-- **Era:** 1930s–present
-- **Origin:** Nordic modernism (Alvar Aalto, Arne Jacobsen).
-- **Reference:** IKEA; Muuto; HAY.
-- **Structural base:** superfície material com conteúdo em camadas
+## 颜色
 
-**Defining traits:**
-- Warm minimalism: light woods, soft neutrals
-- Functional, cozy (hygge), uncluttered
-- Natural materials and muted accents
-- Human-centered simplicity
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #3a5a40 |  |
+| background | #f7f4ef |  |
+| surface | #ffffff |  |
+| text | #2b2b2b |  |
+| accent | #c98a6a |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f7f4ef
-- **surface** — #ffffff
-- **surface-2** — #efe9e1
-- **text** — #2b2b2b
-- **text-muted** — #6f6a63
-- **primary** — #3a5a40
-- **accent** — #c98a6a
-- **sky** — #a8c5d6
-- **wood** — #d8b8a0
+字体族：'Fraunces', 'Poppins', serif、'Poppins', 'Work Sans', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Fraunces', 'Poppins', serif
-- Body: 'Poppins', 'Work Sans', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- superfície material com conteúdo em camadas
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：16px / 32px / 64px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Warm minimalism: light woods, soft neutrals; Functional, cozy (hygge), uncluttered; Natural materials and muted accents; Human-centered simplicity; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 6px |  |
+| md | 12px |  |
+| lg | 20px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 6px, 12px, 20px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #3a5a40 | #FFFFFF |  | 12px | 32px |  |  |
+| button-secondary | #c98a6a | #000000 |  | 12px | 32px |  |  |
+| card | #ffffff | #000000 |  | 20px | 48px |  |  |
+| page | #f7f4ef | #2b2b2b |  |  | 32px |  |  |

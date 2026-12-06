@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Tiki / Tropical"
-description: "Tiki / Tropical visual system, translated from the Claude Artisan catalog for use in digital products. Bamboo, palms, hibiscus, tiki masks; Sunset oranges, teal, wood tones"
+description: "提基热带：浅色界面，画布 #f2d9a8，主色 #e0631f，正文色 #2e1a0f，标题字体 'Bungee', 'Baloo 2', cursive，卡片圆角 20px。"
 colors:
   primary: "#e0631f"
   background: "#f2d9a8"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Tiki / Tropical visual system, translated from the Claude Artisan catalog for use in digital products. Bamboo, palms, hibiscus, tiki masks; Sunset oranges, teal, wood tones
+# 提基热带 · Tiki / Tropical
 
-- **Category:** niche
-- **Era:** 1930s–1960s revival
-- **Origin:** Mid-century Polynesian pop fantasy.
-- **Reference:** Tiki bars; Trader Vic's; exotica album covers.
-- **Structural base:** superfície material com conteúdo em camadas
+## 颜色
 
-**Defining traits:**
-- Bamboo, palms, hibiscus, tiki masks
-- Sunset oranges, teal, wood tones
-- Exotica lounge vibe
-- Escapist, kitschy, warm
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #e0631f |  |
+| background | #f2d9a8 |  |
+| surface | #f8e6c4 |  |
+| text | #2e1a0f |  |
+| accent | #1f7a6c |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f2d9a8
-- **surface** — #f8e6c4
-- **surface-strong** — #eccb92
-- **border** — #a9631f
-- **text** — #2e1a0f
-- **text-muted** — #6b4526
-- **primary** — #e0631f
-- **accent** — #1f7a6c
-- **hibiscus** — #d92b52
+字体族：'Bungee', 'Baloo 2', cursive、'Poppins', 'Futura', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Bungee', 'Baloo 2', cursive
-- Body: 'Poppins', 'Futura', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- superfície material com conteúdo em camadas
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Bamboo, palms, hibiscus, tiki masks; Sunset oranges, teal, wood tones; Exotica lounge vibe; Escapist, kitschy, warm; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 6px |  |
+| md | 12px |  |
+| lg | 20px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 6px, 12px, 20px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #e0631f | #000000 |  | 12px | 16px |  |  |
+| button-secondary | #1f7a6c | #FFFFFF |  | 12px | 16px |  |  |
+| card | #f8e6c4 | #000000 |  | 20px | 24px |  |  |
+| page | #f2d9a8 | #2e1a0f |  |  | 16px |  |  |

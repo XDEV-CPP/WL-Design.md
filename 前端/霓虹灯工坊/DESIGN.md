@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "GLOWWORKS — neon sign workshop"
-description: "Cyberpunk style with Flexbox and Backdrop Filter."
+description: "霓虹灯工坊：，主色 #0c0c11，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#0c0c11"
   secondary: "#e8e8f0"
@@ -25,45 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 霓虹灯工坊 · GLOWWORKS — neon sign workshop
 
-GLOWWORKS — neon sign workshop - Cyberpunk style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0c0c11 |  |
+| secondary | #e8e8f0 |  |
+| tertiary | #16151c |  |
 
-- **Style:** Cyberpunk
-- **Keywords:** neon, sign, workshop
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#0c0c11**
-- **#e8e8f0**
-- **#16151c**
-- **#1c1b24**
-- **#2a2a33**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
-- **Trebuchet MS**
-- **Georgia**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Backdrop Filter, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glow
 - Glass Effect
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Cyberpunk apps, Landing pages, Experimental projects.

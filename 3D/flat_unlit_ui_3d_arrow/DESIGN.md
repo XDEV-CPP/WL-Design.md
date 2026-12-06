@@ -110,3 +110,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C09"
 ---
+
+## 速读
+
+- 资产：M081 三维箭头（3D Arrow），类别 UI_ABSTRACT，用途 UI_NAVIGATION_AFFORDANCE，风格 FLAT_UNLIT_UI
+- 几何：CLEAN_MANIFOLD_LOW_POLY，320 三角面，208 顶点，1 级 LOD
+- 材质：2 槽，主色 #2F7DF4，贴图 512×512
+- 尺寸：0.2 × 0.08 × 0.06 m
+- 动画：2 段（IDLE_PULSE 0-60 帧 @60fps；POINT_POP 61-90 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `3d_arrow`
+- 限制：≤400 三角面，≤512 贴图，≤2 材质槽

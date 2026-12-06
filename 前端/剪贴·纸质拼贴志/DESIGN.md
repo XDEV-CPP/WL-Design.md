@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "CUT & PASTE — a paper-collage zine"
-description: "Artistic/Creative style with Flexbox and Clip Path."
+description: "剪贴·纸质拼贴志：，主色 #f2e8d5，标题字体 var(--serif)，卡片圆角 16px。"
 colors:
   primary: "#f2e8d5"
   secondary: "#faf3e3"
@@ -25,43 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 剪贴·纸质拼贴志 · CUT & PASTE — a paper-collage zine
 
-CUT & PASTE — a paper-collage zine - Artistic/Creative style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 8/10 — Animated
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #f2e8d5 |  |
+| secondary | #faf3e3 |  |
+| tertiary | #e04a2a |  |
 
-- **Style:** Artistic/Creative
-- **Keywords:** paper, collage, zine
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：var(--serif)
 
-- **#f2e8d5**
-- **#faf3e3**
-- **#e04a2a**
-- **#2e7fa4**
-- **#1b1512**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **var(--serif)**
-- **var(--marker)**
-- **var(--mono)**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Clip Path, Blend Modes, CSS Filters, Keyframe Animations, Transitions, Transforms, Gradients, Box Shadows, Text Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Artistic/Creative apps, Landing pages, Experimental projects.

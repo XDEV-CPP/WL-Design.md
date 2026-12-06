@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C01"
 ---
+
+## 速读
+
+- 资产：M007 卡通吉祥物（Cartoon Mascot），类别 CHARACTER，用途 BRAND_MASCOT_ASSET，风格 STYLIZED_LOW_POLY
+- 几何：TRIANGULATED_LOW_POLY，2600 三角面，1690 顶点，2 级 LOD
+- 材质：3 槽，主色 #F2A03C，贴图 2048×2048
+- 尺寸：0.85 × 1.1 × 0.7 m
+- 动画：2 段（WAVE_LOOP 0-60 帧 @30fps；JUMP_ONCE 61-90 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `cartoon_mascot`
+- 限制：≤3250 三角面，≤2048 贴图，≤3 材质槽

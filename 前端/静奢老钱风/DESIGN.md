@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Quiet Luxury / Old Money"
-description: "Quiet Luxury / Old Money visual system, translated from the Claude Artisan catalog for use in digital products. Understated neutral tones: camel, cream, navy; No visible branding; quality materials"
+description: "静奢老钱风：浅色界面，画布 #f6f2e9，主色 #1f2a44，正文色 #2a2620，标题字体 'Canela', 'Times New Roman', Georgia, serif，卡片圆角 6px。"
 colors:
   primary: "#1f2a44"
   background: "#f6f2e9"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Quiet Luxury / Old Money visual system, translated from the Claude Artisan catalog for use in digital products. Understated neutral tones: camel, cream, navy; No visible branding; quality materials
+# 静奢老钱风 · Quiet Luxury / Old Money
 
-- **Category:** niche
-- **Era:** 2022–present
-- **Origin:** Anti-logo luxury minimalism (post-'Succession').
-- **Reference:** 'Succession' costuming; Loro Piana-adjacent.
-- **Structural base:** superfície material com conteúdo em camadas
+## 颜色
 
-**Defining traits:**
-- Understated neutral tones: camel, cream, navy
-- No visible branding; quality materials
-- Serif type, restrained elegance
-- Timeless, expensive-looking calm
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #1f2a44 |  |
+| background | #f6f2e9 |  |
+| surface | #fffdf8 |  |
+| text | #2a2620 |  |
+| accent | #a9825c |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f6f2e9
-- **surface** — #fffdf8
-- **surface-strong** — #ece3d1
-- **border** — #d9cdad
-- **text** — #2a2620
-- **text-muted** — #6b6153
-- **primary** — #1f2a44
-- **accent** — #a9825c
-- **hairline** — #b8a575
+字体族：'Canela', 'Times New Roman', Georgia, serif、'Neue Haas Grotesk', 'Helvetica Neue', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Canela', 'Times New Roman', Georgia, serif
-- Body: 'Neue Haas Grotesk', 'Helvetica Neue', system-ui, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- superfície material com conteúdo em camadas
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Understated neutral tones: camel, cream, navy; No visible branding; quality materials; Serif type, restrained elegance; Timeless, expensive-looking calm; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 4px |  |
+| lg | 6px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 4px, 6px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #1f2a44 | #FFFFFF |  | 4px | 16px |  |  |
+| button-secondary | #a9825c | #000000 |  | 4px | 16px |  |  |
+| card | #fffdf8 | #000000 |  | 6px | 24px |  |  |
+| page | #f6f2e9 | #2a2620 |  |  | 16px |  |  |

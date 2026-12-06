@@ -98,3 +98,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C10"
 ---
+
+## 速读
+
+- 资产：M100 地面标记（Ground Decal），类别 VFX_SCENE，用途 VFX_TERRAIN_DECAL，风格 ADDITIVE_VFX
+- 几何：CARD_BILLBOARD_VOLUME，90 三角面，59 顶点，1 级 LOD
+- 材质：2 槽，主色 #FF8A2B，贴图 512×512
+- 尺寸：1.2 × 0.01 × 1.2 m
+- 动画：1 段（FADE_ONCE 0-40 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `ground_decal`
+- 限制：≤113 三角面，≤512 贴图，≤2 材质槽

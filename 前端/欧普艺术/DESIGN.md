@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Op Art"
-description: "Op Art visual system, translated from the Claude Artisan catalog for use in digital products. Black-and-white (or vibrating color) geometric patterns; Illusions of motion, depth, and warping"
+description: "欧普艺术：浅色界面，画布 #ffffff，主色 #0a0a0a，正文色 #0a0a0a，标题字体 'Futura', 'Helvetica Neue', sans-serif，卡片圆角 0px。"
 colors:
   primary: "#0a0a0a"
   background: "#ffffff"
@@ -56,61 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Op Art visual system, translated from the Claude Artisan catalog for use in digital products. Black-and-white (or vibrating color) geometric patterns; Illusions of motion, depth, and warping
+# 欧普艺术 · Op Art
 
-- **Category:** historical
-- **Era:** 1960s
-- **Origin:** Bridget Riley, Victor Vasarely.
-- **Reference:** Bridget Riley 'Movement in Squares'; Vasarely.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Black-and-white (or vibrating color) geometric patterns
-- Illusions of motion, depth, and warping
-- Precise repetition of lines/shapes
-- Perceptual, hypnotic effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0a0a0a |  |
+| background | #ffffff |  |
+| surface | #ffffff |  |
+| text | #0a0a0a |  |
+| accent | #e10600 |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #ffffff
-- **surface** — #ffffff
-- **surface-strong** — #f0f0f0
-- **border** — #0a0a0a
-- **text** — #0a0a0a
-- **text-muted** — #4a4a4a
-- **primary** — #0a0a0a
-- **accent** — #e10600
+字体族：'Futura', 'Helvetica Neue', sans-serif、'Helvetica Neue', Helvetica, Arial, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Futura', 'Helvetica Neue', sans-serif
-- Body: 'Helvetica Neue', Helvetica, Arial, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Black-and-white (or vibrating color) geometric patterns; Illusions of motion, depth, and warping; Precise repetition of lines/shapes; Perceptual, hypnotic effects; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 0px |  |
+| md | 0px |  |
+| lg | 0px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 0px, 0px, 0px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #0a0a0a | #FFFFFF |  | 0px | 16px |  |  |
+| button-secondary | #e10600 | #FFFFFF |  | 0px | 16px |  |  |
+| card | #ffffff | #000000 |  | 0px | 24px |  |  |
+| page | #ffffff | #0a0a0a |  |  | 16px |  |  |

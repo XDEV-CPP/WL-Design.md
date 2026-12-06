@@ -109,3 +109,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C10"
 ---
+
+## 速读
+
+- 资产：M092 烟雾体（Smoke Volume），类别 VFX_SCENE，用途 VFX_PARTICLE_SMOKE，风格 ADDITIVE_VFX
+- 几何：CARD_BILLBOARD_VOLUME，240 三角面，156 顶点，1 级 LOD
+- 材质：2 槽，主色 #9AA0A4，贴图 512×512
+- 尺寸：2 × 3 × 0.1 m
+- 动画：2 段（PLUME_LOOP 0-120 帧 @60fps；DISSIPATE_ONCE 121-170 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `smoke_volume`
+- 限制：≤300 三角面，≤512 贴图，≤2 材质槽

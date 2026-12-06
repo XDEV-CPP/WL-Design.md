@@ -111,3 +111,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C03"
 ---
+
+## 速读
+
+- 资产：M027 圆餐桌（Round Dining Table），类别 FURNITURE，用途 DINING_TABLE，风格 MODERN_MINIMAL
+- 几何：MANIFOLD_HARD_SURFACE，3600 三角面，2340 顶点，2 级 LOD
+- 材质：3 槽，主色 #6B4A2F，贴图 1024×1024
+- 尺寸：1.3 × 0.75 × 1.3 m
+- 动画：1 段（LEAF_EXTEND 0-30 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `round_dining_table`
+- 限制：≤4500 三角面，≤1024 贴图，≤3 材质槽

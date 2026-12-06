@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C06"
 ---
+
+## 速读
+
+- 资产：M060 枯木（Dead Tree），类别 NATURE，用途 ENVIRONMENT_DEADWOOD，风格 ORGANIC_REALISTIC
+- 几何：TRIANGULATED_ORGANIC，3400 三角面，2210 顶点，2 级 LOD
+- 材质：3 槽，主色 #6B6052，贴图 1024×1024
+- 尺寸：2.6 × 6.8 × 2.4 m
+- 动画：2 段（CREAK_LOOP 0-90 帧 @30fps；FALL_ONCE 91-140 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `dead_tree`
+- 限制：≤4250 三角面，≤1024 贴图，≤3 材质槽

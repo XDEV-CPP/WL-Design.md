@@ -121,3 +121,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C08"
 ---
+
+## 速读
+
+- 资产：M078 数码相机（Digital Camera），类别 ELECTRONICS，用途 CONSUMER_IMAGING_DEVICE，风格 PRODUCT_STUDIO_CAD
+- 几何：MANIFOLD_HARD_SURFACE，11000 三角面，7150 顶点，3 级 LOD
+- 材质：3 槽，主色 #3A3E42，贴图 2048×2048
+- 尺寸：0.13 × 0.09 × 0.08 m
+- 动画：2 段（ZOOM_EXTEND 0-36 帧 @30fps；SHUTTER_ONCE 37-52 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `digital_camera`
+- 限制：≤13750 三角面，≤2048 贴图，≤3 材质槽

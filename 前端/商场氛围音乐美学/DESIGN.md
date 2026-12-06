@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Mallsoft"
-description: "Mallsoft visual system, translated from the Claude Artisan catalog for use in digital products. Empty-mall photography, muzak nostalgia; Faded teal/beige 90s retail palette"
+description: "商场氛围音乐美学：深色界面，画布 #2f3b3a，主色 #d98fae，正文色 #f1ead9，标题字体 'Copperplate', 'Trebuchet MS', serif，卡片圆角 10px。"
 colors:
   primary: "#d98fae"
   background: "#2f3b3a"
@@ -56,63 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Mallsoft visual system, translated from the Claude Artisan catalog for use in digital products. Empty-mall photography, muzak nostalgia; Faded teal/beige 90s retail palette
+# 商场氛围音乐美学 · Mallsoft
 
-- **Category:** niche
-- **Era:** 2014–present
-- **Origin:** Vaporwave subgenre evoking dead shopping malls.
-- **Reference:** Mallsoft album art; dead-mall photography.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Empty-mall photography, muzak nostalgia
-- Faded teal/beige 90s retail palette
-- Fountains, food courts, plants
-- Melancholic consumer nostalgia
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #d98fae |  |
+| background | #2f3b3a |  |
+| surface | #3d4c48 |  |
+| text | #f1ead9 |  |
+| accent | #6fb8ae |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #2f3b3a
-- **surface** — #3d4c48
-- **surface-strong** — #4a5c56
-- **border** — rgba(212, 196, 168, 0.28)
-- **text** — #f1ead9
-- **text-muted** — #c9c0a8
-- **primary** — #d98fae
-- **accent** — #6fb8ae
-- **fountain** — #7fa39c
-- **marquee** — #e0b060
+字体族：'Copperplate', 'Trebuchet MS', serif、'Century Gothic', 'Trebuchet MS', system-ui, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Copperplate', 'Trebuchet MS', serif
-- Body: 'Century Gothic', 'Trebuchet MS', system-ui, sans-serif
-- Mono: 'Courier New', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Empty-mall photography, muzak nostalgia; Faded teal/beige 90s retail palette; Fountains, food courts, plants; Melancholic consumer nostalgia; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 3px |  |
+| md | 6px |  |
+| lg | 10px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 3px, 6px, 10px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #d98fae | #000000 |  | 6px | 16px |  |  |
+| button-secondary | #6fb8ae | #000000 |  | 6px | 16px |  |  |
+| card | #3d4c48 | #FFFFFF |  | 10px | 24px |  |  |
+| page | #2f3b3a | #f1ead9 |  |  | 16px |  |  |

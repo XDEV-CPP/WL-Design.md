@@ -119,3 +119,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C06"
 ---
+
+## 速读
+
+- 资产：M052 针叶松（Conifer Pine），类别 NATURE，用途 ENVIRONMENT_CONIFER，风格 ORGANIC_REALISTIC
+- 几何：TRIANGULATED_ORGANIC，6200 三角面，4030 顶点，3 级 LOD
+- 材质：3 槽，主色 #6B6052，贴图 1024×1024
+- 尺寸：3.1 × 12 × 3.1 m
+- 动画：2 段（WIND_SWAY 0-90 帧 @30fps；SNOW_LOAD 91-130 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `conifer_pine`
+- 限制：≤7750 三角面，≤1024 贴图，≤3 材质槽

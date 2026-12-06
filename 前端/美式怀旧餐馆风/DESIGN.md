@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Retro Americana / Diner"
-description: "Retro Americana / Diner visual system, translated from the Claude Artisan catalog for use in digital products. Chrome, red vinyl, checkerboard floors; Neon signage, script + bold slab type"
+description: "美式怀旧餐馆风：浅色界面，画布 #fdf6e3，主色 #d62828，正文色 #1a1a1a，标题字体 'Pacifico', 'Brush Script MT', cursive，卡片圆角 18px。"
 colors:
   primary: "#d62828"
   background: "#fdf6e3"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Retro Americana / Diner visual system, translated from the Claude Artisan catalog for use in digital products. Chrome, red vinyl, checkerboard floors; Neon signage, script + bold slab type
+# 美式怀旧餐馆风 · Retro Americana / Diner
 
-- **Category:** niche
-- **Era:** 1950s revival
-- **Origin:** Nostalgic 1950s US diner/roadside culture.
-- **Reference:** 50s diners; Route 66 signage; Coca-Cola retro.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Chrome, red vinyl, checkerboard floors
-- Neon signage, script + bold slab type
-- Cherry red, cream, turquoise
-- Nostalgic, wholesome, kitsch
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #d62828 |  |
+| background | #fdf6e3 |  |
+| surface | #ffffff |  |
+| text | #1a1a1a |  |
+| accent | #1fb6b0 |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #fdf6e3
-- **surface** — #ffffff
-- **surface-strong** — #fff8ea
-- **border** — #1a1a1a
-- **text** — #1a1a1a
-- **text-muted** — #5c5346
-- **primary** — #d62828
-- **accent** — #1fb6b0
-- **chrome** — #c9ccd1
+字体族：'Pacifico', 'Brush Script MT', cursive、'Helvetica Neue', Arial, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Pacifico', 'Brush Script MT', cursive
-- Body: 'Helvetica Neue', Arial, sans-serif
-- Mono: 'Courier New', monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Chrome, red vinyl, checkerboard floors; Neon signage, script + bold slab type; Cherry red, cream, turquoise; Nostalgic, wholesome, kitsch; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 10px |  |
+| lg | 18px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 4px, 10px, 18px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #d62828 | #FFFFFF |  | 10px | 16px |  |  |
+| button-secondary | #1fb6b0 | #000000 |  | 10px | 16px |  |  |
+| card | #ffffff | #000000 |  | 18px | 24px |  |  |
+| page | #fdf6e3 | #1a1a1a |  |  | 16px |  |  |

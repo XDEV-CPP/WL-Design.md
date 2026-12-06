@@ -118,3 +118,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C05"
 ---
+
+## 速读
+
+- 资产：M050 货运集装箱（Shipping Container），类别 VEHICLE，用途 LOGISTICS_STATIC_CONTAINER，风格 REALISTIC_PBR
+- 几何：MANIFOLD_HARD_SURFACE，3800 三角面，2470 顶点，2 级 LOD
+- 材质：4 槽，主色 #8A4B34，贴图 2048×2048
+- 尺寸：2.44 × 2.59 × 6.06 m
+- 动画：1 段（DOOR_OPEN 0-36 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `shipping_container`
+- 限制：≤4750 三角面，≤2048 贴图，≤4 材质槽

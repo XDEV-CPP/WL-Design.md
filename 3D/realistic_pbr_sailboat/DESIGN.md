@@ -138,3 +138,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C05"
 ---
+
+## 速读
+
+- 资产：M049 帆船（Sailboat），类别 VEHICLE，用途 MARINE_SIMULATION_SAILBOAT，风格 REALISTIC_PBR
+- 几何：TRIANGULATED_ORGANIC，14000 三角面，9100 顶点，3 级 LOD
+- 材质：4 槽，主色 #EDEBE6，贴图 2048×2048
+- 尺寸：3.2 × 12.5 × 9.8 m
+- 动画：3 段（SAIL_TRIM 0-90 帧 @30fps；TACK_ONCE 91-130 帧 @30fps；HEEL_LOOP 131-180 帧 @30fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `sailboat`
+- 限制：≤17500 三角面，≤2048 贴图，≤4 材质槽

@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Chalkboard Lettering"
-description: "Chalkboard Lettering visual system, translated from the Claude Artisan catalog for use in digital products. Matte near-black or slate backgrounds with textured chalk-dust strokes; Playful hand-drawn display lettering with varied stroke weight"
+description: "黑板手写字体：深色界面，画布 #1f2421，主色 #f5f5f0，正文色 #f5f5f0，标题字体 'Caveat', 'Kalam', cursive，卡片圆角 16px。"
 colors:
   primary: "#f5f5f0"
   background: "#1f2421"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Chalkboard Lettering visual system, translated from the Claude Artisan catalog for use in digital products. Matte near-black or slate backgrounds with textured chalk-dust strokes; Playful hand-drawn display lettering with varied stroke weight
+# 黑板手写字体 · Chalkboard Lettering
 
-- **Category:** historical
-- **Era:** 20th century–present (modern chalk-art revival)
-- **Origin:** Café and market chalkboard signage, revived as a hand-lettering art form in the 2010s.
-- **Reference:** Dana Tanamachi chalk lettering; neighborhood café menu boards.
-- **Structural base:** superfície material com conteúdo em camadas
+## 颜色
 
-**Defining traits:**
-- Matte near-black or slate backgrounds with textured chalk-dust strokes
-- Playful hand-drawn display lettering with varied stroke weight
-- Doodled flourishes, underlines, and borders framing text
-- Slightly uneven, hand-drawn edges on every shape
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #f5f5f0 |  |
+| background | #1f2421 |  |
+| surface | #262b27 |  |
+| text | #f5f5f0 |  |
+| accent | #f4a6c1 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #1f2421
-- **surface** — #262b27
-- **surface-2** — #323830
-- **text** — #f5f5f0
-- **text-muted** — #b8bdb4
-- **primary** — #f5f5f0
-- **accent** — #f4a6c1
-- **chalk-teal** — #8fd9c4
-- **chalk-yellow** — #f5e08a
+字体族：'Caveat', 'Kalam', cursive、'Patrick Hand', 'Comic Neue', cursive
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Caveat', 'Kalam', cursive
-- Body: 'Patrick Hand', 'Comic Neue', cursive
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- superfície material com conteúdo em camadas
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Matte near-black or slate backgrounds with textured chalk-dust strokes; Playful hand-drawn display lettering with varied stroke weight; Doodled flourishes, underlines, and borders framing text; Slightly uneven, hand-drawn edges on every shape; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 3px |  |
+| md | 8px |  |
+| lg | 16px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 3px, 8px, 16px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #f5f5f0 | #000000 |  | 8px | 16px |  |  |
+| button-secondary | #f4a6c1 | #000000 |  | 8px | 16px |  |  |
+| card | #262b27 | #FFFFFF |  | 16px | 24px |  |  |
+| page | #1f2421 | #f5f5f0 |  |  | 16px |  |  |

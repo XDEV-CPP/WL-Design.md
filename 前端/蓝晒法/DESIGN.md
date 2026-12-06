@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Cyanotype"
-description: "Cyanotype visual system, translated from the Claude Artisan catalog for use in digital products. Prussian-blue monochrome photographic prints; White silhouettes on deep blue"
+description: "蓝晒法：深色界面，画布 #0d2c61，主色 #ffffff，正文色 #eaf1ff，标题字体 'Cormorant Garamond', 'Playfair Display', serif，卡片圆角 6px。"
 colors:
   primary: "#ffffff"
   background: "#0d2c61"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Cyanotype visual system, translated from the Claude Artisan catalog for use in digital products. Prussian-blue monochrome photographic prints; White silhouettes on deep blue
+# 蓝晒法 · Cyanotype
 
-- **Category:** texture
-- **Era:** 1842–present
-- **Origin:** Sir John Herschel's photographic process.
-- **Reference:** Anna Atkins botanical cyanotypes.
-- **Structural base:** composição editorial com grade tipográfica
+## 颜色
 
-**Defining traits:**
-- Prussian-blue monochrome photographic prints
-- White silhouettes on deep blue
-- Botanical/photogram subjects
-- Antique handmade quality
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #ffffff |  |
+| background | #0d2c61 |  |
+| surface | #123a7a |  |
+| text | #eaf1ff |  |
+| accent | #a9c4f5 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #0d2c61
-- **surface** — #123a7a
-- **surface-strong** — #17458f
-- **border** — #6f92d1
-- **text** — #eaf1ff
-- **text-muted** — #b6c9ec
-- **primary** — #ffffff
-- **accent** — #a9c4f5
-- **bleed** — rgba(255, 255, 255, 0.10)
+字体族：'Cormorant Garamond', 'Playfair Display', serif、'Cormorant Garamond', 'EB Garamond', Georgia, serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Cormorant Garamond', 'Playfair Display', serif
-- Body: 'Cormorant Garamond', 'EB Garamond', Georgia, serif
-- Mono: 'Courier Prime', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- composição editorial com grade tipográfica
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Prussian-blue monochrome photographic prints; White silhouettes on deep blue; Botanical/photogram subjects; Antique handmade quality; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 4px |  |
+| lg | 6px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 4px, 6px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #ffffff | #000000 |  | 4px | 16px |  |  |
+| button-secondary | #a9c4f5 | #000000 |  | 4px | 16px |  |  |
+| card | #123a7a | #FFFFFF |  | 6px | 24px |  |  |
+| page | #0d2c61 | #eaf1ff |  |  | 16px |  |  |

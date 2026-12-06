@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "GRID — a conference on structure"
-description: "Swiss/Grid style with CSS Grid and Flexbox."
+description: "网格·结构大会：，主色 #111111，标题字体 Helvetica Neue，卡片圆角 16px。"
 colors:
   primary: "#111111"
   secondary: "#F7F7F5"
@@ -25,40 +25,41 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 网格·结构大会 · GRID — a conference on structure
 
-GRID — a conference on structure - Swiss/Grid style from the 1950s Swiss Modernism era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #111111 |  |
+| secondary | #F7F7F5 |  |
+| tertiary | #E32219 |  |
 
-- **Style:** Swiss/Grid
-- **Keywords:** swiss, grid, conference
-- **Era:** 1950s Swiss Modernism
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：Helvetica Neue
 
-- **#111111**
-- **#F7F7F5**
-- **#E32219**
-- **#555**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **Helvetica Neue**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Transitions, Transforms, Gradients, Box Shadows
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Neumorphism
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Swiss/Grid apps, Landing pages, Experimental projects.

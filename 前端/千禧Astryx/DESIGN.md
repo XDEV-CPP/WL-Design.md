@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Astryx Y2K"
-description: "Playful Y2K pop theme from Meta Astryx Design System. Periwinkle and holographic accents with Poppins + Crimson Text."
+description: "千禧Astryx：浅色界面，画布 #FFFFFF，主色 #7B61FF，标题字体 Poppins，卡片圆角 16px。"
 colors:
   primary: "#7B61FF"
   secondary: "#F351C0"
@@ -37,58 +37,52 @@ components:
     padding: 12px
 ---
 
-## Overview
+# 千禧Astryx · Astryx Y2K
 
-Playful Y2K pop theme from Meta Astryx Design System. Periwinkle and holographic accents with Poppins + Crimson Text. Astryx Y2K channels the optimistic digital aesthetics of the early 2000s — periwinkle purples, iridescent pink accents, and the playful geometry of Poppins. A nostalgic-futurist theme for bold brands.
+## 颜色
 
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #7B61FF |  |
+| secondary | #F351C0 |  |
+| tertiary | #9081FF |  |
+| neutral | #F8F5FF |  |
+| surface | #FFFFFF |  |
 
+## 字体
 
-## Colors
-- **Periwinkle:** #7B61FF
-- **Purple:** #9081FF
-- **Hot Pink:** #F351C0
-- **Background:** #F8F5FF (lavender white)
-- **Surface:** #FFFFFF
-- **Text:** Deep purple #2D1B69
+字体族：Poppins、Crimson Text
 
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.25rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
+| label-caps | 0.75rem | 500 |  |  |  |
 
-## Typography
-- **Heading:** Poppins 600/700 (geométrica arredondada)
-- **Body:** Crimson Text 400/500 (serif elegante)
-- **Code:** SF Mono
-- **Scale:** base 14px (0.875rem), ratio 1.2
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
+## 间距与布局
 
-## Layout
-- **Spacing scale:** 0/2/4/6/8/12/16/20/24/28/32/36/40/44/48 px
-- **Radius:** inner 8px, element 12px, container 16px, page 32px
-- **Element sizes:** sm 28px, md 32px, lg 36px
+间距阶梯：1.0rem / 1.5rem / 2.0rem
 
+- Spacing scale: 0/2/4/6/8/12/16/20/24/28/32/36/40/44/48 px
+- Radius: inner 8px, element 12px, container 16px, page 32px
+- Element sizes: sm 28px, md 32px, lg 36px
 
-## Elevation & Depth
-- Sombras com tom purple sutil.
-- Efeitos holográficos/iridescentes em hover.
-- Gradientes purple-to-pink para profundidade.
+## 圆角
 
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 8px |  |
+| md | 12px |  |
+| lg | 16px |  |
 
-## Shapes
+## 组件
 
-Base corner radius: 8px. See rounded tokens in front matter for the full scale.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #7B61FF | #F8F5FF |  | 12px | 12px |  |  |
 
+## 其他参数
 
-## Components
-- Buttons em periwinkle #7B61FF com hover gradiente
-- Cards com sombra lavender e border iridescente sutil
-- Badges e chips com gradiente purple-pink
-
-
-## Do's and Don'ts
-- ✓ Use gradientes purple-to-pink com moderação
-- ✓ Mantenha Crimson Text para corpo legível
-- ✗ Não exagere nos efeitos holográficos
-- ✗ Não use todas as cores simultaneamente em um componente
-
-
-## Use Case
-
-Gen-Z consumer products, social apps, creative platforms, NFT marketplaces, fashion brands, and playful SaaS.
+- Scale: base 14px (0.875rem), ratio 1.2

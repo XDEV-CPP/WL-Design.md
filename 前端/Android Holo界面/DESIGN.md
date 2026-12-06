@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Android Holo"
-description: "Android Holo visual system, translated from the Claude Artisan catalog for use in digital products. Near-black backgrounds, minimal flat chrome; Single glowing cyan/holo-blue accent for all interactive highlights"
+description: "Android Holo界面：深色界面，画布 #000000，主色 #33b5e5，正文色 #e8f7fa，标题字体 'Roboto Condensed', 'Droid Sans', sans-serif，卡片圆角 2px。"
 colors:
   primary: "#33b5e5"
   background: "#000000"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Android Holo visual system, translated from the Claude Artisan catalog for use in digital products. Near-black backgrounds, minimal flat chrome; Single glowing cyan/holo-blue accent for all interactive highlights
+# Android Holo界面 · Android Holo
 
-- **Category:** flat-platform
-- **Era:** 2011–2014
-- **Origin:** Google's Android 3.0 Honeycomb (2011); carried through Ice Cream Sandwich and Jelly Bean until Material Design replaced it in 2014.
-- **Reference:** Android 3.0-4.4 stock UI; Google Now on Jelly Bean; Holo Light/Dark system themes.
-- **Structural base:** hero, superfície, conteúdo e grade responsiva
+## 颜色
 
-**Defining traits:**
-- Near-black backgrounds, minimal flat chrome
-- Single glowing cyan/holo-blue accent for all interactive highlights
-- Thin geometric condensed sans type, often uppercase labels
-- Glow (not shadow) substitutes for elevation
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #33b5e5 |  |
+| background | #000000 |  |
+| surface | #0c0f10 |  |
+| text | #e8f7fa |  |
+| accent | #33b5e5 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #000000
-- **surface** — #0c0f10
-- **surface-2** — #171b1c
-- **text** — #e8f7fa
-- **text-muted** — #8a9a9d
-- **primary** — #33b5e5
-- **primary-bright** — #8fdce8
-- **divider** — #2a2f30
-- **danger** — #ff4444
+字体族：'Roboto Condensed', 'Droid Sans', sans-serif、'Roboto Condensed', 'Droid Sans', 'Helvetica Neue', Arial, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Roboto Condensed', 'Droid Sans', sans-serif
-- Body: 'Roboto Condensed', 'Droid Sans', 'Helvetica Neue', Arial, sans-serif
-- Mono: 'Droid Sans Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- hero, superfície, conteúdo e grade responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Near-black backgrounds, minimal flat chrome; Single glowing cyan/holo-blue accent for all interactive highlights; Thin geometric condensed sans type, often uppercase labels; Glow (not shadow) substitutes for elevation; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 0px |  |
+| md | 2px |  |
+| lg | 2px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 0px, 2px, 2px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #33b5e5 | #000000 |  | 2px | 16px |  |  |
+| button-secondary | #33b5e5 | #000000 |  | 2px | 16px |  |  |
+| card | #0c0f10 | #FFFFFF |  | 2px | 24px |  |  |
+| page | #000000 | #e8f7fa |  |  | 16px |  |  |

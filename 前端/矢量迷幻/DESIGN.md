@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Vectordelia"
-description: "Vectordelia visual system, translated from the Claude Artisan catalog for use in digital products. Swooping vector swirls and 'wirebirds'; Glossy gradients, floral flourishes"
+description: "矢量迷幻：浅色界面，画布 #eaf6ff，主色 #0ea5e9，正文色 #0b2545，标题字体 'Trebuchet MS', 'Segoe UI', sans-serif，卡片圆角 22px。"
 colors:
   primary: "#0ea5e9"
   background: "#eaf6ff"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-Vectordelia visual system, translated from the Claude Artisan catalog for use in digital products. Swooping vector swirls and 'wirebirds'; Glossy gradients, floral flourishes
+# 矢量迷幻 · Vectordelia
 
-- **Category:** retrofuturism
-- **Era:** 2004–2010
-- **Origin:** Mid-2000s vector-art trend (part of Frutiger family).
-- **Reference:** Mid-2000s tech ads; Windows Vista promo art.
-- **Structural base:** grade modular responsiva
+## 颜色
 
-**Defining traits:**
-- Swooping vector swirls and 'wirebirds'
-- Glossy gradients, floral flourishes
-- Bright saturated color
-- Adobe Illustrator flourish era
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #0ea5e9 |  |
+| background | #eaf6ff |  |
+| surface | #ffffff |  |
+| text | #0b2545 |  |
+| accent | #ec4899 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #eaf6ff
-- **surface** — #ffffff
-- **surface-strong** — #f2fbff
-- **text** — #0b2545
-- **text-muted** — #45607e
-- **primary** — #0ea5e9
-- **accent** — #ec4899
-- **lime** — #a3e635
-- **violet** — #8b5cf6
+字体族：'Trebuchet MS', 'Segoe UI', sans-serif、'Myriad Pro', 'Segoe UI', -apple-system, sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Trebuchet MS', 'Segoe UI', sans-serif
-- Body: 'Myriad Pro', 'Segoe UI', -apple-system, sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- grade modular responsiva
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Swooping vector swirls and 'wirebirds'; Glossy gradients, floral flourishes; Bright saturated color; Adobe Illustrator flourish era; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 8px |  |
+| md | 14px |  |
+| lg | 22px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 8px, 14px, 22px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #0ea5e9 | #000000 |  | 14px | 16px |  |  |
+| button-secondary | #ec4899 | #000000 |  | 14px | 16px |  |  |
+| card | #ffffff | #000000 |  | 22px | 24px |  |  |
+| page | #eaf6ff | #0b2545 |  |  | 16px |  |  |

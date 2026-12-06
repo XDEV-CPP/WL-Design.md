@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "GRAVITY — type specimen instrument"
-description: "Brutalism style with CSS Grid and Flexbox."
+description: "字体样本仪：，主色 #EFEBE3，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#EFEBE3"
   secondary: "#191713"
@@ -25,41 +25,40 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 字体样本仪 · GRAVITY — type specimen instrument
 
-GRAVITY — type specimen instrument - Brutalism style from the 2010s Web Brutalism era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #EFEBE3 |  |
+| secondary | #191713 |  |
+| tertiary | #6b665c |  |
 
-- **Style:** Brutalism
-- **Keywords:** type, specimen, tool
-- **Era:** 2010s Web Brutalism
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#EFEBE3**
-- **#191713**
-- **#6b665c**
-- **#a39d8f**
-- **#EAE5DB**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Transitions, Transforms, Gradients, Text Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Gradients
 - Hover Effects
-
-## Use Case
-
-Brutalism apps, Landing pages, Experimental projects.

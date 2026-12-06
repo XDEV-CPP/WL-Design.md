@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "CENTO — one hundred"
-description: "Glassmorphism style with CSS Grid and Flexbox."
+description: "百分·百格：，主色 #141419，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#141419"
   secondary: "#e8e8f0"
@@ -25,42 +25,42 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 百分·百格 · CENTO — one hundred
 
-CENTO — one hundred - Glassmorphism style from the 2020s Digital era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #141419 |  |
+| secondary | #e8e8f0 |  |
+| tertiary | #6a6a78 |  |
 
-- **Style:** Glassmorphism
-- **Keywords:** cento, hundred, tiles
-- **Era:** 2020s Digital
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#141419**
-- **#e8e8f0**
-- **#6a6a78**
-- **#f2f2f8**
-- **#c9a84a**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** CSS Grid, Flexbox, Backdrop Filter, CSS Filters, Transitions, Transforms, Box Shadows, Text Shadows, Border Radius, Aspect Ratio
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Blur
 - Glass Effect
 - Neumorphism
 - Hover Effects
-
-## Use Case
-
-Glassmorphism apps, Landing pages, Experimental projects.

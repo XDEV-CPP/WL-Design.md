@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "Constructivism"
-description: "Constructivism visual system, translated from the Claude Artisan catalog for use in digital products. Bold diagonals and dynamic asymmetry; Red, black, cream; heavy sans/slab type"
+description: "构成主义：浅色界面，画布 #f0ece1，主色 #d7261e，正文色 #141414，标题字体 'Anton', 'Oswald', sans-serif，卡片圆角 0px。"
 colors:
   primary: "#d7261e"
   background: "#f0ece1"
@@ -56,60 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "32px"
 ---
-## Overview
 
-Constructivism visual system, translated from the Claude Artisan catalog for use in digital products. Bold diagonals and dynamic asymmetry; Red, black, cream; heavy sans/slab type
+# 构成主义 · Constructivism
 
-- **Category:** historical
-- **Era:** 1915–1930s
-- **Origin:** Russia/USSR (Alexander Rodchenko, El Lissitzky, Stenberg brothers).
-- **Reference:** Rodchenko posters; El Lissitzky 'Beat the Whites with the Red Wedge'.
-- **Structural base:** composição editorial com grade tipográfica
+## 颜色
 
-**Defining traits:**
-- Bold diagonals and dynamic asymmetry
-- Red, black, cream; heavy sans/slab type
-- Photomontage, geometric shapes as propaganda
-- Industrial, purposeful, revolutionary
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #d7261e |  |
+| background | #f0ece1 |  |
+| surface | #ffffff |  |
+| text | #141414 |  |
+| accent | #141414 |  |
+| on-primary | #FFFFFF | primary 上的文字 |
+| on-surface | #000000 | surface 上的文字 |
+| on-accent | #FFFFFF | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #f0ece1
-- **surface** — #ffffff
-- **text** — #141414
-- **text-muted** — #3a3a3a
-- **primary** — #d7261e
-- **accent** — #141414
-- **cream** — #f0ece1
+字体族：'Anton', 'Oswald', sans-serif、'Alternate Gothic', 'Oswald', 'Anton', sans-serif
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Anton', 'Oswald', sans-serif
-- Body: 'Alternate Gothic', 'Oswald', 'Anton', sans-serif
-- Mono: ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- composição editorial com grade tipográfica
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：16px / 32px / 64px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Bold diagonals and dynamic asymmetry; Red, black, cream; heavy sans/slab type; Photomontage, geometric shapes as propaganda; Industrial, purposeful, revolutionary; sombras e elevação; transparência e blur
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 0px |  |
+| md | 0px |  |
+| lg | 0px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 0px, 0px, 0px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #d7261e | #FFFFFF |  | 0px | 32px |  |  |
+| button-secondary | #141414 | #FFFFFF |  | 0px | 32px |  |  |
+| card | #ffffff | #000000 |  | 0px | 48px |  |  |
+| page | #f0ece1 | #141414 |  |  | 32px |  |  |

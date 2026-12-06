@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: Notion-design-analysis
-description: Notion presents itself as the all-in-one workspace through a confident, illustration-rich brand voice — anchored by a deep navy hero band ({colors.brand-navy}) decorated with brand-colored sticky-note dots and mesh wire illustrations, a signature purple pill primary CTA ({colors.primary}), and a rich palette of pastel-tinted feature cards that echo the colorful database properties of the live product. The system uses a Notion-Sans (Inter-based) typeface across every UI surface, anchors a 4-tier pricing comparison (Free / Plus / Business / Enterprise), and presents the live workspace UI mockup directly inside the hero band. Coverage spans homepage, Enterprise, Product AI, Product Agents, Startups, and Pricing surfaces.
+description: "新粗野主义微调：浅色界面，画布 #ffffff，主色 #5645d4，正文色 #1a1a1a，标题字体 Notion Sans，卡片圆角 12px。"
 
 colors:
   primary: "#5645d4"
@@ -443,379 +443,212 @@ components:
     padding: "{spacing.xxs} 0"
 ---
 
-## Overview
+# 新粗野主义微调 · Notion-design-analysis
 
-Notion presents itself as the all-in-one workspace through a confident, illustration-rich brand voice. The homepage opens with **"Meet the night shift."** rendered centered over a deep navy hero band ({colors.brand-navy}), decorated with brand-colored sticky-note dots and mesh wire illustrations scattered around the headline. The signature **purple pill primary CTA** ({colors.primary}) "Get Notion free" sits at the visual center, paired with an outlined "Request a demo" secondary. Below the buttons, a real Notion workspace UI mockup card (the "Ramp HQ" kanban board) breaks out of the hero band with a deep diffuse drop shadow.
+**定位**：Deep navy hero band with scattered；Signature purple pill primary CTA；Real Notion workspace UI mockup card
 
-Below the hero, the page cycles through a distinctive sequence of feature sections: a dense sticky-note "Keep work moving 24/7" panel with red/blue/green/purple/teal status icons; a **bold yellow** ({colors.card-tint-yellow-bold}) "Ask your on-demand assistants" banner card flanked by orange/rose/mint pastel feature tiles showing assistant UI mockups; and a "Bring all your work together" 3-column grid with brand-colored mockups (sky-blue tutorial card, light Notion calendar, brown/rust testimonial slate). The pricing page renders 4 tiers (Free / Plus / Business / Enterprise) horizontally with one tier featured (purple-bordered) and a dense feature comparison table running below.
+## 颜色
 
-The system uses a Notion-Sans typeface (Inter-based) across every UI surface — humanist-geometric character that pairs naturally with the colorful illustrations. Buttons are `{rounded.md}` (8px) rectangles, NOT pills — distinguishing Notion's sober rectangular geometry from competitors that use pills universally. Cards use `{rounded.lg}` (12px) consistently.
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #5645d4 | unmistakable "Get Notion free" pill button |
+| primary-pressed | #4534b3 | Pressed-state variant |
+| primary-deep | #3a2a99 | Deeper variant for emphasis |
+| on-primary | #ffffff | primary 上的文字 |
+| brand-navy | #0a1530 | Hero band background |
+| brand-navy-deep | #070f24 | Deeper navy for promo banner |
+| brand-navy-mid | #1a2a52 | Mid-spectrum navy |
+| link-blue | #0075de | Inline text link blue (NOT primary CTA) |
+| link-blue-pressed | #005bab | Pressed-state link blue |
+| brand-orange | #dd5b00 | Orange accent |
+| brand-orange-deep | #793400 | Deeper orange-rust |
+| brand-pink | #ff64c8 | Pink accent |
+| brand-pink-deep | #a02e6d | Deeper pink |
+| brand-purple | #7b3ff2 | Purple accent variant |
+| brand-purple-300 | #d6b6f6 | Light purple |
+| brand-purple-800 | #391c57 | Deep purple for tag text |
+| brand-teal | #2a9d99 | Teal accent |
+| brand-green | #1aae39 | Bright green |
+| brand-yellow | #f5d75e | Soft yellow |
+| brand-brown | #523410 | Brand brown for "earthy" tints |
+| card-tint-peach | #ffe8d4 | Pale peach |
+| card-tint-rose | #fde0ec | Pale rose-pink |
+| card-tint-mint | #d9f3e1 | Pale mint-green |
+| card-tint-lavender | #e6e0f5 | Pale lavender |
+| card-tint-sky | #dcecfa | Pale sky-blue |
+| card-tint-yellow | #fef7d6 | Pale yellow |
+| card-tint-yellow-bold | #f9e79f | Bold yellow for high-emphasis feature banners ("Ask your… |
+| card-tint-cream | #f8f5e8 | Cream tint |
+| card-tint-gray | #f0eeec | Neutral surface |
+| canvas | #ffffff | Page background and primary card surface |
+| surface | #f6f5f4 | Subtle section backgrounds, search-pill rest, featured pricing… |
+| surface-soft | #fafaf9 | Quieter section divisions |
+| hairline | #e5e3df | 1px borders and primary dividers |
+| hairline-soft | #ede9e4 | Quieter dividers |
+| hairline-strong | #c8c4be | Stronger 1px border for inputs |
+| ink-deep | #000000 | Pure black for emphasis |
+| ink | #1a1a1a | Primary headlines and body text |
+| charcoal | #37352f | Body emphasis (Notion's signature warm-charcoal) |
+| slate | #5d5b54 | Secondary text |
+| steel | #787671 | Tertiary, footer links |
+| stone | #a4a097 | Muted labels |
+| muted | #bbb8b1 | Disabled, placeholders |
+| on-dark | #ffffff | White text on dark surfaces |
+| on-dark-muted | #a4a097 | Reduced-opacity white |
+| semantic-success | #1aae39 | Confirmation green |
+| semantic-warning | #dd5b00 | Mid-priority alerts (orange) |
+| semantic-error | #e03131 | Validation errors (red) |
 
-**Key Characteristics:**
-- Deep navy hero band ({colors.brand-navy}) with scattered sticky-note dots + mesh wire decorative illustrations
-- **Signature purple pill** ({colors.primary}) primary CTA — Notion's recognizable "Get Notion free" button color
-- Real Notion workspace UI mockup card embedded in the hero with deep drop shadow
-- Bold yellow feature banner ({colors.card-tint-yellow-bold}) for high-emphasis content sections
-- Pastel feature card palette (peach, rose, mint, lavender, sky, yellow) echoing the live product database properties
-- Notion-Sans (Inter-based) across every UI surface
-- 8px-rounded buttons (NOT pills), 12px-rounded cards — sober editorial geometry
-- 4-tier pricing comparison with dense feature table
-- Centered hero layout (different from the left-aligned norm of most B2B SaaS)
+## 字体
 
-## Colors
+字体族：Notion Sans
 
-> Source pages: notion.com/ (homepage), /enterprise, /product/ai, /product/agents, /startups, /pricing. Token coverage was identical across all six pages.
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| hero-display | 80px | 600 | 1.05 | -2px | Hero ("Meet the night shift") |
+| display-lg | 56px | 600 | 1.1 | -1px | Section openers |
+| heading-1 | 48px | 600 | 1.15 | -0.5px | Page-level headlines ("Try for free") |
+| heading-2 | 36px | 600 | 1.2 | -0.5px | Subsection headlines ("Keep work moving 24/7") |
+| heading-3 | 28px | 600 | 1.25 |  | Card titles |
+| heading-4 | 22px | 600 | 1.3 |  | Feature tile titles |
+| heading-5 | 18px | 600 | 1.4 |  | FAQ questions |
+| subtitle | 18px | 400 | 1.5 |  | Hero subtitle |
+| body-md | 16px | 400 | 1.55 |  | Primary body text |
+| body-md-medium | 16px | 500 | 1.55 |  | Body emphasis |
+| body-sm | 14px | 400 | 1.5 |  | Secondary body |
+| body-sm-medium | 14px | 500 | 1.5 |  | Active sidebar, button labels |
+| caption | 13px | 400 | 1.4 |  |  |
+| caption-bold | 13px | 600 | 1.4 |  | Badge labels |
+| micro | 12px | 500 | 1.4 |  |  |
+| micro-uppercase | 11px | 600 | 1.4 | 1px |  |
+| button-md | 14px | 500 | 1.3 |  | Button labels |
 
-### Brand & Primary
-- **Notion Purple** ({colors.primary}): Signature primary CTA color — the unmistakable "Get Notion free" pill button. Reserved for the dominant CTA only.
-- **Purple Pressed** ({colors.primary-pressed}): Pressed-state variant
-- **Purple Deep** ({colors.primary-deep}): Deeper variant for emphasis
-- **Brand Navy** ({colors.brand-navy}): Hero band background — deep navy
-- **Brand Navy Deep** ({colors.brand-navy-deep}): Deeper navy for promo banner
-- **Brand Navy Mid** ({colors.brand-navy-mid}): Mid-spectrum navy
-- **Link Blue** ({colors.link-blue}): Inline text link blue (NOT primary CTA)
-- **Link Blue Pressed** ({colors.link-blue-pressed}): Pressed-state link blue
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-### Brand Color Spectrum (echoes live product database properties)
-- **Brand Pink** ({colors.brand-pink}): Pink accent
-- **Brand Pink Deep** ({colors.brand-pink-deep}): Deeper pink
-- **Brand Orange** ({colors.brand-orange}): Orange accent
-- **Brand Orange Deep** ({colors.brand-orange-deep}): Deeper orange-rust
-- **Brand Purple** ({colors.brand-purple}): Purple accent variant
-- **Brand Purple 300** ({colors.brand-purple-300}): Light purple
-- **Brand Purple 800** ({colors.brand-purple-800}): Deep purple for tag text
-- **Brand Teal** ({colors.brand-teal}): Teal accent
-- **Brand Green** ({colors.brand-green}): Bright green
-- **Brand Yellow** ({colors.brand-yellow}): Soft yellow
-- **Brand Brown** ({colors.brand-brown}): Brand brown for "earthy" tints
+## 间距与布局
 
-### Card Tints (Pastel Feature Card Backgrounds)
-- **Tint Peach** ({colors.card-tint-peach}): Pale peach
-- **Tint Rose** ({colors.card-tint-rose}): Pale rose-pink
-- **Tint Mint** ({colors.card-tint-mint}): Pale mint-green
-- **Tint Lavender** ({colors.card-tint-lavender}): Pale lavender
-- **Tint Sky** ({colors.card-tint-sky}): Pale sky-blue
-- **Tint Yellow** ({colors.card-tint-yellow}): Pale yellow
-- **Tint Yellow Bold** ({colors.card-tint-yellow-bold}): Bold yellow for high-emphasis feature banners ("Ask your on-demand assistants")
-- **Tint Cream** ({colors.card-tint-cream}): Cream tint
-- **Tint Gray** ({colors.card-tint-gray}): Neutral surface
+间距阶梯：4px / 8px / 12px / 16px / 20px / 24px / 32px / 40px / 48px / 64px / 96px / 120px
 
-### Surface
-- **Canvas White** ({colors.canvas}): Page background and primary card surface
-- **Surface** ({colors.surface}): Subtle section backgrounds, search-pill rest, featured pricing tier
-- **Surface Soft** ({colors.surface-soft}): Quieter section divisions
-- **Hairline** ({colors.hairline}): 1px borders and primary dividers
-- **Hairline Soft** ({colors.hairline-soft}): Quieter dividers
-- **Hairline Strong** ({colors.hairline-strong}): Stronger 1px border for inputs
-
-### Text
-- **Ink Deep** ({colors.ink-deep}): Pure black for emphasis
-- **Ink** ({colors.ink}): Primary headlines and body text
-- **Charcoal** ({colors.charcoal}): Body emphasis (Notion's signature warm-charcoal)
-- **Slate** ({colors.slate}): Secondary text
-- **Steel** ({colors.steel}): Tertiary, footer links
-- **Stone** ({colors.stone}): Muted labels
-- **Muted** ({colors.muted}): Disabled, placeholders
-- **On Dark** ({colors.on-dark}): White text on dark surfaces
-- **On Dark Muted** ({colors.on-dark-muted}): Reduced-opacity white
-
-### Semantic
-- **Success** ({colors.semantic-success}): Confirmation green
-- **Warning** ({colors.semantic-warning}): Mid-priority alerts (orange)
-- **Error** ({colors.semantic-error}): Validation errors (red)
-
-## Typography
-
-### Font Family
-**Notion Sans** (primary): Notion's custom Inter-based variable typeface. Fallbacks: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif. Humanist-geometric character used across every UI surface.
-
-### Hierarchy
-
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
-|---|---|---|---|---|---|
-| `{typography.hero-display}` | 80px | 600 | 1.05 | -2px | Hero ("Meet the night shift") |
-| `{typography.display-lg}` | 56px | 600 | 1.10 | -1px | Section openers |
-| `{typography.heading-1}` | 48px | 600 | 1.15 | -0.5px | Page-level headlines ("Try for free") |
-| `{typography.heading-2}` | 36px | 600 | 1.20 | -0.5px | Subsection headlines ("Keep work moving 24/7") |
-| `{typography.heading-3}` | 28px | 600 | 1.25 | 0 | Card titles |
-| `{typography.heading-4}` | 22px | 600 | 1.30 | 0 | Feature tile titles |
-| `{typography.heading-5}` | 18px | 600 | 1.40 | 0 | FAQ questions |
-| `{typography.subtitle}` | 18px | 400 | 1.50 | 0 | Hero subtitle |
-| `{typography.body-md}` | 16px | 400 | 1.55 | 0 | Primary body text |
-| `{typography.body-md-medium}` | 16px | 500 | 1.55 | 0 | Body emphasis |
-| `{typography.body-sm}` | 14px | 400 | 1.50 | 0 | Secondary body |
-| `{typography.body-sm-medium}` | 14px | 500 | 1.50 | 0 | Active sidebar, button labels |
-| `{typography.caption-bold}` | 13px | 600 | 1.40 | 0 | Badge labels |
-| `{typography.button-md}` | 14px | 500 | 1.30 | 0 | Button labels |
-
-### Principles
-- Tight hero leading (1.05) on 80px display
-- Negative letter-spacing on display sizes (-2px to -0.5px)
-- Generous body leading (1.55) for documentation readability
-- 600 weight for headlines + 500 for buttons; 400 body
-
-## Layout
-
-### Spacing System
-- **Base unit**: 4px (8px primary increment)
-- **Tokens**: `{spacing.xxs}` (4px) through `{spacing.hero}` (120px)
-- **Section rhythm**: Marketing pages use `{spacing.section-lg}` (96px); pricing tightens to `{spacing.section}` (64px)
-
-### Grid & Container
+- Base unit: 4px (8px primary increment)
+- Tokens: 4px (4px) through 120px (120px)
+- Section rhythm: Marketing pages use 96px (96px); pricing tightens to 64px (64px)
 - 1280px max-width with 32px gutters
 - Pricing: 4-tier card row at desktop with dense comparison table
-- Homepage: centered hero with workspace mockup below buttons; alternating colorful feature card sections
 
-### Whitespace Philosophy
-Marketing surfaces use generous breathing room between feature card bands. Workspace mockup card on hero gets full-width treatment with deep drop shadow.
+## 圆角
 
-## Elevation & Depth
+| token | 值 | 用途 |
+| --- | --- | --- |
+| xs | 4px | Tag chips |
+| sm | 6px | Type badges |
+| md | 8px | Buttons, inputs, search-pill |
+| lg | 12px | Cards, pricing tiers, agent tiles, workspace mockup |
+| xl | 16px | Larger feature panels |
+| xxl | 20px | Featured product showcases |
+| xxxl | 24px | Larger feature cards |
+| full | 9999px | Status badges, pill tabs (NOT regular buttons) |
+
+## 阴影与层级
 
 | Level | Treatment | Use |
 |---|---|---|
-| 0 (flat) | No shadow; `{colors.hairline}` border | Default cards, table rows |
+| 0 (flat) | No shadow; `#e5e3df` border | Default cards, table rows |
 | 1 (subtle) | `rgba(15, 15, 15, 0.04) 0px 1px 2px 0px` | Hover-elevated tiles |
 | 2 (card) | `rgba(15, 15, 15, 0.08) 0px 4px 12px 0px` | Feature cards |
 | 3 (mockup) | `rgba(15, 15, 15, 0.20) 0px 24px 48px -8px` | Hero workspace mockup card |
 | 4 (modal) | `rgba(15, 15, 15, 0.16) 0px 16px 48px -8px` | Modals, dropdowns |
 
-### Decorative Depth
-- Hero workspace mockup card uses deep diffuse drop shadow (Level 3) — significant elevation against the navy band
-- Pastel feature cards carry their own visual weight via tint backgrounds
-- Sticky-note dot illustrations and mesh wires add atmospheric decoration to navy hero
+## 组件
 
-## Shapes
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #5645d4 | #ffffff | 14px | 8px | 10px 18px |  | Signature purple rectangular primary CTA, the dominant action |
+| button-primary-pressed | #4534b3 | #ffffff |  |  |  |  | 按下态 |
+| button-primary-disabled | #e5e3df | #bbb8b1 |  |  |  |  | 禁用态 |
+| button-dark | #000000 | #ffffff | 14px | 8px | 10px 18px |  | Black rectangular CTA on light backgrounds |
+| button-secondary | transparent | #1a1a1a | 14px | 8px | 10px 18px |  | Outlined rectangular for secondary actions ("Request a demo") |
+| button-on-dark | #ffffff | #1a1a1a | 14px | 8px | 10px 18px |  | White button on dark hero bands |
+| button-secondary-on-dark | transparent | #ffffff | 14px | 8px | 10px 18px |  | Outlined button on dark |
+| button-ghost | transparent | #1a1a1a | 14px | 6px | 8px 12px |  | Quieter ghost button |
+| button-link | transparent | #0075de | 14px |  | 0 |  | Inline blue text link (NOT primary purple) |
+| card-base | #ffffff |  |  | 12px | 24px |  | Standard content card |
+| card-feature | #ffffff |  |  | 12px | 32px |  | Feature card with larger padding |
+| card-feature-yellow-bold | #f9e79f | #37352f |  | 12px | 32px |  | Bold yellow feature banner for high-emphasis content ("Ask your… |
+| card-feature-peach | #ffe8d4 | #37352f |  | 12px | 32px |  |  |
+| card-feature-rose | #fde0ec | #37352f |  | 12px | 32px |  |  |
+| card-feature-mint | #d9f3e1 | #37352f |  | 12px | 32px |  |  |
+| card-feature-sky | #dcecfa | #37352f |  | 12px | 32px |  |  |
+| card-feature-lavender | #e6e0f5 | #37352f |  | 12px | 32px |  |  |
+| card-feature-yellow | #fef7d6 | #37352f |  | 12px | 32px |  |  |
+| card-feature-cream | #f8f5e8 | #37352f |  | 12px | 32px |  |  |
+| card-agent-tile | #ffffff |  |  | 12px | 24px |  | Agent assistant tile |
+| card-template | #ffffff |  |  | 12px | 20px |  | Template thumbnail card |
+| card-startup-perk | #ffffff |  |  | 12px | 24px |  | Startup-program perk grid item |
+| pricing-card | #ffffff |  |  | 12px | 32px |  | Standard pricing tier card |
+| pricing-card-featured | #f6f5f4 |  |  | 12px | 32px |  | Featured pricing tier (Plus or Business — purple-bordered) |
+| text-input | #ffffff | #1a1a1a | 16px | 8px | 12px 16px |  | Standard text field |
+| text-input-focused | #ffffff | #1a1a1a |  |  |  |  | Activated state |
+| search-pill | #f6f5f4 | #787671 | 16px | 8px | 12px 16px | 44px, border | Search bar |
+| pill-tab | transparent | #787671 | 14px | 9999px | 8px 16px |  |  |
+| pill-tab-active | #000000 | #ffffff |  | 9999px |  |  |  |
+| segmented-tab | transparent | #787671 | 14px |  | 12px 16px |  |  |
+| segmented-tab-active | transparent | #1a1a1a | 14px |  |  |  |  |
+| badge-purple | #5645d4 | #ffffff | 13px | 9999px | 4px 10px |  | Purple status badge (matches primary CTA) |
+| badge-pink | #ff64c8 | #ffffff | 13px | 9999px | 4px 10px |  | Pink accent badge |
+| badge-orange | #dd5b00 | #ffffff | 13px | 9999px | 4px 10px |  | Orange accent badge |
+| badge-tag-purple | #e6e0f5 | #391c57 | 13px | 6px | 2px 8px |  | Soft-purple feature tag chip |
+| badge-tag-orange | #ffe8d4 | #793400 | 13px | 6px | 2px 8px |  | Soft-orange feature tag |
+| badge-tag-green | #d9f3e1 | #1aae39 | 13px | 6px | 2px 8px |  | Soft-mint feature tag |
+| badge-popular | #5645d4 | #ffffff | 13px | 9999px | 4px 10px |  | "Most Popular" tier indicator |
+| promo-banner | #f6f5f4 | #1a1a1a | 14px |  | 12px 16px |  | Light surface promo strip ABOVE the top nav |
+| hero-band-dark | #0a1530 | #ffffff |  | 0 | 120px |  | Deep navy hero band with embedded workspace mockup and decorative… |
+| workspace-mockup-card | #ffffff |  |  | 12px | 0 |  | Embedded Notion workspace UI mockup on hero band ("Ramp HQ" kanban… |
+| cta-banner-light | #f6f5f4 | #1a1a1a |  | 12px | 64px |  | Light surface CTA banner |
+| comparison-table | #ffffff | #1a1a1a | 14px | 8px |  |  | Pricing feature comparison table |
+| comparison-row | #ffffff | #1a1a1a |  |  | 16px 20px |  | Individual feature row |
+| testimonial-card | #ffffff |  |  | 12px | 32px |  | Customer testimonial card |
+| logo-wall-item | transparent | #787671 | 16px |  | 20px |  | Customer logo wordmark cell |
+| faq-accordion-item | #ffffff |  |  | 8px | 24px |  | FAQ panel |
+| stat-row | #f6f5f4 | #1a1a1a |  | 12px | 48px |  | Stats strip with bar chart visualization ("More productivity |
+| footer-region | #ffffff | #37352f | 14px |  | 64px 32px |  | Multi-column light footer |
+| footer-link | transparent | #787671 | 14px |  | 4px 0 |  | Individual footer link |
 
-### Border Radius Scale
+## 必须
 
-| Token | Value | Use |
-|---|---|---|
-| `{rounded.xs}` | 4px | Tag chips |
-| `{rounded.sm}` | 6px | Type badges |
-| `{rounded.md}` | 8px | Buttons, inputs, search-pill |
-| `{rounded.lg}` | 12px | Cards, pricing tiers, agent tiles, workspace mockup |
-| `{rounded.xl}` | 16px | Larger feature panels |
-| `{rounded.xxl}` | 20px | Featured product showcases |
-| `{rounded.xxxl}` | 24px | Larger feature cards |
-| `{rounded.full}` | 9999px | Status badges, pill tabs (NOT regular buttons) |
-
-Notion's geometry is sober-editorial — `{rounded.md}` (8px) buttons distinguish it from pill-button-everywhere brands.
-
-## Components
-
-> Per the no-hover policy, hover states are NOT documented.
-
-### Buttons
-
-**`button-primary`** — Signature purple rectangular primary CTA, the dominant action.
-- Background `{colors.primary}`, text `{colors.on-primary}`, typography `{typography.button-md}`, padding `10px 18px`, rounded `{rounded.md}`.
-- Pressed state `button-primary-pressed` deepens to `{colors.primary-pressed}`.
-- Disabled state uses `{colors.hairline}` background.
-
-**`button-dark`** — Black rectangular CTA on light backgrounds.
-- Background `{colors.ink-deep}`, text `{colors.on-dark}`, typography `{typography.button-md}`, padding `10px 18px`, rounded `{rounded.md}`.
-
-**`button-secondary`** — Outlined rectangular for secondary actions ("Request a demo").
-- Background transparent, text `{colors.ink}`, border `1px solid {colors.hairline-strong}`, typography `{typography.button-md}`, padding `10px 18px`, rounded `{rounded.md}`.
-
-**`button-on-dark`** — White button on dark hero bands.
-- Background `{colors.on-dark}`, text `{colors.ink}`, typography `{typography.button-md}`, padding `10px 18px`, rounded `{rounded.md}`.
-
-**`button-secondary-on-dark`** — Outlined button on dark.
-- Background transparent, text `{colors.on-dark}`, border `1px solid {colors.on-dark-muted}`, typography `{typography.button-md}`, padding `10px 18px`, rounded `{rounded.md}`.
-
-**`button-ghost`** — Quieter ghost button.
-- Background transparent, text `{colors.ink}`, typography `{typography.button-md}`, padding `8px 12px`, rounded `{rounded.sm}`.
-
-**`button-link`** — Inline blue text link (NOT primary purple).
-- Background transparent, text `{colors.link-blue}`, typography `{typography.body-sm-medium}`, padding `0`.
-
-### Cards & Containers
-
-**`card-base`** — Standard content card.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.
-
-**`card-feature`** — Feature card with larger padding.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.
-
-**`card-feature-yellow-bold`** — Bold yellow feature banner for high-emphasis content ("Ask your on-demand assistants").
-- Background `{colors.card-tint-yellow-bold}`, text `{colors.charcoal}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`.
-
-**`card-feature-peach`** + **`card-feature-rose`** + **`card-feature-mint`** + **`card-feature-sky`** + **`card-feature-lavender`** + **`card-feature-yellow`** + **`card-feature-cream`** — Pastel-tinted feature cards.
-- Each variant uses its corresponding `card-tint-*` color as background, text `{colors.charcoal}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`.
-
-**`card-agent-tile`** — Agent assistant tile.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.
-
-**`card-template`** — Template thumbnail card.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.lg}`, border `1px solid {colors.hairline}`.
-
-**`card-startup-perk`** — Startup-program perk grid item.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.
-
-**`pricing-card`** — Standard pricing tier card.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.
-
-**`pricing-card-featured`** — Featured pricing tier (Plus or Business — purple-bordered).
-- Background `{colors.surface}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `2px solid {colors.primary}`.
-
-### Inputs & Forms
-
-**`text-input`** — Standard text field.
-- Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.hairline-strong}`, rounded `{rounded.md}`, padding `{spacing.sm} {spacing.md}`, height 44px.
-
-**`text-input-focused`** — Activated state.
-- Border switches to `2px solid {colors.primary}` (purple).
-
-**`search-pill`** — Search bar.
-- Background `{colors.surface}`, text `{colors.steel}`, typography `{typography.body-md}`, rounded `{rounded.md}`, height 44px, border `1px solid {colors.hairline}`.
-
-### Tabs
-
-**`pill-tab`** + **`pill-tab-active`** — Pill-style tab nav for top-level switching.
-- Inactive: text `{colors.steel}`, border `1px solid {colors.hairline}`, padding `{spacing.xs} {spacing.md}`, rounded `{rounded.full}`.
-- Active: background `{colors.ink-deep}`, text `{colors.on-dark}`.
-
-**`segmented-tab`** + **`segmented-tab-active`** — Underline-style tab navigation.
-- Inactive: text `{colors.steel}`, no border. Active: text `{colors.ink}`, 2px bottom border in `{colors.ink}`.
-
-### Badges & Status
-
-**`badge-purple`** — Purple status badge (matches primary CTA).
-- Background `{colors.primary}`, text `{colors.on-primary}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
-
-**`badge-pink`** — Pink accent badge.
-- Background `{colors.brand-pink}`, text `{colors.on-primary}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
-
-**`badge-orange`** — Orange accent badge.
-- Background `{colors.brand-orange}`, text `{colors.on-primary}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
-
-**`badge-tag-purple`** — Soft-purple feature tag chip.
-- Background `{colors.card-tint-lavender}`, text `{colors.brand-purple-800}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 8px`.
-
-**`badge-tag-orange`** — Soft-orange feature tag.
-- Background `{colors.card-tint-peach}`, text `{colors.brand-orange-deep}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 8px`.
-
-**`badge-tag-green`** — Soft-mint feature tag.
-- Background `{colors.card-tint-mint}`, text `{colors.brand-green}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 8px`.
-
-**`badge-popular`** — "Most Popular" tier indicator.
-- Background `{colors.primary}`, text `{colors.on-primary}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
-
-**`promo-banner`** — Light surface promo strip ABOVE the top nav.
-- Background `{colors.surface}`, text `{colors.ink}`, typography `{typography.body-sm-medium}`, padding `{spacing.sm} {spacing.md}`. ("Developers: Get a first look at our new Developer Platform on May 13.")
-
-### Tables
-
-**`comparison-table`** — Pricing feature comparison table.
-- Background `{colors.canvas}`, text `{colors.ink}`, typography `{typography.body-sm}`, rounded `{rounded.md}`, border `1px solid {colors.hairline}`.
-
-**`comparison-row`** — Individual feature row.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.md} {spacing.lg}`, bottom border `1px solid {colors.hairline-soft}`.
-
-### Documentation Components
-
-**`workspace-mockup-card`** — Embedded Notion workspace UI mockup on hero band ("Ramp HQ" kanban board).
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, border `1px solid {colors.hairline}`, deep shadow `rgba(15, 15, 15, 0.20) 0px 24px 48px -8px`. Carries actual Notion product UI mock.
-
-**`testimonial-card`** — Customer testimonial card.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.
-
-**`logo-wall-item`** — Customer logo wordmark cell.
-- Background transparent, text `{colors.steel}`, typography `{typography.body-md-medium}`, padding `{spacing.lg}`.
-
-**`faq-accordion-item`** — FAQ panel.
-- Background `{colors.canvas}`, rounded `{rounded.md}`, padding `{spacing.xl}`, bottom border `1px solid {colors.hairline}`.
-
-**`stat-row`** — Stats strip with bar chart visualization ("More productivity. Fewer tools.").
-- Background `{colors.surface}`, text `{colors.ink}`, rounded `{rounded.lg}`, padding `{spacing.section-sm}`.
-
-**`cta-banner-light`** — Light surface CTA banner.
-- Background `{colors.surface}`, text `{colors.ink}`, rounded `{rounded.lg}`, padding `{spacing.section}`.
-
-### Navigation
-
-**Top Navigation (Marketing)** — Sticky white bar.
-- Background `{colors.canvas}`, height ~64px, bottom border `1px solid {colors.hairline}`.
-- Left: Notion "N" logo + "Product / AI / Solutions / Resources / Enterprise / Pricing / Request a demo" links.
-- Right: "Get Notion free" purple button + "Log in" link.
-
-### Signature Components
-
-**`hero-band-dark`** — Deep navy hero band with embedded workspace mockup and decorative dots/wires.
-- Background `{colors.brand-navy}`, text `{colors.on-dark}`, padding `{spacing.hero}`.
-- Layout: centered headline `{typography.hero-display}`, subtitle, button row (`button-primary` purple + `button-secondary-on-dark`), `workspace-mockup-card` below.
-- Atmospheric decoration: scattered colorful sticky-note dots and mesh wire illustrations around the hero content (NOT a literal pattern fill — handled per-page via SVG/illustration).
-
-**`footer-region`** — Multi-column light footer.
-- Background `{colors.canvas}`, padding `{spacing.section} {spacing.xxl}`, top border `1px solid {colors.hairline}`.
-- 6-column link grid (Product / Download / Resources / Notion for / Company / Legal).
-
-**`footer-link`** — Individual footer link.
-- Background transparent, text `{colors.steel}`, typography `{typography.body-sm}`, padding `{spacing.xxs} 0`.
-
-## Do's and Don'ts
-
-### Do
-- Use `{colors.primary}` (purple) as the dominant CTA across all surfaces — it's the brand's recognizable signal
-- Pair deep navy hero bands ({colors.brand-navy}) with the purple button + decorative sticky-note dots
+- Use #5645d4 (purple) as the dominant CTA across all surfaces
+- Pair deep navy hero bands (#0a1530) with the purple button + decorative sticky-note dots
 - Use pastel feature card tints (peach, rose, mint, lavender, sky, yellow) generously
-- Use `{colors.card-tint-yellow-bold}` for high-emphasis "Ask the assistant"-style banner cards
-- Apply `{rounded.md}` (8px) to buttons consistently — Notion uses rectangles, not pills
-- Apply `{rounded.lg}` (12px) to all card families
+- Use #f9e79f for high-emphasis "Ask the assistant"-style banner cards
+- Apply 8px (8px) to buttons consistently
+- Apply 12px (12px) to all card families
 - Maintain Notion-Sans across every UI surface
 - Use the workspace mockup card on hero bands to show actual product UI
 
-### Don't
+## 禁止
+
 - Don't use the purple for body text or large background surfaces
 - Don't use pill-shaped buttons; Notion's geometry is rectangular-sober
-- Don't mix link-blue ({colors.link-blue}) with primary-purple ({colors.primary}) — they have distinct roles
+- Don't mix link-blue (#0075de) with primary-purple (#5645d4)
 - Don't apply heavy shadows on flat documentation cards
 - Don't replace Notion-Sans with a generic Inter
 
-## Responsive Behavior
+## 响应式
 
-### Breakpoints
-| Name | Width | Key Changes |
-|---|---|---|
+| 断点 | 宽度 | 变化 |
+| --- | --- | --- |
 | Mobile (small) | < 480px | Single column. Hero 36px. Pricing 1-up. |
 | Mobile (large) | 480 – 767px | Feature cards 2-up. Hero 48px. |
 | Tablet | 768 – 1023px | 2-column feature grids. Hero 56px. |
 | Desktop | 1024 – 1279px | 4-tier pricing card row. Hero 72px. |
 | Wide Desktop | ≥ 1280px | Full 80px hero presentation. |
 
-### Touch Targets
-- Buttons render at 40–44px effective height
-- Form inputs render at 44px height
-- Pill tabs ~32px → 44px on mobile
+- Promo banner stays full-width; truncates at < 480px
+- Top nav below 1024px collapses to hamburger
+- Hero band: workspace mockup card moves below text/buttons on mobile
+- Pricing tiers: 4-column → 2-column tablet → 1-column mobile
+- Feature cards: 3-up desktop → 2-up tablet → 1-up mobile
+- Hero typography: 80px → 56px → 48px → 36px
 
-### Collapsing Strategy
-- **Promo banner** stays full-width; truncates at < 480px
-- **Top nav** below 1024px collapses to hamburger
-- **Hero band**: workspace mockup card moves below text/buttons on mobile
-- **Pricing tiers**: 4-column → 2-column tablet → 1-column mobile
-- **Feature cards**: 3-up desktop → 2-up tablet → 1-up mobile
-- **Hero typography**: 80px → 56px → 48px → 36px
-- **Footer**: 6-column desktop → 3-column tablet → accordion mobile
+## 其他参数
 
-### Image Behavior
-- Workspace mockup card maintains aspect ratio
-- Pastel illustrations inside feature cards scale proportionally
-- Customer logo wall: wordmarks at consistent 60–80px height
-
-## Iteration Guide
-
-1. Focus on ONE component at a time
-2. Reference component names and tokens directly
-3. Run `npx @google/design.md lint DESIGN.md` after edits
-4. Add new variants as separate `components:` entries
-5. Default to `{typography.body-md}` for body
-6. Keep `{colors.primary}` (purple) as the primary CTA — distinct from `{colors.link-blue}` for inline links
-7. Use `{rounded.md}` for buttons (rectangles), `{rounded.lg}` for cards, `{rounded.full}` for pill tabs/badges only
-
-## Known Gaps
-
-- Specific dark-mode token values not surfaced beyond hero bands
-- Animation/transition timings not extracted; recommend 150–200ms ease
-- Form validation success state not explicitly captured
-- Pastel-tint mapping (which feature uses which tint) is observation-based — the actual brand library may have more entries
+- recommend 150–200ms ease

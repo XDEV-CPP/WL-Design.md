@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "BETWEEN STATIONS — a night radio"
-description: "Audio/Music style with Flexbox and Transitions."
+description: "频段之间·夜间收音机：，主色 #17120c，标题字体 system-ui，卡片圆角 16px。"
 colors:
   primary: "#17120c"
   secondary: "#0e0a07"
@@ -25,45 +25,43 @@ spacing:
   lg: 4rem
 ---
 
-## Overview
+# 频段之间·夜间收音机 · BETWEEN STATIONS — a night radio
 
-BETWEEN STATIONS — a night radio - Audio/Music style from the 2020s Contemporary era.
+## 颜色
 
-- Density: 5/10
-- Variance: 6/10
-- Motion: 4/10 — Subtle
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #17120c |  |
+| secondary | #0e0a07 |  |
+| tertiary | #5a3f26 |  |
 
-- **Style:** Audio/Music
-- **Keywords:** noise, radio, tuner
-- **Era:** 2020s Contemporary
-- **Light/Dark:** ✓ Light / ○ Dark
+## 字体
 
-## Colors
+字体族：system-ui
 
-- **#17120c**
-- **#0e0a07**
-- **#5a3f26**
-- **#4a3320**
-- **#3a2917**
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 2.5rem | 700 |  |  |  |
+| body-md | 1rem | 400 |  |  |  |
 
-## Typography
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-- **system-ui**
-- **Georgia**
-- **Courier New**
+## 间距与布局
 
-## Layout
+间距阶梯：1rem / 2rem / 4rem
 
-- **Features:** Flexbox, Transitions, Transforms, Gradients, Box Shadows, Border Radius
+## 圆角
 
-## Effects
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 4px |  |
+| md | 8px |  |
+| lg | 16px |  |
+
+## 特效
 
 - Glow
 - Neumorphism
 - Gradients
 - Hover Effects
 - Noise/Grain
-
-## Use Case
-
-Audio/Music apps, Landing pages, Experimental projects.

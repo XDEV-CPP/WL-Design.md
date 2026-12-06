@@ -109,3 +109,13 @@ mapping:
   manifest: "manifest.yaml"
   category_code: "C10"
 ---
+
+## 速读
+
+- 资产：M096 雨幕（Rain Curtain），类别 VFX_SCENE，用途 VFX_WEATHER_RAIN，风格 ADDITIVE_VFX
+- 几何：CARD_BILLBOARD_VOLUME，600 三角面，390 顶点，1 级 LOD
+- 材质：2 槽，主色 #8FB8D8，贴图 512×512
+- 尺寸：10 × 8 × 0.2 m
+- 动画：2 段（RAIN_LOOP 0-120 帧 @60fps；INTENSIFY_ONCE 121-160 帧 @60fps）
+- 导出：GLB（glTF 2.0），单位 1.0，模型 slug `rain_curtain`
+- 限制：≤750 三角面，≤512 贴图，≤2 材质槽

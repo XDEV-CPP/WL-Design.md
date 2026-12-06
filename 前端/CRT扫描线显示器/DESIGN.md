@@ -1,7 +1,7 @@
 ---
 version: "alpha"
 name: "CRT / Scanline / Retro Monitor"
-description: "CRT / Scanline / Retro Monitor visual system, translated from the Claude Artisan catalog for use in digital products. Horizontal scanlines and screen curvature; Phosphor glow and bloom"
+description: "CRT扫描线显示器：深色界面，画布 #06110a，主色 #39ff88，正文色 #7dffb0，标题字体 'Press Start 2P', 'VT323', monospace，卡片圆角 8px。"
 colors:
   primary: "#39ff88"
   background: "#06110a"
@@ -56,62 +56,53 @@ components:
     textColor: "{colors.text}"
     padding: "16px"
 ---
-## Overview
 
-CRT / Scanline / Retro Monitor visual system, translated from the Claude Artisan catalog for use in digital products. Horizontal scanlines and screen curvature; Phosphor glow and bloom
+# CRT扫描线显示器 · CRT / Scanline / Retro Monitor
 
-- **Category:** texture
-- **Era:** Evokes 1970s–90s
-- **Origin:** Emulation of cathode-ray-tube displays.
-- **Reference:** Retro game emulators; Fallout terminals; VHS/CRT web filters.
-- **Structural base:** superfície material com conteúdo em camadas
+## 颜色
 
-**Defining traits:**
-- Horizontal scanlines and screen curvature
-- Phosphor glow and bloom
-- RGB subpixel/aperture-grille texture
-- Flicker, vignette, chromatic edges
+| token | 值 | 用途 |
+| --- | --- | --- |
+| primary | #39ff88 |  |
+| background | #06110a |  |
+| surface | #0b1f13 |  |
+| text | #7dffb0 |  |
+| accent | #ff5fa2 |  |
+| on-primary | #000000 | primary 上的文字 |
+| on-surface | #FFFFFF | surface 上的文字 |
+| on-accent | #000000 | accent 上的文字 |
 
-## Colors
+## 字体
 
-- **bg** — #06110a
-- **surface** — #0b1f13
-- **surface-strong** — #123020
-- **border** — #2f6b45
-- **text** — #7dffb0
-- **text-muted** — #4fbf82
-- **primary** — #39ff88
-- **accent** — #ff5fa2
-- **phosphor-glow** — rgba(57, 255, 136, 0.45)
+字体族：'Press Start 2P', 'VT323', monospace、'VT323', 'Share Tech Mono', ui-monospace, monospace
 
-## Typography
+| token | 字号 | 字重 | 行高 | 字距 | 用途 |
+| --- | --- | --- | --- | --- | --- |
+| h1 | 4rem | 700 | 1.05 |  |  |
+| body-md | 1rem | 400 | 1.6 |  |  |
+| label-caps | 0.75rem | 600 |  | 0.06em |  |
 
-- Display: 'Press Start 2P', 'VT323', monospace
-- Body: 'VT323', 'Share Tech Mono', ui-monospace, monospace
-- Mono: 'Share Tech Mono', ui-monospace, monospace
+自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
 
-## Layout
+## 间距与布局
 
-- superfície material com conteúdo em camadas
-- Use a responsive grid and preserve content hierarchy.
+间距阶梯：8px / 16px / 32px
+
 - Collapse columns below 768px without horizontal overflow.
 
-## Elevation & Depth
+## 圆角
 
-- Horizontal scanlines and screen curvature; Phosphor glow and bloom; RGB subpixel/aperture-grille texture; Flicker, vignette, chromatic edges; sombras e elevação
+| token | 值 | 用途 |
+| --- | --- | --- |
+| sm | 2px |  |
+| md | 4px |  |
+| lg | 8px |  |
 
-## Shapes
+## 组件
 
-- Radius scale: 2px, 4px, 8px.
-
-## Components
-
-- Buttons keep visible focus and predictable hover/pressed states.
-- Cards use the surface and radius scale from the tokens.
-- Forms expose persistent labels, textual errors, and keyboard focus.
-
-## Do's and Don'ts
-
-- Do: follow the tokens and the structural composition.
-- Do: maintain WCAG AA contrast and `prefers-reduced-motion`.
-- Avoid: using the style as decoration without functional hierarchy.
+| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| button-primary | #39ff88 | #000000 |  | 4px | 16px |  |  |
+| button-secondary | #ff5fa2 | #000000 |  | 4px | 16px |  |  |
+| card | #0b1f13 | #FFFFFF |  | 8px | 24px |  |  |
+| page | #06110a | #7dffb0 |  |  | 16px |  |  |
