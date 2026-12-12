@@ -9,7 +9,27 @@ description: 本仓库的文档路由表。任务涉及 2D 网页视频、3D 资
 
 不要凭记忆作答，也不要自行发明色值、字体、时长、面数或风格编号。所有参数都必须能追回某份 `DESIGN.md` 的具体条目。
 
+## 〇、路径基准（先看这条）
+
+本文所有路径都相对**本规范库根目录**，即 `SKILL.md` 所在的那一层，例如：
+
+```
+<库根>/SKILL.md
+<库根>/前端/包豪斯/DESIGN.md
+```
+
+**不是**用户项目的根目录。用户项目里可能也有 `前端/`、`3D/`，那是业务代码，里面没有本库的 `DESIGN.md`，不要去那里找。
+
+执行命令前先把库根固定下来，后续都用绝对路径：
+
+```bash
+LIB="<SKILL.md 所在目录的绝对路径>"
+ls "$LIB/前端"
+```
+
 ## 一、先定领域，再找风格
+
+下表路径均相对库根（`$LIB`）。
 
 | 用户要的东西 | 领域 | 基础方法论（必读） | 风格库 |
 | --- | --- | --- | --- |
@@ -31,18 +51,18 @@ description: 本仓库的文档路由表。任务涉及 2D 网页视频、3D 资
 
 不要猜路径。风格目录命名不统一：3D 全用英文 slug（`stylized_low_poly_robot_character`），2D 视频、3D 视频、写作用中文名，前端中英混排，还带编号后缀（`蒸汽波（314）`）。
 
-先按目录名查：
+先按目录名查（都在 `$LIB` 下）：
 
 ```bash
-ls "前端" | grep -F "包豪斯"
-ls "3D视频" | grep -E "螺旋|科幻"
+ls "$LIB/前端" | grep -F "包豪斯"
+ls "$LIB/3D视频" | grep -E "螺旋|科幻"
 ```
 
 目录名查不到，再查文档正文——正文里有英文名、风格编号和关键词，比目录名可靠：
 
 ```bash
-grep -rl --include=DESIGN.md "Bauhaus" "前端" | head -5
-grep -rl --include=DESIGN.md "ST-104" "3D视频" | head -5
+grep -rl --include=DESIGN.md "Bauhaus" "$LIB/前端" | head -5
+grep -rl --include=DESIGN.md "ST-104" "$LIB/3D视频" | head -5
 ```
 
 全文检索要限定在单个领域目录下，跨领域检索会把其他领域里的同名风格一起命中，还得再筛一遍才敢用。用户给了风格编号（`2DV-044`、`ST-104`、`M099`）就直接按编号反查，一条就命中。
@@ -50,7 +70,7 @@ grep -rl --include=DESIGN.md "ST-104" "3D视频" | head -5
 看某个领域现在到底收录了多少套，别信文档里的旧数字：
 
 ```bash
-for d in 2D视频 3D 3D视频 前端 写作; do echo "$d $(find "$d" -mindepth 2 -name DESIGN.md | wc -l)"; done
+cd "$LIB" && for d in 2D视频 3D 3D视频 前端 写作; do echo "$d $(find "$d" -mindepth 2 -name DESIGN.md | wc -l)"; done
 ```
 
 ## 三、怎么读，不是从头读到尾
@@ -87,6 +107,7 @@ for d in 2D视频 3D 3D视频 前端 写作; do echo "$d $(find "$d" -mindepth 2
 
 - 基础文档和 `DESIGN.md` 两份都读了？
 - 领域和风格是查出来的，不是猜的？同名风格的领域核对过？
+- 读的是库根（`$LIB`）下的文件，不是用户项目里的同名目录？
 - 输出里每个色值、字体、时长、面数、材质参数都能指到 `DESIGN.md` 的具体条目？
 - 禁用清单上的项全部清掉了？
 - 没有编造规范里不存在的编号、参数或风格名？
