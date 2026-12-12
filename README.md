@@ -129,6 +129,7 @@ for d in 2D视频 3D 3D视频 前端 写作; do echo "$d $(find "$d" -mindepth 2
 ## 感谢说明
 
 使用了以下开源仓库：
+
 Awesome-Design-Md:[仓库链接](https://github.com/VoltAgent/awesome-design-md).
 
 Design-Md:[仓库链接](https://github.com/VoltAgent/awesome-design-md).
