@@ -1,6 +1,6 @@
 # WL-DESIGN.md · 视觉与写作风格规范库
 
-一套可直接执行的风格规格书：**2048 份**，覆盖 2D 网页视频、3D 资产、3D 视频、前端界面、中文写作五个领域。
+一套可直接执行的风格规格书：**2528 份**，覆盖 2D 网页视频、3D 资产、3D 视频、前端界面、中文写作、动效六个领域。
 
 每份规格书给的是数值，不是形容词——具体色值、字体与字号、动效时长与缓动曲线、面数与纹理分辨率、剪辑节奏与材质参数，外加一份禁用清单。拿到一份规格书，实现者不需要再猜设计师的口味。
 
@@ -8,16 +8,19 @@
 
 | 领域 | 风格规格书 | 数量 | 编号 | 规格书总行数 |
 | --- | --- | --- | --- | --- |
-| 2D 视频 | `2D视频/<风格名>/DESIGN.md` | 200 | `2DV-001` – `2DV-200` | 59,516 |
-| 3D 资产 | `3D/<英文slug>/DESIGN.md` | 100 | `M001` – `M100` | 13,045 |
-| 3D 视频 | `3D视频/<风格名>/DESIGN.md` | 396 | `ST-001` – `ST-200`，另有 196 份纯数字编号 | 126,796 |
-| 前端 | `前端/<风格名>/DESIGN.md` | 1302 | 无统一编号，靠 `name` 字段识别 | 256,330 |
-| 写作 | `写作/<风格名>/DESIGN.md` | 50 | 无编号 | 2,451 |
-| 合计 | | **2048** | | **458,138** |
+| 2D 视频 | `2D视频/<风格名>/DESIGN.md` | 200 | `2DV-001` – `2DV-200` | 59,316 |
+| 3D 资产 | `3D/<英文slug>/DESIGN.md` | 100 | `M001` – `M100` | 12,945 |
+| 3D 视频 | `3D视频/<风格名>/DESIGN.md` | 396 | `ST-001` – `ST-200`，另有 196 份纯数字编号 | 126,400 |
+| 前端 | `前端/<风格名>/DESIGN.md` | 1302 | 无统一编号，靠 `name` 字段识别 | 255,028 |
+| 写作 | `写作/<风格名>/DESIGN.md` | 50 | 无编号 | 2,401 |
+| 动效 | `动效/<动效英文slug>/DESIGN.md` + `example.html` | 480 | `ID: 001` – `ID: 480`（Lucian UX/UI Prompt 编号） | 43,802（不含示例） |
+| 合计 | | **2528** | | **499,892** |
 
-约 22 MB，五份基础方法论文档不计入上表。
+规格书本身约 20.4 MB；动效目录另含 480 份 `example.html` 参考实现（45,999 行），整个 `动效/` 约 7.8 MB。六份基础方法论文档不计入上表。
 
-每份规格书结构统一，便于小模型直接读取：front matter 放全部 token（色值、字号、圆角、间距、组件），正文只保留表格、规则与禁用清单。正文放不下的零散数值收在末尾「其他参数」，3D 资产规格书在 YAML 之后附一节「速读」。
+前五个领域的规格书结构统一，便于小模型直接读取：front matter 放全部 token（色值、字号、圆角、间距、组件），正文只保留表格、规则与禁用清单。正文放不下的零散数值收在末尾「其他参数」，3D 资产规格书在 YAML 之后附一节「速读」。
+
+动效规格书格式不同：每套动效目录里有一份 `DESIGN.md` 和一份 `example.html`，两份都是原始 HTML 注释头（`Element` / `ID` / `Category` / `Tags` / `Needs` 等元信息）+ `<style>` / `<div>` / `<script>` 三段式实现，内容互为对应，**两份都要读**。480 套覆盖 28 个分类（Workflow & Systems、Layout, Schedule & Design、Document & Data Editing、Analytics & Data、Sections & Content、Commerce & Pricing、Navigation、Forms & Input、Inputs & Search、Hero & Backgrounds、App Screens、Toggles & Pickers、Text Motion、Data Motion、Buttons、Sign-in & Sign-up、Scroll Motion、Cards & Content、Site Builder Tools、Menus & Tabs、Loading & Progress、Alerts & Feedback、Social Proof、Promos & Rewards、Widgets & Charts、Cursor & Hover、Empty & Error States 等）。`example.html` 依赖 `--ux-*` 主题变量与 `.ux` 基础类（`tokens.css`），接入时需映射到项目变量。
 
 ## 目录结构
 
@@ -42,27 +45,37 @@
 │   │   ├── 内容与文档站.md
 │   │   └── 游戏界面.md
 │   └── 包豪斯/DESIGN.md
-└── 写作/
-    ├── Humanizer-zh.md
-    └── 鲁迅风格/DESIGN.md
+├── 写作/
+│   ├── Humanizer-zh.md
+│   └── 鲁迅风格/DESIGN.md
+└── 动效/
+    ├── Animation_Effect_Design.MD   # 入口：动效路由 + 设计原则
+    ├── Account_menu/
+    │   ├── DESIGN.md
+    │   └── example.html             # 参考实现（须与 DESIGN.md 同读）
+    └── AI_voice_orb/
+        ├── DESIGN.md
+        └── example.html
 ```
 
 双层：每个领域一份**基础方法论文档**（思维方式、工作流程、自我批判），每个风格一份 **`DESIGN.md`**（可执行参数）。
 
 前端多一级（四级）：`SKILL.md` → `前端/Frontend-design.md` → `前端/场景/<场景>.md` → `前端/<风格名>/DESIGN.md`。原 418 行的基础文档按场景拆开，做落地页不必读游戏手感，做后台不必读营销节奏。
 
+动效是另一套入口：`SKILL.md` → `动效/Animation_Effect_Design.MD` → `动效/<动效名>/DESIGN.md` + `example.html`。目录名用英文 slug（如 `Account_menu`、`Activity_rings_that_lap`），中英文混杂时可先按目录名、再按 `ID` / `Category` / `Tags` 正文反查。
+
 ## 怎么用
 
 **人**：读 [SKILL.md](SKILL.md) 第一节的领域表，确定领域；读基础方法论拿到判断框架，再打开具体风格的 `DESIGN.md` 取参数。两者都要。
 
-**AI**：把 `SKILL.md` 当入口。它规定了领域判定、风格定位命令、五类规格书各自的读法、冲突与缺失处理，以及交付前自查。不要跳过它直接读风格文档——同名风格跨领域重复，选错领域会套错整套参数。前端按四级走：先读 `Frontend-design.md` 的规范值，再按任务读一份 `场景/` 文档，最后只取 `DESIGN.md` 里该场景用得到的字段。
+**AI**：把 `SKILL.md` 当入口。它规定了领域判定、风格定位命令、六类规格书各自的读法、冲突与缺失处理，以及交付前自查。不要跳过它直接读风格文档——同名风格跨领域重复，选错领域会套错整套参数。前端按四级走：先读 `Frontend-design.md` 的规范值，再按任务读一份 `场景/` 文档，最后只取 `DESIGN.md` 里该场景用得到的字段。动效按 `Animation_Effect_Design.MD` 走：先确认动效名、列目录定位，再同读 `DESIGN.md`（参数规格）与 `example.html`（结构与手感基准）。
 
 两条通用规则：
 
 1. **规范书优先。** `DESIGN.md` 的硬性规定高于基础方法论；方法论只兜住规格书没覆盖的决策点，比如入场的情绪张力、转场的逻辑隐喻、文案语气。写作是例外：`Humanizer-zh.md` 不依赖任何 `DESIGN.md`，纯润色任务只读它，风格仿写才加读风格卡。
 2. **缺规格就停下。** 目标风格没有 `DESIGN.md` 时先问用户，不要自创一套视觉系统。
 
-## 五类规格书格式不同
+## 六类规格书格式不同
 
 同样的文件名，内部结构完全不同，读法也不同。
 
@@ -73,10 +86,11 @@
 | 3D 视频 | 中文规格书，十四节 | ST 编号的一代汇总在 `10. 参数速查`，禁用项在 `12. 禁止事项`；纯数字编号的一代参数散在 `0. 风格速览` 与各章，禁用项在 `11. 禁忌与常见误区` |
 | 前端 | YAML design tokens + 正文表格 | front matter 的 `colors` `typography` `rounded` `spacing` `components`；正文按 token 列成表，末尾是 `必须` / `禁止` / `其他参数` |
 | 写作 | 中文规则卡 | `必须` `禁止` `要点` `注意事项` `结构统一`，无量化参数 |
+| 动效 | HTML 注释头（元信息）+ `<style>` / `<div>` / `<script>` 三段式实例 | 注释头 `Element` `ID` `Category` `Tags` `What it does` `How to use it` `Footprint` `Needs`；无独立参数表，时长、缓动、幅度散在 CSS / JS（`transition`、`animation`、`cubic-bezier`、`var(--ux-*)`、时间常数） |
 
 ## 检索
 
-目录名靠不住：3D 全用英文 slug，前端中英混排还带编号后缀（`蒸汽波（314）`），2D 视频、3D 视频、写作用中文名。按三级兜底查，命令都实测过。
+目录名靠不住：3D 和动效用英文 slug，前端中英混排还带编号后缀（`蒸汽波（314）`），2D 视频、3D 视频、写作用中文名。按三级兜底查，命令都实测过。
 
 ```bash
 # 1. 按目录名
@@ -87,12 +101,17 @@ grep -rl --include=DESIGN.md "Bauhaus" "前端" | head -5
 
 # 3. 按编号反查，一条命中
 grep -rl --include=DESIGN.md "ST-104" "3D视频" | head -5
+
+# 动效（目录名英文 slug，统一在 动效/ 下）
+ls "动效" | grep -iE "account|menu"
+grep -rl --include=DESIGN.md "Category: Menus & Tabs" "动效" | head -10
+grep -rl --include=DESIGN.md "ID: 408" "动效" | head -5
 ```
 
 检索限定在单个领域目录下，跨领域查会把其他领域的同名风格一起命中。某个领域现在收录了多少套：
 
 ```bash
-for d in 2D视频 3D 3D视频 前端 写作; do echo "$d $(find "$d" -mindepth 2 -name DESIGN.md | wc -l)"; done
+for d in 2D视频 3D 3D视频 前端 写作 动效; do echo "$d $(find "$d" -mindepth 2 -name DESIGN.md | wc -l)"; done
 ```
 
 ## 已知不一致
@@ -103,16 +122,19 @@ for d in 2D视频 3D 3D视频 前端 写作; do echo "$d $(find "$d" -mindepth 2
 - **基础文档正文自引旧文件名。** `2D-Video-Design.md` 自称 `2D-video-design.md`，`3D-Design.md` 自称 `3D-design.md`，`3D-Video-Design.md` 自称 `Skill.md`。实际路径以 `SKILL.md` 的表为准。
 - **前端 `version` 字段混用。** 832 份 `"alpha"`、470 份 `1.0`；`name` 字段现已全部补齐。
 - **同名风格跨领域并存。** `包豪斯`、`赛博朋克` 在 `2D视频/` 和 `前端/` 下各有一套，参数并不相同。`蒸汽波` 在前端还有 `蒸汽波（314）` 这样的编号后缀版本。
+- **动效规格书没有 YAML 参数表。** 它沿用 Lucian UX/UI Prompt 的原始 HTML 注释头，时长、缓动、幅度等数值只存在于 `DESIGN.md` / `example.html` 的 CSS 与 JS 里，且依赖 `--ux-*` 变量（`tokens.css`），直接拷贝前需先把变量映射到项目主题。
 
 ## 新增一套风格
 
-放在 `<领域>/<风格名>/DESIGN.md`，目录名跟随该领域现有习惯：3D 资产用英文 slug，其余用中文风格名。编号取该领域当前最大值加一（前端和写作不编号）。
+放在 `<领域>/<风格名>/DESIGN.md`，目录名跟随该领域现有习惯：3D 资产、动效用英文 slug，其余用中文风格名。编号取该领域当前最大值加一（前端、写作、动效按上游 `ID` 不另行编号）。
 
 一份规格书至少要有四样东西：编号与名称、一句话定位、量化参数、禁用清单。缺量化参数的规格书没法执行——形容词交给基础方法论，规格书只放能被检查的数字。
 
+动效目录额外要求一个 `example.html`，与 `DESIGN.md` 同目录配对；新增时按 `动效/Animation_Effect_Design.MD` 第六节的约定产出，并保持两份文件数值一致。
+
 ## 文档版本
 
-本 README 的统计基于 2026-12-05 的文件状态。目录会增长，数量以 `find` 实测为准。
+本 README 的统计基于 2026-12-19 的文件状态（含新增 `动效/` 目录 480 套）。目录会增长，数量以 `find` 实测为准。
 
 ## 效果截图
 
@@ -145,6 +167,8 @@ Open-Design:[仓库链接](https://github.com/nexu-io/open-design).
 Taste-Skill:[仓库链接](https://github.com/Leonxlnx/taste-skill).
 
 Ui-Ux-Pro-Max-Skill:[仓库链接](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill).
+
+Lucian UX/UI Prompt:[仓库链接](https://github.com/Seokwoooo/lucian-uxui-prompt).（`动效/` 目录 480 套动效规格书与示例来源于此，MIT License，作者 Seokwoooo）
 
 ## 联系方式
 
