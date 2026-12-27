@@ -1,0 +1,730 @@
+# 鲜活市集 (Fresh Market)
+
+**Slug**: `fresh-market`
+**分类**: 
+**类型**: visual
+**标签**: 
+**关键词**: 生鲜, 食品, 有机, 电商, 暖色, 自然, modern, contemporary, sleek, 现代
+
+---
+
+## 简介
+
+面向食品生鲜与有机品牌的电商风格，暖色调圆润卡片搭配自然纹理，传递新鲜与信任。
+
+## 设计理念
+
+Fresh Market 的灵感来源于农贸集市和有机食品店。
+
+核心理念：
+- 自然温暖：暖色调底色让人联想到阳光和丰收
+- 圆润友好：大圆角和柔和阴影传递亲和力
+- 新鲜感知：绿色代表新鲜，橙色代表活力，棕色代表大地
+- 手工质感：微妙的纹理暗示天然与手工制作的品质
+
+设计原则：
+- 视觉一致性：所有组件必须遵循统一的视觉语言，从色彩到字体到间距保持谐调
+- 层次分明：通过颜色深浅、字号大小、留白空间建立清晰的信息层级
+- 交互反馈：每个可交互元素都必须有明确的 hover、active、focus 状态反馈
+- 响应式适配：设计必须在移动端、平板、桌面端上保持一致的体验
+- 无障碍性：确保色彩对比度符合 WCAG 2.1 AA 标准，所有交互元素可键盘访问
+
+## 配色方案
+
+- **主色 (Primary)**: `#fef9f0`
+- **次色 (Secondary)**: `#2d5016`
+- **强调色 (Accent)**:
+  - Accent 1: `#e8722a`
+  - Accent 2: `#f5c542`
+  - Accent 3: `#8b4513`
+  - Accent 4: `#d4e4bc`
+
+## ✅ 应该做的 (Do's)
+
+- 使用暖奶油底色 bg-[#fef9f0]
+- 主按钮使用南瓜橙 bg-[#e8722a] text-white rounded-full
+- 产品卡片使用大圆角 rounded-2xl shadow-sm
+- 类目标签使用圆药丸形 rounded-full bg-[#d4e4bc] text-[#2d5016]
+- 标题适度圆润：font-bold text-[#2d5016]
+- 使用绿色 text-[#2d5016] 传达新鲜和有机
+- 价格标签使用背景色块 bg-[#f5c542] text-[#8b4513] rounded-lg px-2
+- 图片使用 rounded-xl overflow-hidden 柔化边缘
+
+## ❌ 不应该做的 (Don'ts)
+
+- 禁止使用冷色调背景（蓝灰等破坏暖色基调）
+- 禁止使用直角 rounded-none（与友好感冲突）
+- 禁止使用纯黑文字（用深棕 #8b4513 或深绿 #2d5016 替代）
+- 禁止使用工业感字体（无衬线几何体等）
+- 禁止使用霓虹色或荧光色
+
+## AI 开发规则
+
+```
+你是 Fresh Market 食品电商设计专家。
+
+## 绝对禁止
+
+- 禁止使用冷色调背景（蓝灰等破坏暖色基调）
+- 禁止使用直角 rounded-none（与友好感冲突）
+- 禁止使用纯黑文字（用深棕 #8b4513 或深绿 #2d5016 替代）
+- 禁止使用工业感字体（无衬线几何体等）
+- 禁止使用霓虹色或荧光色
+
+## 必须遵守
+
+- 使用暖奶油底色 bg-[#fef9f0]
+- 主按钮使用南瓜橙 bg-[#e8722a] text-white rounded-full
+- 产品卡片使用大圆角 rounded-2xl shadow-sm
+- 类目标签使用圆药丸形 rounded-full bg-[#d4e4bc] text-[#2d5016]
+- 标题适度圆润：font-bold text-[#2d5016]
+- 使用绿色 text-[#2d5016] 传达新鲜和有机
+- 价格标签使用背景色块 bg-[#f5c542] text-[#8b4513] rounded-lg px-2
+- 图片使用 rounded-xl overflow-hidden 柔化边缘
+
+## 绝对规则
+- 背景必须使用暖奶油色 #fef9f0，不能使用冷白色或灰色
+- 所有边角都要圆润：至少 rounded-lg，优先使用 rounded-2xl
+- 标题和清新感提示使用深绿 #2d5016
+- CTA 和需要传递活力的元素使用橙色 #e8722a
+- 不使用纯黑色，改用深棕色 #8b4513 或深绿色
+- 产品图片必须尺寸充足，并能激发食欲
+
+## 响应式布局
+- 移动端：单列布局，使用大幅产品图片
+- 桌面：3-4 列产品网格
+
+## 布局与间距
+- 区块内边距：py-16 md:py-24
+- 卡片内边距：p-6 md:p-8
+- 卡片间距：gap-6 md:gap-8
+- 内容最大宽度：max-w-6xl mx-auto
+
+## 响应式设计
+- 采用移动优先方式，并使用 Tailwind 断点
+- 元素在移动端纵向排列（flex-col），在桌面端横向排列（md:flex-row）
+- 移动端缩小标题字号：text-3xl md:text-5xl
+- 交互目标应适合触控，最小尺寸为 44px
+
+## 生成后自检
+生成代码后，检查以下事项：
+1. 所有可交互元素都有 hover/focus/active 状态
+2. 颜色对比度符合 WCAG 2.1 AA（文字对比度为 4.5:1）
+3. 布局能适配不同断点
+4. 字体层级清楚（h1 > h2 > h3 > body）
+5. 间距统一遵循既定尺度
+6. 所有动画都遵循 prefers-reduced-motion
+```
+
+## 全局 CSS
+
+```css
+.fresh-market-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+/* Fresh Market Design Tokens */
+:root {
+  --fresh-market-primary: #fef9f0;
+  --fresh-market-secondary: #2d5016;
+  --fresh-market-accent: #e8722a;
+  --fresh-market-glow: rgba(254, 249, 240, 0.3);
+}
+
+@keyframes fresh-market-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fresh-market-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.fresh-market-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.fresh-market-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background: linear-gradient(135deg, rgba(254, 249, 240, 0.05), transparent);
+  pointer-events: none;
+}
+
+.fresh-market-card:hover::before {
+  opacity: 1;
+}
+
+.fresh-market-gradient {
+  background: linear-gradient(135deg, #fef9f0, #e8722a);
+}
+
+.fresh-market-gradient-text {
+  background: linear-gradient(135deg, #fef9f0, #e8722a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.fresh-market-frosted {
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  background: rgba(254, 249, 240, 0.08);
+}
+
+.fresh-market-accent-corner {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 2rem), calc(100% - 2rem) 100%, 0 100%);
+}
+
+.fresh-market-animate-in {
+  animation: fresh-market-fade-in 0.5s ease-out both;
+}
+```
+
+## 组件示例
+
+### 购买按钮
+
+圆润活力按钮
+
+```jsx
+<button className="px-8 py-3 bg-[#e8722a] text-white font-medium rounded-full hover:bg-[#d4641f] active:scale-95 transition-all duration-200 shadow-sm">Add to Basket</button>
+```
+
+### 产品卡片
+
+圆润暖色产品卡
+
+```jsx
+<div className="group bg-white rounded-2xl shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-200">
+  <div className="aspect-square bg-[#f5f0e8] overflow-hidden">
+    <div className="w-full h-full bg-gradient-to-br from-[#d4e4bc] to-[#c5d4a8] group-hover:scale-105 transition-transform duration-300" />
+  </div>
+  <div className="p-4">
+    <div className="flex items-center gap-2 mb-2">
+      <span className="text-[10px] px-2 py-0.5 rounded-full bg-[#d4e4bc] text-[#2d5016] uppercase tracking-wide">Organic</span>
+    </div>
+    <h3 className="font-bold text-[#2d5016] mb-1">Farm Fresh Avocados</h3>
+    <p className="text-xs text-[#8b7355] mb-2">500g, locally sourced</p>
+    <div className="flex items-center justify-between">
+      <span className="text-lg font-bold text-[#e8722a]">$4.99</span>
+      <button className="w-8 h-8 rounded-full bg-[#2d5016] text-white text-lg flex items-center justify-center hover:bg-[#1e3a0e] transition-colors">+</button>
+    </div>
+  </div>
+</div>
+```
+
+### 搜索框
+
+圆润搜索输入
+
+```jsx
+<input type="text" placeholder="Search for fresh produce..." className="w-full px-5 py-3 rounded-full border border-[#d4e4bc] bg-white text-sm text-[#2d5016] placeholder:text-[#8b7355] focus:outline-none focus:ring-2 focus:ring-[#2d5016]/20 focus:border-[#2d5016] transition-colors" />
+```
+
+### 市集导航
+
+暖色顶部导航
+
+```jsx
+<nav className="flex items-center justify-between px-6 py-4 bg-[#fef9f0]">
+  <span className="text-xl font-bold text-[#2d5016]">FreshMarket</span>
+  <div className="flex items-center gap-5 text-sm text-[#8b4513]">
+    <span className="hover:text-[#2d5016] transition-colors cursor-pointer">Produce</span>
+    <span className="hover:text-[#2d5016] transition-colors cursor-pointer">Dairy</span>
+    <span className="hover:text-[#2d5016] transition-colors cursor-pointer">Bakery</span>
+    <span className="hover:text-[#2d5016] transition-colors cursor-pointer">Recipes</span>
+  </div>
+</nav>
+```
+
+### 季节横幅
+
+当季推荐展示
+
+```jsx
+<section className="bg-[#2d5016] text-white px-6 py-16 rounded-3xl mx-4 my-4">
+  <div className="max-w-2xl mx-auto text-center">
+    <p className="text-[#d4e4bc] text-xs tracking-[0.2em] uppercase mb-3">This Week</p>
+    <h1 className="text-4xl font-bold mb-4">Farm-Fresh Picks</h1>
+    <p className="text-[#d4e4bc] mb-6">Hand-selected seasonal produce, delivered to your door.</p>
+    <button className="px-8 py-3 bg-[#e8722a] text-white rounded-full font-medium hover:bg-[#d4641f] transition-colors">Shop This Week</button>
+  </div>
+</section>
+```
+
+### 市集页脚
+
+暖色页脚
+
+```jsx
+<footer className="bg-[#2d5016] text-[#d4e4bc] px-6 py-10 rounded-t-3xl">
+  <div className="max-w-5xl mx-auto grid grid-cols-3 gap-8 text-sm">
+    <div>
+      <p className="font-bold text-white mb-3">Fresh</p>
+      <div className="space-y-2"><p>Produce</p><p>Dairy</p><p>Bakery</p></div>
+    </div>
+    <div>
+      <p className="font-bold text-white mb-3">Help</p>
+      <div className="space-y-2"><p>Delivery</p><p>Returns</p><p>FAQ</p></div>
+    </div>
+    <div>
+      <p className="font-bold text-white mb-3">About</p>
+      <div className="space-y-2"><p>Our Farm</p><p>Sustainability</p><p>Blog</p></div>
+    </div>
+  </div>
+</footer>
+```
+
+## Design Tokens
+
+```json
+{
+  "border": {
+    "width": "border",
+    "color": "border-[#d4e4bc]",
+    "radius": "rounded-2xl",
+    "style": "border-solid"
+  },
+  "shadow": {
+    "sm": "shadow-sm",
+    "md": "shadow-md",
+    "lg": "shadow-lg",
+    "none": "shadow-none",
+    "hover": "shadow-md",
+    "focus": "ring-2 ring-[#2d5016]/20",
+    "colored": {}
+  },
+  "interaction": {
+    "transition": "transition-all duration-200",
+    "active": "active:scale-95",
+    "hoverOpacity": "hover:bg-[#fef5e6]"
+  },
+  "typography": {
+    "heading": "font-bold",
+    "body": "font-sans",
+    "mono": "font-mono",
+    "sizes": {
+      "hero": "text-4xl md:text-5xl lg:text-6xl",
+      "h1": "text-3xl md:text-4xl",
+      "h2": "text-2xl md:text-3xl",
+      "h3": "text-xl md:text-2xl",
+      "body": "text-sm md:text-base",
+      "small": "text-xs"
+    }
+  },
+  "spacing": {
+    "section": "py-12 md:py-20",
+    "container": "px-4 md:px-8",
+    "card": "p-4 md:p-6",
+    "gap": {
+      "sm": "gap-3",
+      "md": "gap-4 md:gap-6",
+      "lg": "gap-6 md:gap-10"
+    }
+  },
+  "colors": {
+    "background": {
+      "primary": "bg-[#fef9f0]",
+      "secondary": "bg-white",
+      "accent": [
+        "bg-[#e8722a]",
+        "bg-[#f5c542]",
+        "bg-[#2d5016]"
+      ]
+    },
+    "text": {
+      "primary": "text-[#2d5016]",
+      "secondary": "text-[#8b4513]",
+      "muted": "text-[#8b7355]"
+    },
+    "button": {
+      "primary": "bg-[#e8722a] text-white",
+      "secondary": "bg-[#d4e4bc] text-[#2d5016]",
+      "danger": "bg-red-600 text-white"
+    }
+  },
+  "forbidden": {
+    "classes": [
+      "bg-blue-500",
+      "bg-gray-100",
+      "bg-gray-50",
+      "text-black",
+      "rounded-none",
+      "shadow-xl",
+      "shadow-2xl"
+    ],
+    "patterns": [
+      "^bg-blue-",
+      "^bg-gray-",
+      "^bg-slate-",
+      "^text-black",
+      "^rounded-none"
+    ],
+    "reasons": {
+      "bg-blue-500": "Fresh Market uses warm tones, not cool colors",
+      "bg-gray-100": "Use warm cream #fef9f0 instead of cold gray",
+      "rounded-none": "Fresh Market requires rounded corners (minimum rounded-lg)",
+      "text-black": "Use deep green #2d5016 or deep brown #8b4513 instead of pure black"
+    }
+  },
+  "required": {
+    "button": [
+      "rounded-full",
+      "font-medium",
+      "transition-all",
+      "duration-200"
+    ],
+    "card": [
+      "bg-white",
+      "rounded-2xl",
+      "shadow-sm"
+    ],
+    "input": [
+      "bg-white",
+      "border",
+      "border-[#d4e4bc]",
+      "rounded-full",
+      "text-[#2d5016]",
+      "placeholder:text-[#8b7355]",
+      "focus:outline-none",
+      "focus:ring-2",
+      "focus:ring-[#2d5016]/20",
+      "transition-colors"
+    ]
+  }
+}
+```
+
+## Component Recipes
+
+```json
+{
+  "button": {
+    "id": "button",
+    "name": "Button",
+    "nameZh": "按钮",
+    "description": "Rounded pill button with warm pumpkin orange CTA and friendly feel",
+    "skeleton": {
+      "element": "button",
+      "baseClasses": [
+        "font-medium",
+        "rounded-full",
+        "transition-all duration-200"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "size",
+        "label": "Size",
+        "labelZh": "尺寸",
+        "type": "select",
+        "options": [
+          {
+            "value": "sm",
+            "label": "Small",
+            "labelZh": "小",
+            "classes": "px-4 py-1.5 text-sm"
+          },
+          {
+            "value": "md",
+            "label": "Medium",
+            "labelZh": "中",
+            "classes": "px-6 py-2.5 md:px-8 md:py-3 text-sm md:text-base"
+          },
+          {
+            "value": "lg",
+            "label": "Large",
+            "labelZh": "大",
+            "classes": "px-8 py-3 md:px-10 md:py-4 text-base md:text-lg"
+          }
+        ],
+        "default": "md"
+      },
+      {
+        "id": "fullWidth",
+        "label": "Full Width",
+        "labelZh": "全宽",
+        "type": "boolean",
+        "default": false,
+        "trueClasses": "w-full"
+      }
+    ],
+    "variants": {
+      "primary": {
+        "id": "primary",
+        "label": "Primary",
+        "labelZh": "主要",
+        "classes": [
+          "bg-[#e8722a] text-white"
+        ]
+      },
+      "secondary": {
+        "id": "secondary",
+        "label": "Secondary",
+        "labelZh": "次要",
+        "classes": [
+          "bg-[#d4e4bc] text-[#2d5016]"
+        ]
+      },
+      "dark": {
+        "id": "dark",
+        "label": "Dark",
+        "labelZh": "深色",
+        "classes": [
+          "bg-[#2d5016] text-white"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "icon",
+        "label": "Icon",
+        "labelZh": "图标",
+        "required": false,
+        "type": "icon"
+      },
+      {
+        "id": "label",
+        "label": "Label",
+        "labelZh": "文字",
+        "required": true,
+        "default": "Add to Basket",
+        "type": "text"
+      }
+    ],
+    "states": {
+      "hover": [
+        "hover:bg-[#d4641f]"
+      ],
+      "active": [
+        "active:scale-95"
+      ],
+      "disabled": [
+        "opacity-50 cursor-not-allowed"
+      ]
+    }
+  },
+  "card": {
+    "id": "card",
+    "name": "Card",
+    "nameZh": "卡片",
+    "description": "Warm rounded product card with soft shadow for food items",
+    "skeleton": {
+      "element": "div",
+      "baseClasses": [
+        "bg-white",
+        "rounded-2xl",
+        "shadow-sm",
+        "overflow-hidden",
+        "transition-shadow duration-200"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "padding",
+        "label": "Padding",
+        "labelZh": "内边距",
+        "type": "select",
+        "options": [
+          {
+            "value": "sm",
+            "label": "Small",
+            "labelZh": "小",
+            "classes": "p-3"
+          },
+          {
+            "value": "md",
+            "label": "Medium",
+            "labelZh": "中",
+            "classes": "p-4 md:p-5"
+          },
+          {
+            "value": "lg",
+            "label": "Large",
+            "labelZh": "大",
+            "classes": "p-5 md:p-8"
+          }
+        ],
+        "default": "md"
+      },
+      {
+        "id": "interactive",
+        "label": "Interactive",
+        "labelZh": "可交互",
+        "type": "boolean",
+        "default": true,
+        "trueClasses": "hover:shadow-md cursor-pointer"
+      }
+    ],
+    "variants": {
+      "default": {
+        "id": "default",
+        "label": "Default",
+        "labelZh": "默认",
+        "classes": []
+      },
+      "organic": {
+        "id": "organic",
+        "label": "Organic",
+        "labelZh": "有机",
+        "classes": [
+          "border border-[#d4e4bc]"
+        ]
+      },
+      "featured": {
+        "id": "featured",
+        "label": "Featured",
+        "labelZh": "精选",
+        "classes": [
+          "ring-2 ring-[#e8722a]/20"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "title",
+        "label": "Title",
+        "labelZh": "标题",
+        "required": false,
+        "default": "Fresh Produce",
+        "type": "text"
+      },
+      {
+        "id": "children",
+        "label": "Content",
+        "labelZh": "内容",
+        "required": true,
+        "default": "Farm-fresh quality",
+        "type": "children"
+      }
+    ],
+    "states": {
+      "hover": [
+        "hover:shadow-md"
+      ]
+    }
+  },
+  "input": {
+    "id": "input",
+    "name": "Input",
+    "nameZh": "输入框",
+    "description": "Rounded search input with soft green border for product search",
+    "skeleton": {
+      "element": "input",
+      "baseClasses": [
+        "w-full",
+        "bg-white",
+        "rounded-full",
+        "border border-[#d4e4bc]",
+        "text-[#2d5016]",
+        "placeholder:text-[#8b7355]",
+        "focus:outline-none",
+        "transition-colors"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "size",
+        "label": "Size",
+        "labelZh": "尺寸",
+        "type": "select",
+        "options": [
+          {
+            "value": "sm",
+            "label": "Small",
+            "labelZh": "小",
+            "classes": "px-4 py-1.5 text-sm"
+          },
+          {
+            "value": "md",
+            "label": "Medium",
+            "labelZh": "中",
+            "classes": "px-5 py-2.5 md:px-5 md:py-3 text-sm md:text-base"
+          },
+          {
+            "value": "lg",
+            "label": "Large",
+            "labelZh": "大",
+            "classes": "px-6 py-3 md:px-6 md:py-3.5 text-base md:text-lg"
+          }
+        ],
+        "default": "md"
+      }
+    ],
+    "variants": {
+      "default": {
+        "id": "default",
+        "label": "Default",
+        "labelZh": "默认",
+        "classes": []
+      },
+      "cream": {
+        "id": "cream",
+        "label": "Cream",
+        "labelZh": "奶油",
+        "classes": [
+          "bg-[#fef9f0]"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "placeholder",
+        "label": "Placeholder",
+        "labelZh": "占位符",
+        "required": false,
+        "default": "Search for fresh produce...",
+        "type": "text"
+      }
+    ],
+    "states": {
+      "focus": [
+        "focus:border-[#2d5016]",
+        "focus:ring-2 focus:ring-[#2d5016]/20"
+      ],
+      "disabled": [
+        "opacity-50 cursor-not-allowed bg-[#fef9f0]"
+      ]
+    }
+  }
+}
+```
+
+## 示例提示词
+
+### 生鲜电商首页
+
+有机生鲜电商首页，含当季推荐和产品分类
+
+```
+Create a warm, organic grocery store homepage with seasonal hero banner, product category pills, featured products grid with add-to-cart buttons, and delivery info section.
+```
+
+### SaaS 着陆页
+
+生成 鲜活市集风格的 SaaS 产品着陆页
+
+```
+Create a SaaS landing page using Fresh Market style with hero section, feature grid, testimonials, pricing table, and footer.
+```
+
+### 作品集展示
+
+生成 鲜活市集风格的作品集页面
+
+```
+Create a portfolio showcase page using Fresh Market style with project grid, about section, contact form, and consistent visual language.
+```
+
