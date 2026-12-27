@@ -40,6 +40,8 @@
 ├── 前端/
 │   ├── Frontend-design.md      # 入口：协议 + 唯一规范值 + 场景路由
 │   ├── 设计观念.md              # 工艺底线、拒绝清单、评审与收尾（按需读）
+│   ├── 工艺规范.md              # 系统 token、组件、表单、门控清单（按需读）
+│   ├── 评审与概念.md            # 概念法、美术方向、评分与盲评（按需读）
 │   ├── 场景/
 │   │   ├── 营销落地页.md
 │   │   ├── 应用界面.md
@@ -51,6 +53,7 @@
 │   └── 鲁迅风格/DESIGN.md
 └── 动效/
     ├── Animation_Effect_Design.MD   # 入口：动效路由 + 设计原则
+    ├── 动效原则.md                   # 该不该动、工具、曲线、时长、编排、手势（按需读）
     ├── Account_menu/
     │   ├── DESIGN.md
     │   └── example.html             # 参考实现（须与 DESIGN.md 同读）
@@ -61,9 +64,9 @@
 
 双层：每个领域一份**基础方法论文档**（思维方式、工作流程、自我批判），每个风格一份 **`DESIGN.md`**（可执行参数）。
 
-前端多一级（四级）：`SKILL.md` → `前端/Frontend-design.md` → `前端/场景/<场景>.md` → `前端/<风格名>/DESIGN.md`。原 418 行的基础文档按场景拆开，做落地页不必读游戏手感，做后台不必读营销节奏。跨场景的工艺标准（四种访客模式、工艺底线、拒绝清单、九个调整方向、评审与收尾）另放 `前端/设计观念.md`，做新页面、改稿、评审或收尾时按需读对应节。
+前端多一级（四级）：`SKILL.md` → `前端/Frontend-design.md` → `前端/场景/<场景>.md` → `前端/<风格名>/DESIGN.md`。原 418 行的基础文档按场景拆开，做落地页不必读游戏手感，做后台不必读营销节奏。跨场景的工艺标准另放三份按需读的文档：`设计观念.md`（四种访客模式、工艺底线、拒绝清单、九个调整方向、评审与收尾）、`工艺规范.md`（节奏 token、排印、颜色、组件、表单、无障碍、门控清单）、`评审与概念.md`（概念法与美术方向、Awwwards 式评分与 `/jury` 盲评）。
 
-动效是另一套入口：`SKILL.md` → `动效/Animation_Effect_Design.MD` → `动效/<动效名>/DESIGN.md` + `example.html`。目录名用英文 slug（如 `Account_menu`、`Activity_rings_that_lap`），中英文混杂时可先按目录名、再按 `ID` / `Category` / `Tags` 正文反查。
+动效是另一套入口：`SKILL.md` → `动效/Animation_Effect_Design.MD` → `动效/<动效名>/DESIGN.md` + `example.html`。目录名用英文 slug（如 `Account_menu`、`Activity_rings_that_lap`），中英文混杂时可先按目录名、再按 `ID` / `Category` / `Tags` 正文反查。`DESIGN.md` 与 `example.html` 都没覆盖的决策（该不该动、工具、曲线、时长、退场、编排、手势）按需读 `动效/动效原则.md`。
 
 ## 怎么用
 
@@ -135,7 +138,7 @@ for d in 2D视频 3D 3D视频 前端 写作 动效; do echo "$d $(find "$d" -min
 
 ## 文档版本
 
-本 README 的统计基于 2026-12-19 的文件状态（含新增 `动效/` 目录 480 套）。目录会增长，数量以 `find` 实测为准。
+本 README 的统计基于 2026-12-19 的文件状态（含新增 `动效/` 目录 480 套）。2026-12 增补三份按需读文档：`前端/工艺规范.md`、`前端/评审与概念.md`、`动效/动效原则.md`，不计入上表规格书数量。目录会增长，数量以 `find` 实测为准。
 
 ## 效果截图
 
@@ -165,8 +168,6 @@ Frontend-Design:[仓库链接](https://github.com/anthropics/claude-plugins-offi
 
 Open-Design:[仓库链接](https://github.com/nexu-io/open-design).
 
-Taste-Skill:[仓库链接](https://github.com/Leonxlnx/taste-skill).
-
 Ui-Ux-Pro-Max-Skill:[仓库链接](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill).
 
 Lucian UX/UI Prompt:[仓库链接](https://github.com/Seokwoooo/lucian-uxui-prompt).（`动效/` 目录 480 套动效规格书与示例来源于此，MIT License，作者 Seokwoooo）
@@ -174,6 +175,12 @@ Lucian UX/UI Prompt:[仓库链接](https://github.com/Seokwoooo/lucian-uxui-prom
 Chris-Skills:[仓库链接](https://github.com/tinydesign-wq/chris-skills).（SKILL.md 四条通用设计理念的来源：统一间距、视觉降噪、图标与图表、字体与文案）
 
 Impeccable:[仓库链接](https://github.com/pbakaus/impeccable).（`前端/设计观念.md` 的来源：四种访客模式、工艺底线、拒绝清单、九个调整方向、评审标准与收尾加固流程；Apache-2.0，作者 pbakaus）
+
+Taste-Skill（内容提炼）:[仓库链接](https://github.com/Leonxlnx/taste-skill).（`前端/工艺规范.md` 的来源：节奏 token、排印与颜色、按钮/导航/页脚/卡片/表单、无障碍与 `<head>`、页面级动效、文案禁令、门控清单）
+
+juliobsz/skills:[仓库链接](https://github.com/juliobsz/skills).（`前端/评审与概念.md` 的来源：概念法与美术方向、画板/字体/布局家族、Awwwards 式评分权重与 `/jury` 盲评流程；MIT，作者 Julio）
+
+emilkowalski/skills:[仓库链接](https://github.com/emilkowalski/skills).（`动效/动效原则.md` 的来源：该不该动的频率门控、工具选择、属性、缓动与时长 token、退场与中断、编排、手势、Apple 式流体设计、Never Ship 清单与审查规则；MIT，作者 Emil Kowalski）
 
 ## 联系方式
 

@@ -44,13 +44,13 @@ ls "$LIB/前端"
 
 `2D 视频` 与 `动效` 的边界：网页里的 2D 动态视频、动效排版、Canvas/SVG 动画走 `2D视频/`；界面里的微交互、组件状态变化、按钮/菜单/卡片/图表/滚动/文字动效走 `动效/`。拿不准时把需求里的关键词与两边目录各查一次，再定。
 
-前端比其他领域多一级：`前端/Frontend-design.md`（协议与唯一规范值）先按任务指向 `前端/场景/` 下四份之一（营销落地页 / 应用界面 / 内容与文档站 / 游戏界面），再进 `前端/<风格名>/DESIGN.md` 取参数。只读当前场景那一份，不要把四份都加载。跨场景的工艺底线、拒绝清单、评审与收尾规则在 `前端/设计观念.md`，做新页面、改稿、评审或收尾时按需读对应节。
+前端比其他领域多一级：`前端/Frontend-design.md`（协议与唯一规范值）先按任务指向 `前端/场景/` 下四份之一（营销落地页 / 应用界面 / 内容与文档站 / 游戏界面），再进 `前端/<风格名>/DESIGN.md` 取参数。只读当前场景那一份，不要把四份都加载。跨场景的工艺文档按需读三份：`前端/设计观念.md`（底线、拒绝清单、评审与收尾）、`前端/工艺规范.md`（系统 token 与组件工艺）、`前端/评审与概念.md`（概念法、美术方向、评分与盲评）。
 
 基础文档正文里有旧文件名（`Skill.md`、`2D-video-design.md`、`3D-design.md`），实际路径以上表为准。
 
 写作是个例外：`Humanizer-zh.md` 不依赖任何 `DESIGN.md`。纯润色任务只读它；要做风格仿写，再加读对应 `写作/<风格名>/DESIGN.md`。
 
-动效也是四级：`动效/Animation_Effect_Design.MD`（路径基准 + 选型协议 + 动效设计原则）→ `动效/<动效英文slug>/DESIGN.md`（参数与禁用）→ `动效/<动效英文slug>/example.html`（结构与手感）。后两份**缺一不可**，不只读一份。动效目录名是英文 slug（如 `Account_menu`、`Activity_rings_that_lap`），先列目录，再按 `ID` / `Category` / `Tags` 反查，不要猜。`example.html` 依赖 `--ux-*` 主题变量与 `.ux` 基础类，落地前先映射到项目变量。找不到对应目录时按 `Animation_Effect_Design.MD` 第二节**暂停并询问用户**，不要自造参数。动效参数必须能追回某个动效目录的 `DESIGN.md` 数值或 `example.html` 实现。
+动效也是四级：`动效/Animation_Effect_Design.MD`（路径基准 + 选型协议 + 动效设计原则）→ `动效/<动效英文slug>/DESIGN.md`（参数与禁用）→ `动效/<动效英文slug>/example.html`（结构与手感）。后两份**缺一不可**，不只读一份。`DESIGN.md` 与 `example.html` 都没覆盖的决策（该不该动、用哪个工具、曲线、时长、退场、编排、手势）按需读 `动效/动效原则.md`。动效目录名是英文 slug（如 `Account_menu`、`Activity_rings_that_lap`），先列目录，再按 `ID` / `Category` / `Tags` 反查，不要猜。`example.html` 依赖 `--ux-*` 主题变量与 `.ux` 基础类，落地前先映射到项目变量。找不到对应目录时按 `Animation_Effect_Design.MD` 第二节**暂停并询问用户**，不要自造参数。动效参数必须能追回某个动效目录的 `DESIGN.md` 数值或 `example.html` 实现。
 
 ## 二、定位风格文档
 
@@ -124,7 +124,8 @@ cd "$LIB" && for d in 2D视频 3D 3D视频 前端 写作 动效; do echo "$d $(f
 - 禁用清单上的项全部清掉了？
 - 没有编造规范里不存在的编号、参数或风格名？
 - 四条通用理念（栅格间距 / 视觉降噪 / 无 emoji / 真实文案）落实了？
-- 前端任务改稿、评审或收尾时，按需读了 `前端/设计观念.md` 对应节？
+- 前端任务改稿、评审或收尾时，按需读了 `前端/设计观念.md` 对应节？落地完整页面时读了 `前端/工艺规范.md`？做概念/评分时读了 `前端/评审与概念.md`？
+- 动效是否过了「该不该动」门控：键盘触发或 100+ 次/天的动作没加动画？没有 `transition: all`、`scale(0)`、`ease-in`、无门控的 `:hover` 位移？`prefers-reduced-motion` 随动效一起写了？
 
 ## 七、通用设计理念（所有领域适用）
 
@@ -133,7 +134,8 @@ cd "$LIB" && for d in 2D视频 3D 3D视频 前端 写作 动效; do echo "$d $(f
 3. **优化图标和图表**：不用 emoji，改用极简的单色线性图标和图形；图表细化呈现方式（坐标、标注、对比关系）。
 4. **优化字体和文案**：去掉 AI 生成的废话文案，换成真实业务文案与数据对比；字体指定干净的无衬线英文字体，数字用等宽字体。
 5. **工艺底线**：对比度、间距节奏、字体行宽、状态完整、动效克制、文案说人话；拒绝等大卡片网格、渐变文字、装饰玻璃、单边竖条、emoji 当图标等默认套路（完整清单与评审标准见 `前端/设计观念.md`）。
+6. **动效节制**：高频或键盘触发的动作不动画；动效必须能说出目的（反馈 / 空间一致 / 状态可读 / 防突兀 / 解释 / 惊喜）；只动 `transform` 与 `opacity`；UI 时长 <300ms，不用 `ease-in`、`scale(0)`、`transition: all`；`prefers-reduced-motion` 与 `hover` 门控随动效一起写（细则见 `动效/动效原则.md`）。
 
 ---
 
-致谢：四条通用设计理念来自 [tinydesign-wq/chris-skills](https://github.com/tinydesign-wq/chris-skills)；前端工艺标准（访客模式、工艺底线、拒绝清单、评审与收尾）提炼自 [pbakaus/impeccable](https://github.com/pbakaus/impeccable)（Apache-2.0）。
+致谢：四条通用设计理念来自 [tinydesign-wq/chris-skills](https://github.com/tinydesign-wq/chris-skills)；前端工艺标准（访客模式、工艺底线、拒绝清单、评审与收尾）提炼自 [pbakaus/impeccable](https://github.com/pbakaus/impeccable)（Apache-2.0）；系统级工艺规范（节奏 token、组件、表单、门控）提炼自 [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)；概念法、美术方向与 Awwwards 式评分/盲评提炼自 [juliobsz/skills](https://github.com/juliobsz/skills)（MIT，作者 Julio）；动效决策链、曲线时长、编排与手势规则提炼自 [emilkowalski/skills](https://github.com/emilkowalski/skills)（MIT，作者 Emil Kowalski）。
