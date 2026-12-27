@@ -1,332 +1,671 @@
----
-version: 1.0
-name: 北欧极简-design-analysis
-description: "北欧极简：浅色界面，画布 #F0F0F0，主色 #1A1A1A，正文色 #1A1A1A，标题字体 Inter, Helvetica Neue, Noto Sans SC, PingFang SC, sans-serif，卡片圆角 16px。"
+# 北欧极简风 (Scandinavian Minimalism)
 
-colors:
-  primary: "#1A1A1A"
-  secondary: "#6B6B6B"
-  on-primary: "#FFFFFF"
-  canvas: "#F0F0F0"
-  surface: "#FFFFFF"
-  hairline: "#8A8A8A"
-  ink: "#1A1A1A"
-  muted: "#505050"
-  faint: "#6D6D6D"
-  black: "#0A0A0A"
+**Slug**: `scandinavian`
+**分类**: 
+**类型**: visual
+**标签**: 
+**关键词**: 北欧, 斯堪的纳维亚, Hygge, 木质, 自然, 温暖, 留白, 舒适, minimal, clean
 
-typography:
-  display:
-    fontFamily: "Inter, Helvetica Neue, Noto Sans SC, PingFang SC, sans-serif"
-    fontSize: 64px
-    fontWeight: 600
-    lineHeight: 1.05
-    letterSpacing: -0.03em
-  heading:
-    fontFamily: "Inter, Helvetica Neue, Noto Sans SC, PingFang SC, sans-serif"
-    fontSize: 40px
-    fontWeight: 700
-    lineHeight: 1.12
-    letterSpacing: -0.03em
-  title:
-    fontFamily: "Inter, Helvetica Neue, Noto Sans SC, PingFang SC, sans-serif"
-    fontSize: 26px
-    fontWeight: 700
-    lineHeight: 1.22
-    letterSpacing: 0.01em
-  body:
-    fontFamily: "Inter, Helvetica Neue, Noto Sans SC, PingFang SC, sans-serif"
-    fontSize: 16px
-    fontWeight: 400
-    lineHeight: 1.65
-    letterSpacing: 0.01em
-  ui:
-    fontFamily: "Inter, Helvetica Neue, Noto Sans SC, PingFang SC, sans-serif"
-    fontSize: 14px
-    fontWeight: 600
-    lineHeight: 1.2
-    letterSpacing: 0.08em
-  caption:
-    fontFamily: "Inter, Helvetica Neue, Noto Sans SC, PingFang SC, sans-serif"
-    fontSize: 12px
-    fontWeight: 400
-    lineHeight: 1.45
-    letterSpacing: 0.04em
-
-rounded:
-  xs: 4px
-  sm: 8px
-  md: 12px
-  lg: 16px
-  xl: 24px
-  card: 18px
-  full: 9999px
-
-spacing:
-  xxs: 8px
-  xs: 12px
-  sm: 20px
-  md: 28px
-  lg: 40px
-  xl: 56px
-  xxl: 80px
-  xxxl: 112px
-
-components:
-  button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.ui}"
-    rounded: "{rounded.full}"
-    padding: "20px 40px"
-    minHeight: 48px
-    minWidth: 48px
-  button-secondary:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.ui}"
-    rounded: "{rounded.full}"
-    padding: "20px 40px"
-    minHeight: 48px
-    minWidth: 48px
-  button-ghost:
-    backgroundColor: transparent
-    textColor: "{colors.ink}"
-    typography: "{typography.ui}"
-    rounded: "{rounded.full}"
-    padding: "20px 40px"
-    minHeight: 48px
-    minWidth: 48px
-  icon-button:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.full}"
-    size: 48px
-    minHeight: 48px
-    minWidth: 48px
-  nav-bar:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    typography: "{typography.ui}"
-    height: 64px
-    padding: "0 56px"
-  nav-link:
-    backgroundColor: transparent
-    textColor: "{colors.muted}"
-    typography: "{typography.ui}"
-    padding: "12px 20px"
-    minHeight: 48px
-    minWidth: 48px
-  section-header:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.heading}"
-    padding: "28px 0"
-    minHeight: 48px
-  accent-strip:
-    backgroundColor: "{colors.secondary}"
-    height: 4px
-    rounded: "{rounded.full}"
-  input-field:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    placeholderColor: "{colors.faint}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.body}"
-    rounded: "{rounded.md}"
-    padding: "20px 28px"
-    minHeight: 48px
-  badge:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.full}"
-    padding: "8px 12px"
-  tag:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.muted}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.sm}"
-    padding: "8px 12px"
-  card-base:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.body}"
-    rounded: "{rounded.card}"
-    padding: 40px
-  card-feature:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.title}"
-    rounded: "{rounded.card}"
-    padding: 56px
-  hero-panel:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    typography: "{typography.display}"
-    rounded: "{rounded.lg}"
-    padding: "112px 80px"
-  footer:
-    backgroundColor: "{colors.black}"
-    textColor: "{colors.canvas}"
-    typography: "{typography.caption}"
-    padding: "112px 56px"
-  divider:
-    backgroundColor: "{colors.hairline}"
-    height: 1px
-  # ─── Examples (illustrative) — kit-mirror surfaces ───
-  ex-hero-stage:
-    description: "首屏分栏：标题与主视觉并置。"
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.lg}"
-    padding: 80px
-  ex-gallery-card:
-    description: "画廊卡：图像、标题与元数据。"
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.card}"
-    padding: 40px
-  ex-editorial-spread:
-    description: "编辑长文块：窄栏正文与注释。"
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.md}"
-    padding: 56px
-  ex-control-strip:
-    description: "悬浮控制条：少量操作与主按钮。"
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.full}"
-    padding: "28px 40px"
 ---
 
-# 北欧极简 · 北欧极简-design-analysis
+## 简介
 
-**定位**：大面积留白；单一强调色或无色；细线与精确对齐
+源自北欧的温暖极简设计，强调自然材质、舒适留白、木质色调和Hygge生活美学，营造宁静温馨的视觉体验。
 
-## 颜色
+## 设计理念
 
-| token | 值 | 用途 |
-| --- | --- | --- |
-| primary | #1A1A1A | #1A1A1A… |
-| secondary | #6B6B6B | 用于次级结构、强调条与对比块面，保持与主色同一温度体系；只作图形层，不承载正文 |
-| on-primary | #FFFFFF | 用于主色底上的文字与图标；对比度 17.40:1，满足 WCAG 正文 4.5:1 阈值 |
-| canvas | #F0F0F0 | #F0F0F0 是近乎无色的底，#FFFFFF… |
-| surface | #FFFFFF | 抬起一层的卡片、面板与输入框底色；与 canvas 保持 1.14:1 的视觉分层 |
-| hairline | #8A8A8A | 分隔线、边框与结构线；与 surface 对比度 3.45:1，满足 3:1 非文本边界要求 |
-| ink | #1A1A1A | #1A1A1A 是主文字，#505050 是说明，#6D6D6D… |
-| muted | #505050 | 次级说明、注释与导航非当前项；与 canvas 对比度 7.08:1 |
-| faint | #6D6D6D | 占位、元数据与不可用状态；与 surface 对比度 5.17:1 |
-| black | #0A0A0A | 最深色，用于页脚、深色区块或焦墨式文字 |
+北欧极简风（Scandinavian Minimalism）源自丹麦、瑞典、挪威、芬兰等北欧国家的设计传统。
 
-## 字体
+核心理念：
+- 少即是多：每个元素都有存在的理由
+- 自然连接：使用木材、亚麻等自然材质的色调
+- Hygge 精神：营造温馨、舒适、幸福的氛围
+- 功能之美：实用性与美感的完美平衡
+- 光的崇拜：大量留白模拟北欧的自然光线
 
-字体族：Inter, Helvetica Neue, Noto Sans SC, PingFang SC, sans-serif
+设计原则：
+- 视觉一致性：所有组件必须遵循统一的视觉语言，从色彩到字体到间距保持谐调
+- 层次分明：通过颜色深浅、字号大小、留白空间建立清晰的信息层级
+- 交互反馈：每个可交互元素都必须有明确的 hover、active、focus 状态反馈
+- 响应式适配：设计必须在移动端、平板、桌面端上保持一致的体验
+- 无障碍性：确保色彩对比度符合 WCAG 2.1 AA 标准，所有交互元素可键盘访问
 
-| token | 字号 | 字重 | 行高 | 字距 | 用途 |
-| --- | --- | --- | --- | --- | --- |
-| display | 64px | 600 | 1.05 | -0.03em | 首屏/封面标题 |
-| heading | 40px | 700 | 1.12 | -0.03em | 章节标题 |
-| title | 26px | 700 | 1.22 | 0.01em | 卡片/区块标题 |
-| body | 16px | 400 | 1.65 | 0.01em | 正文段落 |
-| ui | 14px | 600 | 1.2 | 0.08em | 按钮、导航与标签 |
-| caption | 12px | 400 | 1.45 | 0.04em | 注释、图注与元数据 |
+## 配色方案
 
-自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
+- **主色 (Primary)**: `#3d3d3d`
+- **次色 (Secondary)**: `#f5f0eb`
+- **强调色 (Accent)**:
+  - Accent 1: `#5a7a6b`
+  - Accent 2: `#7ba0b8`
+  - Accent 3: `#c9a88c`
+  - Accent 4: `#607683`
 
-## 间距与布局
+## ✅ 应该做的 (Do's)
 
-间距阶梯：8px / 12px / 20px / 28px / 40px / 56px / 80px / 112px
+- 使用温暖的灰白色背景 bg-[#f5f0eb]
+- 选择自然木质色系 text-[#a89279]
+- 大量留白创造呼吸感 py-28 px-6
+- 使用细腻的字重 font-extralight font-light
+- 极简的边框和分隔 border-[#d4cdc5]/40
+- 平滑缓慢的过渡动画 transition-colors duration-500
+- 交互以亮度和色温微调为主，模拟羊毛和木材的温润触感
+- 悬停提示优先使用边框或背景的细微变化，避免强阴影和明显位移
+- 次级文本在 hover 时缓慢提亮，强化排版呼吸感
 
-## 圆角
+## ❌ 不应该做的 (Don'ts)
 
-| token | 值 | 用途 |
-| --- | --- | --- |
-| xs | 4px | 小标签 |
-| sm | 8px | 按钮 |
-| md | 12px | 输入框 |
-| lg | 16px | 卡片 |
-| xl | 24px | 大面板 |
-| card | 18px | 标准卡片 |
-| full | 9999px | 胶囊按钮、圆形图标 |
+- 禁止使用高饱和度的鲜艳色彩
+- 禁止使用粗重的边框和阴影
+- 禁止密集排列元素，保持充分留白
+- 禁止使用装饰性字体或过大字号
+- 禁止弹跳、回弹或快速 scale 动效
+- 禁止使用强烈按压反馈（active 仅允许细微明暗变化）
 
-## 阴影与层级
+## AI 开发规则
 
-| Level | Treatment | Use |
-|---|---|---|
-| 0 | 完全平面 | 背景、正文 |
-| 1 | 1px 细线或无阴影 | 卡片、浮层 |
-| Floating | 极淡扩散阴影 | 模态、悬浮面板 |
+```
+You are designing in Scandinavian Minimalism style.
+- Use warm neutral tones: birch white #f5f0eb, charcoal #3d3d3d, wool gray #d4cdc5
+- Accent with natural colors: pine green #5a7a6b, fjord blue #7ba0b8
+- Font weights: extralight and light only
+- Generous whitespace and breathing room
+- Subtle borders and transitions
+- No bright colors, no heavy shadows
+- Lowercase text for a calm, approachable feel
 
-## 组件
+## 绝对禁止
 
-| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| button-primary | #1A1A1A | #FFFFFF | 14px | 9999px | 20px 40px |  |  |
-| button-secondary | #FFFFFF | #1A1A1A | 14px | 9999px | 20px 40px |  |  |
-| button-ghost | transparent | #1A1A1A | 14px | 9999px | 20px 40px |  |  |
-| icon-button | #FFFFFF | #1A1A1A |  | 9999px |  |  |  |
-| nav-bar | #F0F0F0 | #1A1A1A | 14px |  | 0 56px |  |  |
-| nav-link | transparent | #505050 | 14px |  | 12px 20px |  |  |
-| section-header | #F0F0F0 | #1A1A1A | 40px |  | 28px 0 |  |  |
-| accent-strip | #6B6B6B |  |  | 9999px | 4px |  |  |
-| input-field | #FFFFFF | #1A1A1A | 16px | 12px | 20px 28px |  |  |
-| badge | #1A1A1A | #FFFFFF | 12px | 9999px | 8px 12px |  |  |
-| tag | #FFFFFF | #505050 | 12px | 8px | 8px 12px |  |  |
-| card-base | #FFFFFF | #1A1A1A | 16px | 18px | 40px |  |  |
-| card-feature | #F0F0F0 | #1A1A1A | 26px | 18px | 56px |  |  |
-| hero-panel | #F0F0F0 | #1A1A1A | 64px | 16px | 112px 80px |  |  |
-| footer | #0A0A0A | #F0F0F0 | 12px |  | 112px 56px |  |  |
-| divider | #8A8A8A |  |  |  | 1px |  |  |
-| ex-hero-stage | #F0F0F0 | #1A1A1A |  | 16px | 80px |  |  |
-| ex-gallery-card | #FFFFFF | #1A1A1A |  | 18px | 40px |  |  |
-| ex-editorial-spread | #F0F0F0 | #1A1A1A |  | 12px | 56px |  |  |
-| ex-control-strip | #FFFFFF | #1A1A1A |  | 9999px | 28px 40px |  |  |
+- 禁止使用高饱和度的鲜艳色彩
+- 禁止使用粗重的边框和阴影
+- 禁止密集排列元素，保持充分留白
+- 禁止使用装饰性字体或过大字号
+- 禁止弹跳、回弹或快速 scale 动效
+- 禁止使用强烈按压反馈（active 仅允许细微明暗变化）
 
-## 必须
+## 必须遵守
 
-- 用 #F0F0F0 的大面积留白
-- 只保留一个强调色
-- 使用细线和精确对齐
-- 标题字重克制
-- 让图像和材质承担细节
-- 所有间距遵循同一套 token 刻度
-- 可交互元素统一使用 48px 的最小高度与最小宽度
-- 用 #8A8A8A 的 3:1 边界表达层级，再辅以 #FFFFFF 与 #F0F0F0 的轻微明度差
+- 使用温暖的灰白色背景 bg-[#f5f0eb]
+- 选择自然木质色系 text-[#a89279]
+- 大量留白创造呼吸感 py-28 px-6
+- 使用细腻的字重 font-extralight font-light
+- 极简的边框和分隔 border-[#d4cdc5]/40
+- 平滑缓慢的过渡动画 transition-colors duration-500
+- 交互以亮度和色温微调为主，模拟羊毛和木材的温润触感
+- 悬停提示优先使用边框或背景的细微变化，避免强阴影和明显位移
+- 次级文本在 hover 时缓慢提亮，强化排版呼吸感
 
-## 禁止
+## Animation & Interaction Rules
 
-- 不要用装饰性渐变
-- 不要增加第二个强调色
-- 不要让阴影变重
-- 不要用过多字重
-- 不要用密集卡片填满屏幕
-- 不要为了“极简”而牺牲可用性
-- 不要把 9999px 换成与该风格形状体系冲突的胶囊或直角
-- 不要在 #6B6B6B 强调条上直接排正文；强调条只承担图形层
+- Warm Texture: 动效应传达天然材质触感，优先亮度/色温微调，避免弹跳与缩放。
+- Morning Fog: 过渡建议使用 duration-700 + ease-in-out，像晨雾散去般缓慢显现。
+- Silent Elevation: hover 提示优先边框和底色细微变化，阴影保持极轻或省略。
+- No Impact: active 状态仅做轻微明暗反馈，不做明显形变。
+```
 
-## 响应式
+## 全局 CSS
 
-| 断点 | 宽度 | 变化 |
-| --- | --- | --- |
-| Mobile | < 640px | 单栏，标题 36–44px，边距 24px |
-| Tablet | 640–1023px | 双栏，保持大间距 |
-| Laptop | 1024–1439px | 12 栏完整网格 |
-| Desktop | ≥ 1440px | 内容锁定 1200px |
+```css
+/* Scandinavian Minimalism */
+:root {
+  --scandinavian-bg: #f5f0eb;
+  --scandinavian-text: #3d3d3d;
+  --scandinavian-muted: #a89279;
+  --scandinavian-accent: #5a7a6b;
+  --scandinavian-border: #d4cdc5;
+}
+@keyframes scandinavian-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
 
-## 其他参数
+@keyframes scandinavian-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
 
-- 正文 16–17px，行高 1.6–1.7
-- 宽松且精确：卡片内边距 32–48px，章节 96–160px
-- 12 栏网格，最大宽度 1120–1280px
+.scandinavian-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.scandinavian-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background: linear-gradient(135deg, rgba(61, 61, 61, 0.05), transparent);
+  pointer-events: none;
+}
+
+.scandinavian-card:hover::before {
+  opacity: 1;
+}
+
+.scandinavian-gradient {
+  background: linear-gradient(135deg, #3d3d3d, #5a7a6b);
+}
+
+.scandinavian-gradient-text {
+  background: linear-gradient(135deg, #3d3d3d, #5a7a6b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.scandinavian-frosted {
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  background: rgba(61, 61, 61, 0.08);
+}
+
+.scandinavian-accent-corner {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 2rem), calc(100% - 2rem) 100%, 0 100%);
+}
+
+.scandinavian-animate-in {
+  animation: scandinavian-fade-in 0.5s ease-out both;
+}
+```
+
+## 组件示例
+
+### 按钮
+
+北欧极简风按钮，含蓄优雅
+
+```jsx
+<button className="
+  px-10 py-3.5
+  bg-[#3d3d3d] text-[#f5f0eb]
+  font-light text-sm tracking-wide
+  rounded-sm
+  hover:bg-[#5a7a6b]
+  hover:brightness-95
+  active:bg-[#4a6358]
+  transition-all duration-700 ease-in-out
+">
+  explore
+</button>
+```
+
+### 卡片
+
+北欧极简风卡片，自然简约
+
+```jsx
+<div className="
+  group p-10
+  bg-white/60
+  rounded-sm
+  border border-[#d4cdc5]/30
+  hover:border-[#d4cdc5]/80
+  hover:bg-[#fcfaf8]
+  transition-all duration-700 ease-in-out
+">
+  <h3 className="text-xl font-light text-[#3d3d3d] mb-4 tracking-wide group-hover:text-[#5a7a6b] transition-colors duration-700">
+    Hygge Moment
+  </h3>
+  <p className="text-sm font-light text-[#a89279] leading-relaxed group-hover:text-[#8a7660] transition-colors duration-700">
+    Embracing the quiet comfort of simple things with balanced light, texture, and breath.
+  </p>
+</div>
+```
+
+### 输入框
+
+北欧极简风输入框，底部边框
+
+```jsx
+<input
+  type="text"
+  placeholder="Your name"
+  className="
+    w-full px-4 py-2.5
+    bg-transparent
+    border-b border-[#d4cdc5]
+    text-[#3d3d3d]
+    placeholder-[#d4cdc5]
+    focus:outline-none focus:border-[#5a7a6b]
+    transition-colors
+  "
+/>
+```
+
+## Design Tokens
+
+```json
+{
+  "border": {
+    "width": "border",
+    "color": "border-[#d4cdc5]/40",
+    "radius": "rounded-sm",
+    "style": "border-solid"
+  },
+  "shadow": {
+    "sm": "shadow-sm",
+    "md": "shadow-md",
+    "lg": "shadow-lg",
+    "none": "shadow-none",
+    "hover": "hover:shadow-md",
+    "focus": "focus:ring-2 focus:ring-[#5a7a6b]/30",
+    "colored": {
+      "green": "shadow-[0_4px_14px_rgba(90,122,107,0.15)]",
+      "blue": "shadow-[0_4px_14px_rgba(123,160,184,0.15)]"
+    }
+  },
+  "interaction": {
+    "transition": "transition-colors duration-500",
+    "active": "active:scale-[0.98]"
+  },
+  "typography": {
+    "heading": "font-light tracking-wide",
+    "body": "font-light",
+    "mono": "font-mono font-light",
+    "sizes": {
+      "hero": "text-3xl md:text-5xl lg:text-7xl",
+      "h1": "text-2xl md:text-4xl",
+      "h2": "text-xl md:text-3xl",
+      "h3": "text-lg md:text-xl",
+      "body": "text-sm md:text-base",
+      "small": "text-xs"
+    }
+  },
+  "spacing": {
+    "section": "py-20 md:py-28 lg:py-36",
+    "container": "px-6 md:px-12 lg:px-20",
+    "card": "p-6 md:p-8",
+    "gap": {
+      "sm": "gap-4",
+      "md": "gap-8",
+      "lg": "gap-12"
+    }
+  },
+  "colors": {
+    "background": {
+      "primary": "bg-[#f5f0eb]",
+      "secondary": "bg-white/60",
+      "accent": [
+        "bg-[#5a7a6b]/10",
+        "bg-[#7ba0b8]/10",
+        "bg-[#c9a88c]/10"
+      ]
+    },
+    "text": {
+      "primary": "text-[#3d3d3d]",
+      "secondary": "text-[#a89279]",
+      "muted": "text-[#d4cdc5]"
+    },
+    "button": {
+      "primary": "bg-[#3d3d3d] text-[#f5f0eb]",
+      "secondary": "bg-transparent border border-[#d4cdc5] text-[#3d3d3d]",
+      "danger": "bg-[#c17767] text-white"
+    }
+  },
+  "forbidden": {
+    "classes": [
+      "bg-black",
+      "bg-gray-900",
+      "bg-slate-900",
+      "font-black",
+      "font-extrabold",
+      "font-bold",
+      "border-4",
+      "border-[3px]",
+      "border-[4px]",
+      "shadow-[4px_4px",
+      "shadow-[8px_8px",
+      "rounded-none",
+      "rounded-3xl",
+      "rounded-full",
+      "text-5xl",
+      "text-6xl",
+      "text-7xl",
+      "text-8xl"
+    ],
+    "patterns": [
+      "^bg-(?:black|gray-9|slate-9)",
+      "^font-(?:black|extrabold|bold)$",
+      "^border-(?:[3-9]|\\d{2})",
+      "^shadow-\\[\\d+px_\\d+px_0"
+    ],
+    "reasons": {
+      "bg-black": "Scandinavian style uses warm neutral backgrounds, not pure black",
+      "font-black": "Only light and extralight font weights allowed for calm aesthetic",
+      "border-4": "Borders must be subtle and thin",
+      "rounded-none": "Use rounded-sm for gentle softness"
+    }
+  },
+  "required": {
+    "button": [
+      "transition-all",
+      "duration-200"
+    ],
+    "card": [
+      "rounded-lg",
+      "transition-all"
+    ],
+    "input": [
+      "bg-white",
+      "focus:outline-none",
+      "focus:border-[#5a7a6b]",
+      "focus:ring-1",
+      "focus:ring-[#5a7a6b]/20"
+    ]
+  }
+}
+```
+
+## Component Recipes
+
+```json
+{
+  "button": {
+    "id": "button",
+    "name": "Button",
+    "nameZh": "按钮",
+    "description": "Clean, warm button with natural tones, rounded corners and hygge comfort",
+    "skeleton": {
+      "element": "button",
+      "baseClasses": [
+        "font-sans",
+        "font-medium",
+        "rounded-lg",
+        "transition-all duration-200"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "size",
+        "label": "Size",
+        "labelZh": "尺寸",
+        "type": "select",
+        "options": [
+          {
+            "value": "sm",
+            "label": "Small",
+            "labelZh": "小",
+            "classes": "px-4 py-2 text-sm"
+          },
+          {
+            "value": "md",
+            "label": "Medium",
+            "labelZh": "中",
+            "classes": "px-6 py-2.5 text-base"
+          },
+          {
+            "value": "lg",
+            "label": "Large",
+            "labelZh": "大",
+            "classes": "px-8 py-3.5 text-lg"
+          }
+        ],
+        "default": "md"
+      },
+      {
+        "id": "fullWidth",
+        "label": "Full Width",
+        "labelZh": "全宽",
+        "type": "boolean",
+        "default": false,
+        "trueClasses": "w-full"
+      }
+    ],
+    "variants": {
+      "primary": {
+        "id": "primary",
+        "label": "Primary",
+        "labelZh": "主要",
+        "classes": [
+          "bg-[#5a7a6b] text-white"
+        ]
+      },
+      "secondary": {
+        "id": "secondary",
+        "label": "Secondary",
+        "labelZh": "次要",
+        "classes": [
+          "bg-[#f5f0eb] text-[#3d3d3d] border border-[#d4ccc4]"
+        ]
+      },
+      "outline": {
+        "id": "outline",
+        "label": "Outline",
+        "labelZh": "轮廓",
+        "classes": [
+          "bg-transparent text-[#5a7a6b] border border-[#5a7a6b]"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "icon",
+        "label": "Icon",
+        "labelZh": "图标",
+        "required": false,
+        "type": "icon"
+      },
+      {
+        "id": "label",
+        "label": "Label",
+        "labelZh": "文字",
+        "required": true,
+        "default": "Continue",
+        "type": "text"
+      }
+    ],
+    "states": {
+      "hover": [
+        "hover:opacity-90",
+        "hover:shadow-sm"
+      ],
+      "active": [
+        "active:scale-[0.98]"
+      ],
+      "disabled": [
+        "opacity-40 cursor-not-allowed"
+      ]
+    }
+  },
+  "card": {
+    "id": "card",
+    "name": "Card",
+    "nameZh": "卡片",
+    "description": "Warm beige card with soft borders, natural tones and minimalist hygge feel",
+    "skeleton": {
+      "element": "div",
+      "baseClasses": [
+        "bg-[#f5f0eb]",
+        "border border-[#e0d8cf]",
+        "rounded-lg",
+        "overflow-hidden",
+        "transition-all duration-200"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "padding",
+        "label": "Padding",
+        "labelZh": "内边距",
+        "type": "select",
+        "options": [
+          {
+            "value": "sm",
+            "label": "Small",
+            "labelZh": "小",
+            "classes": "p-4"
+          },
+          {
+            "value": "md",
+            "label": "Medium",
+            "labelZh": "中",
+            "classes": "p-6"
+          },
+          {
+            "value": "lg",
+            "label": "Large",
+            "labelZh": "大",
+            "classes": "p-8"
+          }
+        ],
+        "default": "md"
+      }
+    ],
+    "variants": {
+      "default": {
+        "id": "default",
+        "label": "Default",
+        "labelZh": "默认",
+        "classes": [
+          "shadow-sm"
+        ]
+      },
+      "white": {
+        "id": "white",
+        "label": "White",
+        "labelZh": "白色",
+        "classes": [
+          "bg-white",
+          "border-[#e8e2da]"
+        ]
+      },
+      "sage": {
+        "id": "sage",
+        "label": "Sage",
+        "labelZh": "鼠尾草",
+        "classes": [
+          "bg-[#5a7a6b]/5",
+          "border-[#5a7a6b]/20"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "title",
+        "label": "Title",
+        "labelZh": "标题",
+        "required": false,
+        "default": "Simple Living",
+        "type": "text"
+      },
+      {
+        "id": "children",
+        "label": "Content",
+        "labelZh": "内容",
+        "required": true,
+        "default": "Less is more, warmth is everything",
+        "type": "children"
+      }
+    ],
+    "states": {
+      "hover": [
+        "hover:shadow-md",
+        "hover:border-[#d4ccc4]"
+      ]
+    }
+  },
+  "input": {
+    "id": "input",
+    "name": "Input",
+    "nameZh": "输入框",
+    "description": "Clean input with warm background, soft border and natural feel",
+    "skeleton": {
+      "element": "input",
+      "baseClasses": [
+        "w-full",
+        "bg-white",
+        "border border-[#d4ccc4]",
+        "rounded-lg",
+        "text-[#3d3d3d]",
+        "placeholder:text-[#a09888]",
+        "focus:outline-none",
+        "transition-all duration-200"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "size",
+        "label": "Size",
+        "labelZh": "尺寸",
+        "type": "select",
+        "options": [
+          {
+            "value": "sm",
+            "label": "Small",
+            "labelZh": "小",
+            "classes": "px-3 py-2 text-sm"
+          },
+          {
+            "value": "md",
+            "label": "Medium",
+            "labelZh": "中",
+            "classes": "px-4 py-2.5 text-base"
+          },
+          {
+            "value": "lg",
+            "label": "Large",
+            "labelZh": "大",
+            "classes": "px-5 py-3.5 text-lg"
+          }
+        ],
+        "default": "md"
+      }
+    ],
+    "variants": {
+      "default": {
+        "id": "default",
+        "label": "Default",
+        "labelZh": "默认",
+        "classes": []
+      },
+      "beige": {
+        "id": "beige",
+        "label": "Beige",
+        "labelZh": "米色",
+        "classes": [
+          "bg-[#f5f0eb]",
+          "border-[#e0d8cf]"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "placeholder",
+        "label": "Placeholder",
+        "labelZh": "占位符",
+        "required": false,
+        "default": "Search...",
+        "type": "text"
+      }
+    ],
+    "states": {
+      "focus": [
+        "focus:border-[#5a7a6b]",
+        "focus:ring-1 focus:ring-[#5a7a6b]/20"
+      ],
+      "disabled": [
+        "opacity-40 cursor-not-allowed bg-[#f5f0eb]"
+      ]
+    }
+  }
+}
+```
+
+## 示例提示词
+
+### SaaS 着陆页
+
+生成 北欧极简风风格的 SaaS 产品着陆页
+
+```
+Create a SaaS landing page using Scandinavian Minimalism style with hero section, feature grid, testimonials, pricing table, and footer.
+```
+
+### 作品集展示
+
+生成 北欧极简风风格的作品集页面
+
+```
+Create a portfolio showcase page using Scandinavian Minimalism style with project grid, about section, contact form, and consistent visual language.
+```
+

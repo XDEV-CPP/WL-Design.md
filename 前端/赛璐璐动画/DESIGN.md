@@ -1,326 +1,718 @@
----
-version: 1.0
-name: 赛璐璐动画-design-analysis
-description: "赛璐璐动画：浅色界面，画布 #F3ECDF，主色 #E85D3F，正文色 #1D1D1D，标题字体 Bangers, Comic Neue, Noto Sans SC, PingFang SC, cursive，卡片圆角 10px。"
+# 赛璐璐动画风 (Cel Shading)
 
-colors:
-  primary: "#E85D3F"
-  secondary: "#2F5D8A"
-  on-primary: "#000000"
-  canvas: "#F3ECDF"
-  surface: "#FFFBF1"
-  hairline: "#8C8881"
-  ink: "#1D1D1D"
-  muted: "#504E4B"
-  faint: "#6E6B67"
-  black: "#0C0C0C"
+**Slug**: `cel-shading`
+**分类**: 
+**类型**: visual
+**标签**: 
+**关键词**: 赛璐璐, 卡通, 轮廓线, 平面阴影, 动画, 游戏, toon, bold, expressive, vibrant
 
-typography:
-  display:
-    fontFamily: "Bangers, Comic Neue, Noto Sans SC, PingFang SC, cursive"
-    fontSize: 84px
-    fontWeight: 400
-    lineHeight: 1.05
-    letterSpacing: 0.04em
-  heading:
-    fontFamily: "Bangers, Comic Neue, Noto Sans SC, PingFang SC, cursive"
-    fontSize: 52px
-    fontWeight: 500
-    lineHeight: 1.12
-    letterSpacing: 0.04em
-  title:
-    fontFamily: "Bangers, Comic Neue, Noto Sans SC, PingFang SC, cursive"
-    fontSize: 34px
-    fontWeight: 500
-    lineHeight: 1.22
-    letterSpacing: 0.01em
-  body:
-    fontFamily: "Comic Neue, Comic Sans MS, Noto Sans SC, PingFang SC, cursive"
-    fontSize: 17px
-    fontWeight: 400
-    lineHeight: 1.6
-    letterSpacing: 0.01em
-  ui:
-    fontFamily: "Comic Neue, Comic Sans MS, Noto Sans SC, PingFang SC, cursive"
-    fontSize: 14px
-    fontWeight: 600
-    lineHeight: 1.2
-    letterSpacing: 0.08em
-  caption:
-    fontFamily: "Comic Neue, Comic Sans MS, Noto Sans SC, PingFang SC, cursive"
-    fontSize: 12px
-    fontWeight: 400
-    lineHeight: 1.45
-    letterSpacing: 0.04em
-
-rounded:
-  xs: 2px
-  sm: 4px
-  md: 6px
-  lg: 10px
-  xl: 14px
-  card: 12px
-  full: 9999px
-
-spacing:
-  xxs: 2px
-  xs: 4px
-  sm: 8px
-  md: 12px
-  lg: 16px
-  xl: 24px
-  xxl: 32px
-  xxxl: 48px
-
-components:
-  button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.ui}"
-    rounded: "{rounded.sm}"
-    padding: "8px 16px"
-    minHeight: 48px
-    minWidth: 48px
-  button-secondary:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.ui}"
-    rounded: "{rounded.sm}"
-    padding: "8px 16px"
-    minHeight: 48px
-    minWidth: 48px
-  button-ghost:
-    backgroundColor: transparent
-    textColor: "{colors.ink}"
-    typography: "{typography.ui}"
-    rounded: "{rounded.sm}"
-    padding: "8px 16px"
-    minHeight: 48px
-    minWidth: 48px
-  icon-button:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.sm}"
-    size: 48px
-    minHeight: 48px
-    minWidth: 48px
-  nav-bar:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    typography: "{typography.ui}"
-    height: 64px
-    padding: "0 24px"
-  nav-link:
-    backgroundColor: transparent
-    textColor: "{colors.muted}"
-    typography: "{typography.ui}"
-    padding: "4px 8px"
-    minHeight: 48px
-    minWidth: 48px
-  section-header:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.heading}"
-    padding: "12px 0"
-    minHeight: 48px
-  accent-strip:
-    backgroundColor: "{colors.secondary}"
-    height: 4px
-    rounded: "{rounded.sm}"
-  input-field:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    placeholderColor: "{colors.faint}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.body}"
-    rounded: "{rounded.md}"
-    padding: "8px 12px"
-    minHeight: 48px
-  badge:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.xs}"
-    padding: "2px 4px"
-  tag:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.muted}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.sm}"
-    padding: "2px 4px"
-  card-base:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.body}"
-    rounded: "{rounded.card}"
-    padding: 16px
-  card-feature:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.title}"
-    rounded: "{rounded.card}"
-    padding: 24px
-  hero-panel:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    typography: "{typography.display}"
-    rounded: "{rounded.lg}"
-    padding: "48px 32px"
-  footer:
-    backgroundColor: "{colors.black}"
-    textColor: "{colors.canvas}"
-    typography: "{typography.caption}"
-    padding: "48px 24px"
-  divider:
-    backgroundColor: "{colors.hairline}"
-    height: 1px
-  # ─── Examples (illustrative) — kit-mirror surfaces ───
-  ex-hero-stage:
-    description: "首屏分栏：标题与主视觉并置。"
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.lg}"
-    padding: 32px
-  ex-gallery-card:
-    description: "画廊卡：图像、标题与元数据。"
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.card}"
-    padding: 16px
-  ex-editorial-spread:
-    description: "编辑长文块：窄栏正文与注释。"
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.md}"
-    padding: 24px
-  ex-control-strip:
-    description: "悬浮控制条：少量操作与主按钮。"
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.sm}"
-    padding: "12px 16px"
 ---
 
-# 赛璐璐动画 · 赛璐璐动画-design-analysis
+## 简介
 
-**定位**：清晰轮廓与平涂色块；分镜格与对话气泡；夸张字形与拟声词
+模拟传统动画赛璐璃片的渲染风格，粗黑轮廓线、平面色块填充、无渐变阴影和鲜艳饱和色彩，充满卡通游戏的活力感。
 
-## 颜色
+## 设计理念
 
-| token | 值 | 用途 |
-| --- | --- | --- |
-| primary | #E85D3F | #E85D3F 是主角色，#2F5D8A… |
-| secondary | #2F5D8A | 用于次级结构、强调条与对比块面，保持与主色同一温度体系；只作图形层，不承载正文 |
-| on-primary | #000000 | 用于主色底上的文字与图标；对比度 6.07:1，满足 WCAG 正文 4.5:1 阈值 |
-| canvas | #F3ECDF | #F3ECDF 是纸色或画格底色，#FFFBF1… |
-| surface | #FFFBF1 | 抬起一层的卡片、面板与输入框底色；与 canvas 保持 1.14:1 的视觉分层 |
-| hairline | #8C8881 | 分隔线、边框与结构线；与 surface 对比度 3.41:1，满足 3:1 非文本边界要求 |
-| ink | #1D1D1D | #1D1D1D 是正文与对白，#504E4B 是旁白；文字必须高对比、易读，不能被网点吞没 |
-| muted | #504E4B | 次级说明、注释与导航非当前项；与 canvas 对比度 7.06:1 |
-| faint | #6E6B67 | 占位、元数据与不可用状态；与 surface 对比度 5.13:1 |
-| black | #0C0C0C | 最深色，用于页脚、深色区块或焦墨式文字 |
+赛璐璐动画风（Cel Shading / Toon Shading）模拟传统手绘动画的视觉效果。
 
-## 字体
+核心理念：
+- 粗黑轮廓：所有元素都有明确的3px黑色边框
+- 平面色块：使用纯色填充，无渐变
+- 硬阴影：阴影是实体位移，不是模糊
+- 高饱和度：色彩鲜艳、对比强烈
+- 游戏化 UI：按钮、卡片像游戏菜单一样生动有趣
+- 动画抽帧感：交互极短促，模拟关键帧而非丝滑过渡
 
-字体族：Bangers, Comic Neue, Noto Sans SC, PingFang SC, cursive、Comic Neue, Comic Sans MS, Noto Sans SC, PingFang SC, cursive
+设计原则：
+- 视觉一致性：所有组件必须遵循统一的视觉语言，从色彩到字体到间距保持谐调
+- 层次分明：通过颜色深浅、字号大小、留白空间建立清晰的信息层级
+- 交互反馈：每个可交互元素都必须有明确的 hover、active、focus 状态反馈
+- 响应式适配：设计必须在移动端、平板、桌面端上保持一致的体验
+- 无障碍性：确保色彩对比度符合 WCAG 2.1 AA 标准，所有交互元素可键盘访问
 
-| token | 字号 | 字重 | 行高 | 字距 | 用途 |
-| --- | --- | --- | --- | --- | --- |
-| display | 84px | 400 | 1.05 | 0.04em | 首屏/封面标题 |
-| heading | 52px | 500 | 1.12 | 0.04em | 章节标题 |
-| title | 34px | 500 | 1.22 | 0.01em | 卡片/区块标题 |
-| body | 17px | 400 | 1.6 | 0.01em | 正文段落 |
-| ui | 14px | 600 | 1.2 | 0.08em | 按钮、导航与标签 |
-| caption | 12px | 400 | 1.45 | 0.04em | 注释、图注与元数据 |
+## 配色方案
 
-自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
+- **主色 (Primary)**: `#1a1a2e`
+- **次色 (Secondary)**: `#fafaf5`
+- **强调色 (Accent)**:
+  - Accent 1: `#e63946`
+  - Accent 2: `#4ea8de`
+  - Accent 3: `#2ecc71`
+  - Accent 4: `#f1c40f`
 
-## 间距与布局
+## ✅ 应该做的 (Do's)
 
-间距阶梯：2px / 4px / 8px / 12px / 16px / 24px / 32px / 48px
+- 所有元素使用3px粗黑边框 border-[3px] border-[#1a1a2e]
+- 硬阴影效果 shadow-[3px_3px_0_#1a1a2e]
+- 使用纯色填充，不使用渐变 bg-[#e63946]
+- 字体加粗 font-black uppercase
+- 点击交互：阴影缩小+位移 hover:translate-x-0.5
+- 高饱和度配色：红、蓝、绿、黄
+- 使用极短 duration-75，模拟动画抽帧感
+- active 时 scale-x-110 scale-y-90 Squash & Stretch
+- hover 时白色高光斜条纹扫过按钮
 
-## 圆角
+## ❌ 不应该做的 (Don'ts)
 
-| token | 值 | 用途 |
-| --- | --- | --- |
-| xs | 2px | 小标签 |
-| sm | 4px | 按钮 |
-| md | 6px | 气泡 |
-| lg | 10px | 面板 |
-| xl | 14px | 大面板 |
-| card | 12px | 标准卡片 |
-| full | 9999px | 刻度上限；本风格组件不使用整圆 |
+- 禁止使用渐变色（保持平面色块）
+- 禁止使用细边框 border
+- 禁止使用低饱和度或灰色调
+- 禁止使用丝滑的 duration-300 以上过渡（太柔和）
+- 禁止使用 ease-in-out（卡通物理用 linear 或 ease-in）
 
-## 阴影与层级
+## AI 开发规则
 
-| Level | Treatment | Use |
-|---|---|---|
-| 0 | 平面 + 粗轮廓 | 分镜、背景 |
-| 1 | 硬边阴影 | 气泡、面板 |
-| Floating | 偏移硬阴影 | 模态、重点面板 |
+```
+你正在以 Cel Shading (Toon Shading) 风格进行设计。
+- 所有元素必须使用 3px 黑色实线边框：border-[3px] border-[#1a1a2e]
+- 只使用硬边偏移阴影：shadow-[3px_3px_0_#1a1a2e] 或 shadow-[4px_4px_0_#1a1a2e]
+- 禁止渐变、模糊阴影和柔化边缘
+- 使用明亮饱和色：#e63946、#4ea8de、#2ecc71、#f1c40f
+- 文字一律使用 bold 或 black 字重，并全部大写
+- 使用浅色背景 #fafaf5，并以深色墨线描边
+- 视觉上可参考“电子游戏菜单”或“卡通 UI”
 
-## 组件
+## 绝对禁止
 
-| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| button-primary | #E85D3F | #000000 | 14px | 4px | 8px 16px |  |  |
-| button-secondary | #FFFBF1 | #1D1D1D | 14px | 4px | 8px 16px |  |  |
-| button-ghost | transparent | #1D1D1D | 14px | 4px | 8px 16px |  |  |
-| icon-button | #FFFBF1 | #1D1D1D |  | 4px |  |  |  |
-| nav-bar | #F3ECDF | #1D1D1D | 14px |  | 0 24px |  |  |
-| nav-link | transparent | #504E4B | 14px |  | 4px 8px |  |  |
-| section-header | #F3ECDF | #1D1D1D | 52px |  | 12px 0 |  |  |
-| accent-strip | #2F5D8A |  |  | 4px | 4px |  |  |
-| input-field | #FFFBF1 | #1D1D1D | 17px | 6px | 8px 12px |  |  |
-| badge | #E85D3F | #000000 | 12px | 2px | 2px 4px |  |  |
-| tag | #FFFBF1 | #504E4B | 12px | 4px | 2px 4px |  |  |
-| card-base | #FFFBF1 | #1D1D1D | 17px | 12px | 16px |  |  |
-| card-feature | #F3ECDF | #1D1D1D | 34px | 12px | 24px |  |  |
-| hero-panel | #F3ECDF | #1D1D1D | 84px | 10px | 48px 32px |  |  |
-| footer | #0C0C0C | #F3ECDF | 12px |  | 48px 24px |  |  |
-| divider | #8C8881 |  |  |  | 1px |  |  |
-| ex-hero-stage | #F3ECDF | #1D1D1D |  | 10px | 32px |  |  |
-| ex-gallery-card | #FFFBF1 | #1D1D1D |  | 12px | 16px |  |  |
-| ex-editorial-spread | #F3ECDF | #1D1D1D |  | 6px | 24px |  |  |
-| ex-control-strip | #FFFBF1 | #1D1D1D |  | 4px | 12px 16px |  |  |
+- 禁止使用渐变色（保持平面色块）
+- 禁止使用细边框 border
+- 禁止使用低饱和度或灰色调
+- 禁止使用丝滑的 duration-300 以上过渡（太柔和）
+- 禁止使用 ease-in-out（卡通物理用 linear 或 ease-in）
 
-## 必须
+## 必须遵守
 
-- 用 #1D1D1D 或 #0C0C0C 统一轮廓
-- 标题使用 84px 的夸张形态
-- 用气泡区分对白与旁白
-- 保持阅读顺序清晰
-- 用平涂色块建立角色识别
-- 让网点/速度线服务于动作
-- 可交互元素统一使用 48px 的最小高度与最小宽度
-- 用 #8C8881 的 3:1 边界表达层级，再辅以 #FFFBF1 与 #F3ECDF 的轻微明度差
+- 所有元素使用3px粗黑边框 border-[3px] border-[#1a1a2e]
+- 硬阴影效果 shadow-[3px_3px_0_#1a1a2e]
+- 使用纯色填充，不使用渐变 bg-[#e63946]
+- 字体加粗 font-black uppercase
+- 点击交互：阴影缩小+位移 hover:translate-x-0.5
+- 高饱和度配色：红、蓝、绿、黄
+- 使用极短 duration-75，模拟动画抽帧感
+- active 时 scale-x-110 scale-y-90 Squash & Stretch
+- hover 时白色高光斜条纹扫过按钮
 
-## 禁止
+## 动画与交互规则
 
-- 不要让正文使用描边字体
-- 不要用柔和渐变替代平涂
-- 不要让分镜顺序含糊
-- 不要让气泡遮住关键画面
-- 不要用过多字体
-- 不要把每个面板都做得同样满
-- 不要把 4px 换成与该风格形状体系冲突的胶囊或直角
-- 不要在 #2F5D8A 强调条上直接排正文；强调条只承担图形层
+- 动画物理感：过渡应极短（duration-75），模拟2D 动画的关键帧切换；避免丝滑平顺的缓动。
+- 挤压与拉伸：在 :active 状态采用卡通物理效果——active:scale-x-110 active:scale-y-90，并沿点击方向配合位移。
+- 零模糊冲击：在 :active 状态，硬阴影（shadow-[4px_4px_0_#1a1a2e]）必须立即归零（active:shadow-none），形成强烈的物理“撞击”感。
+- 卡通高光：悬停时，按钮上的白色斜纹（bg-white/30 -skew-x-12）通过 translate-x 从屏幕外扫至 [200%]，形成赛璐璐硬边高光效果。
+- 悬停抬升：元素可使用 hover:-translate-y-1，并配合扩大的阴影，在点击前营造蓄势感。
+```
 
-## 响应式
+## 全局 CSS
 
-| 断点 | 宽度 | 变化 |
-| --- | --- | --- |
-| Mobile | < 640px | 单列分镜，气泡缩小，标题 36–44px |
-| Tablet | 640–1023px | 两列分镜，保持阅读顺序 |
-| Laptop | 1024–1439px | 多格分镜与跨页 |
-| Desktop | ≥ 1440px | 内容锁定 1440px |
+```css
+/* Cel Shading */
+:root {
+  --cel-bg: #fafaf5;
+  --cel-ink: #1a1a2e;
+  --cel-red: #e63946;
+  --cel-blue: #4ea8de;
+  --cel-green: #2ecc71;
+  --cel-yellow: #f1c40f;
+  --cel-purple: #9b59b6;
+}
+
+/* 高光扫过动画 */
+.cel-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.cel-shine::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -2rem;
+  width: 2rem;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: skewX(-12deg);
+  transition: transform 0.3s linear;
+}
+
+.cel-shine:hover::after {
+  transform: skewX(-12deg) translateX(400%);
+}
+
+/* 硬击动画 */
+.cel-impact:active {
+  transform: scaleX(1.1) scaleY(0.9) translate(2px, 4px);
+  box-shadow: none !important;
+  transition-duration: 75ms;
+}
+@keyframes cel-shading-fade-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes cel-shading-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.cel-shading-gradient {
+  background: linear-gradient(135deg, #1a1a2e, #e63946);
+}
+
+.cel-shading-gradient-text {
+  background: linear-gradient(135deg, #1a1a2e, #e63946);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.cel-shading-frosted {
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  background: rgba(26, 26, 46, 0.08);
+}
+
+.cel-shading-accent-corner {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 2rem), calc(100% - 2rem) 100%, 0 100%);
+}
+
+.cel-shading-animate-in {
+  animation: cel-shading-fade-in 0.5s ease-out both;
+}
+```
+
+## 组件示例
+
+### 按钮
+
+赛璐璐按钮，抽帧感 + Squash & Stretch + 高光扫过
+
+```jsx
+<button className="
+  group relative px-6 py-3
+  bg-[#e63946] text-white
+  font-black uppercase text-sm
+  border-[3px] border-[#1a1a2e]
+  shadow-[4px_4px_0_#1a1a2e]
+  hover:bg-[#ff4d5a]
+  hover:-translate-y-1
+  hover:shadow-[6px_6px_0_#1a1a2e]
+  active:scale-x-110 active:scale-y-90
+  active:translate-x-1 active:translate-y-2
+  active:shadow-none
+  transition-all duration-75
+  overflow-hidden
+">
+  <div className="absolute inset-0 w-8 bg-white/30 -skew-x-12 -translate-x-12 group-hover:translate-x-[200%] transition-transform duration-300 ease-linear" />
+  <span className="relative z-10 block group-active:translate-y-0.5 transition-transform duration-75">Attack!</span>
+</button>
+```
+
+### 卡片
+
+赛璐璐风卡片，悬停时阴影扩大
+
+```jsx
+<div className="
+  p-6 bg-white
+  border-[3px] border-[#1a1a2e]
+  shadow-[4px_4px_0_#1a1a2e]
+  hover:shadow-[6px_6px_0_#1a1a2e]
+  hover:-translate-x-0.5 hover:-translate-y-0.5
+  transition-all duration-75
+">
+  <h3 className="text-xl font-black text-[#1a1a2e] uppercase mb-2">Title</h3>
+  <p className="font-bold text-[#1a1a2e]/60">Content</p>
+</div>
+```
+
+### 输入框
+
+赛璐璐风输入框，粗边框，聚焦时原色切换
+
+```jsx
+<input
+  type="text"
+  placeholder="Enter..."
+  className="
+    w-full px-4 py-2.5
+    bg-[#fafaf5]
+    border-[3px] border-[#1a1a2e]
+    text-[#1a1a2e] font-bold
+    placeholder-[#1a1a2e]/30
+    focus:outline-none focus:border-[#e63946]
+    focus:shadow-[3px_3px_0_#e63946]
+    transition-all duration-75
+  "
+/>
+```
+
+### 导航栏
+
+赛璐璐风导航，链接 hover 有打击感
+
+```jsx
+<nav className="
+  px-6 py-4
+  bg-[#fafaf5]
+  border-b-[3px] border-[#1a1a2e]
+">
+  <div className="max-w-4xl mx-auto flex items-center justify-between">
+    <span className="text-xl font-black uppercase text-[#1a1a2e] tracking-wider">TOON UI</span>
+    <div className="flex gap-6">
+      <a href="#" className="font-black uppercase text-sm text-[#1a1a2e] hover:text-[#e63946] hover:-translate-y-0.5 transition-all duration-75">Play</a>
+      <a href="#" className="font-black uppercase text-sm text-[#1a1a2e] hover:text-[#4ea8de] hover:-translate-y-0.5 transition-all duration-75">About</a>
+      <a href="#" className="font-black uppercase text-sm text-[#1a1a2e] hover:text-[#2ecc71] hover:-translate-y-0.5 transition-all duration-75">Shop</a>
+    </div>
+  </div>
+</nav>
+```
+
+## Design Tokens
+
+```json
+{
+  "border": {
+    "width": "border-[3px]",
+    "color": "border-[#1a1a2e]",
+    "radius": "rounded-none",
+    "style": "border-solid"
+  },
+  "shadow": {
+    "sm": "shadow-[2px_2px_0_#1a1a2e]",
+    "md": "shadow-[3px_3px_0_#1a1a2e]",
+    "lg": "shadow-[4px_4px_0_#1a1a2e]",
+    "none": "shadow-none",
+    "hover": "hover:shadow-[1px_1px_0_#1a1a2e]",
+    "focus": "focus:shadow-[3px_3px_0_#1a1a2e]",
+    "colored": {
+      "red": "shadow-[3px_3px_0_#e63946]",
+      "blue": "shadow-[3px_3px_0_#4ea8de]",
+      "green": "shadow-[3px_3px_0_#2ecc71]",
+      "yellow": "shadow-[3px_3px_0_#f1c40f]"
+    }
+  },
+  "interaction": {
+    "transition": "transition-all duration-150",
+    "active": "active:translate-x-1 active:translate-y-1 active:shadow-none",
+    "hoverTranslate": "hover:translate-x-0.5 hover:translate-y-0.5"
+  },
+  "typography": {
+    "heading": "font-black uppercase tracking-tight",
+    "body": "font-bold",
+    "mono": "font-mono font-bold",
+    "sizes": {
+      "hero": "text-4xl md:text-6xl lg:text-8xl",
+      "h1": "text-3xl md:text-5xl",
+      "h2": "text-2xl md:text-4xl",
+      "h3": "text-xl md:text-2xl",
+      "body": "text-sm md:text-base",
+      "small": "text-xs"
+    }
+  },
+  "spacing": {
+    "section": "py-12 md:py-20",
+    "container": "px-4 md:px-8",
+    "card": "p-6",
+    "gap": {
+      "sm": "gap-3",
+      "md": "gap-6",
+      "lg": "gap-8"
+    }
+  },
+  "colors": {
+    "background": {
+      "primary": "bg-[#fafaf5]",
+      "secondary": "bg-white",
+      "accent": [
+        "bg-[#e63946]",
+        "bg-[#4ea8de]",
+        "bg-[#2ecc71]",
+        "bg-[#f1c40f]"
+      ]
+    },
+    "text": {
+      "primary": "text-[#1a1a2e]",
+      "secondary": "text-[#1a1a2e]/60",
+      "muted": "text-[#1a1a2e]/40"
+    },
+    "button": {
+      "primary": "bg-[#e63946] text-white",
+      "secondary": "bg-[#4ea8de] text-white",
+      "danger": "bg-[#1a1a2e] text-white"
+    }
+  },
+  "forbidden": {
+    "classes": [
+      "shadow-sm",
+      "shadow-md",
+      "shadow-lg",
+      "shadow-xl",
+      "bg-gradient-to-r",
+      "bg-gradient-to-b",
+      "bg-gradient-to-br",
+      "rounded-lg",
+      "rounded-xl",
+      "rounded-2xl",
+      "rounded-3xl",
+      "rounded-full",
+      "border",
+      "border-[1px]",
+      "font-light",
+      "font-extralight",
+      "font-thin",
+      "opacity-50",
+      "opacity-30"
+    ],
+    "patterns": [
+      "^shadow-(?:sm|md|lg|xl|2xl)$",
+      "^bg-gradient",
+      "^rounded-(?:lg|xl|2xl|3xl|full)$",
+      "^font-(?:light|extralight|thin)$"
+    ],
+    "reasons": {
+      "shadow-md": "Only hard offset shadows allowed, no blur shadows",
+      "bg-gradient-to-r": "Flat solid colors only, no gradients",
+      "rounded-lg": "Sharp corners (rounded-none) for cartoon panel aesthetic",
+      "font-light": "Bold and black weights only for impactful text"
+    }
+  },
+  "required": {
+    "button": [
+      "border-3",
+      "border-[#1a1a2e]",
+      "font-bold"
+    ],
+    "card": [
+      "border-3",
+      "border-[#1a1a2e]"
+    ],
+    "input": [
+      "border-3",
+      "border-[#1a1a2e]",
+      "focus:outline-none",
+      "focus:border-[#4ea8de]",
+      "focus:shadow-[3px_3px_0px_0px_#4ea8de]"
+    ]
+  }
+}
+```
+
+## Component Recipes
+
+```json
+{
+  "button": {
+    "id": "button",
+    "name": "Button",
+    "nameZh": "按钮",
+    "description": "Cartoon-style button with bold outlines, bright fills and comic book energy",
+    "skeleton": {
+      "element": "button",
+      "baseClasses": [
+        "font-bold",
+        "rounded-none",
+        "border-3 border-[#1a1a2e]",
+        "transition-all duration-150"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "size",
+        "label": "Size",
+        "labelZh": "尺寸",
+        "type": "select",
+        "options": [
+          {
+            "value": "sm",
+            "label": "Small",
+            "labelZh": "小",
+            "classes": "px-4 py-2 text-sm"
+          },
+          {
+            "value": "md",
+            "label": "Medium",
+            "labelZh": "中",
+            "classes": "px-6 py-3 text-base"
+          },
+          {
+            "value": "lg",
+            "label": "Large",
+            "labelZh": "大",
+            "classes": "px-8 py-4 text-lg"
+          }
+        ],
+        "default": "md"
+      },
+      {
+        "id": "fullWidth",
+        "label": "Full Width",
+        "labelZh": "全宽",
+        "type": "boolean",
+        "default": false,
+        "trueClasses": "w-full"
+      }
+    ],
+    "variants": {
+      "primary": {
+        "id": "primary",
+        "label": "Primary",
+        "labelZh": "主要",
+        "classes": [
+          "bg-[#e63946] text-white",
+          "shadow-[3px_3px_0px_0px_#1a1a2e]"
+        ]
+      },
+      "secondary": {
+        "id": "secondary",
+        "label": "Secondary",
+        "labelZh": "次要",
+        "classes": [
+          "bg-[#4ea8de] text-white",
+          "shadow-[3px_3px_0px_0px_#1a1a2e]"
+        ]
+      },
+      "outline": {
+        "id": "outline",
+        "label": "Outline",
+        "labelZh": "轮廓",
+        "classes": [
+          "bg-[#fafaf5] text-[#1a1a2e]",
+          "shadow-[3px_3px_0px_0px_#1a1a2e]"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "icon",
+        "label": "Icon",
+        "labelZh": "图标",
+        "required": false,
+        "type": "icon"
+      },
+      {
+        "id": "label",
+        "label": "Label",
+        "labelZh": "文字",
+        "required": true,
+        "default": "Action!",
+        "type": "text"
+      }
+    ],
+    "states": {
+      "hover": [
+        "hover:shadow-[5px_5px_0px_0px_#1a1a2e]",
+        "hover:translate-x-[-2px] hover:translate-y-[-2px]"
+      ],
+      "active": [
+        "active:translate-x-[2px] active:translate-y-[2px] active:shadow-[1px_1px_0px_0px_#1a1a2e]"
+      ],
+      "disabled": [
+        "grayscale cursor-not-allowed"
+      ]
+    }
+  },
+  "card": {
+    "id": "card",
+    "name": "Card",
+    "nameZh": "卡片",
+    "description": "Cartoon panel card with thick outlines, flat colors and cel-shaded depth",
+    "skeleton": {
+      "element": "div",
+      "baseClasses": [
+        "bg-[#fafaf5]",
+        "border-3 border-[#1a1a2e]",
+        "rounded-none",
+        "overflow-hidden",
+        "transition-all duration-150"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "padding",
+        "label": "Padding",
+        "labelZh": "内边距",
+        "type": "select",
+        "options": [
+          {
+            "value": "sm",
+            "label": "Small",
+            "labelZh": "小",
+            "classes": "p-3"
+          },
+          {
+            "value": "md",
+            "label": "Medium",
+            "labelZh": "中",
+            "classes": "p-5"
+          },
+          {
+            "value": "lg",
+            "label": "Large",
+            "labelZh": "大",
+            "classes": "p-8"
+          }
+        ],
+        "default": "md"
+      }
+    ],
+    "variants": {
+      "default": {
+        "id": "default",
+        "label": "Default",
+        "labelZh": "默认",
+        "classes": [
+          "shadow-[4px_4px_0px_0px_#1a1a2e]"
+        ]
+      },
+      "red": {
+        "id": "red",
+        "label": "Red",
+        "labelZh": "红色",
+        "classes": [
+          "bg-[#e63946]/10",
+          "shadow-[4px_4px_0px_0px_#e63946]"
+        ]
+      },
+      "blue": {
+        "id": "blue",
+        "label": "Blue",
+        "labelZh": "蓝色",
+        "classes": [
+          "bg-[#4ea8de]/10",
+          "shadow-[4px_4px_0px_0px_#4ea8de]"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "title",
+        "label": "Title",
+        "labelZh": "标题",
+        "required": false,
+        "default": "Episode Title",
+        "type": "text"
+      },
+      {
+        "id": "children",
+        "label": "Content",
+        "labelZh": "内容",
+        "required": true,
+        "default": "The story continues here...",
+        "type": "children"
+      }
+    ],
+    "states": {
+      "hover": [
+        "hover:shadow-[6px_6px_0px_0px_#1a1a2e]",
+        "hover:translate-x-[-2px] hover:translate-y-[-2px]"
+      ]
+    }
+  },
+  "input": {
+    "id": "input",
+    "name": "Input",
+    "nameZh": "输入框",
+    "description": "Cartoon-outlined input with bold border, bright focus and cel-shaded style",
+    "skeleton": {
+      "element": "input",
+      "baseClasses": [
+        "w-full",
+        "bg-[#fafaf5]",
+        "border-3 border-[#1a1a2e]",
+        "rounded-none",
+        "text-[#1a1a2e]",
+        "font-medium",
+        "placeholder:text-[#1a1a2e]/40",
+        "focus:outline-none",
+        "transition-all duration-150"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "size",
+        "label": "Size",
+        "labelZh": "尺寸",
+        "type": "select",
+        "options": [
+          {
+            "value": "sm",
+            "label": "Small",
+            "labelZh": "小",
+            "classes": "px-3 py-2 text-sm"
+          },
+          {
+            "value": "md",
+            "label": "Medium",
+            "labelZh": "中",
+            "classes": "px-4 py-2.5 text-base"
+          },
+          {
+            "value": "lg",
+            "label": "Large",
+            "labelZh": "大",
+            "classes": "px-5 py-3.5 text-lg"
+          }
+        ],
+        "default": "md"
+      }
+    ],
+    "variants": {
+      "default": {
+        "id": "default",
+        "label": "Default",
+        "labelZh": "默认",
+        "classes": [
+          "shadow-[2px_2px_0px_0px_#1a1a2e]"
+        ]
+      },
+      "red": {
+        "id": "red",
+        "label": "Red",
+        "labelZh": "红色",
+        "classes": [
+          "border-[#e63946]",
+          "shadow-[2px_2px_0px_0px_#e63946]"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "placeholder",
+        "label": "Placeholder",
+        "labelZh": "占位符",
+        "required": false,
+        "default": "Type something...",
+        "type": "text"
+      }
+    ],
+    "states": {
+      "focus": [
+        "focus:shadow-[3px_3px_0px_0px_#4ea8de]",
+        "focus:border-[#4ea8de]"
+      ],
+      "disabled": [
+        "grayscale cursor-not-allowed"
+      ]
+    }
+  }
+}
+```
+
+## 示例提示词
+
+### SaaS 着陆页
+
+生成 赛璐璐动画风风格的 SaaS 产品着陆页
+
+```
+Create a SaaS landing page using Cel Shading style with hero section, feature grid, testimonials, pricing table, and footer.
+```
+
+### 作品集展示
+
+生成 赛璐璐动画风风格的作品集页面
+
+```
+Create a portfolio showcase page using Cel Shading style with project grid, about section, contact form, and consistent visual language.
+```
+

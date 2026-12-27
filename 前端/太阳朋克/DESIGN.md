@@ -1,331 +1,992 @@
----
-version: 1.0
-name: 太阳朋克-design-analysis
-description: "太阳朋克：浅色界面，画布 #EAE7DB，主色 #3F8F5A，正文色 #1F2A22，标题字体 Fraunces, Georgia, Noto Serif SC, Songti SC, serif，卡片圆角 16px。"
+# 太阳朋克 (Solarpunk)
 
-colors:
-  primary: "#3F8F5A"
-  secondary: "#D9A441"
-  on-primary: "#000000"
-  canvas: "#EAE7DB"
-  surface: "#FBF8EE"
-  hairline: "#82867C"
-  ink: "#1F2A22"
-  muted: "#454D45"
-  faint: "#636A60"
-  black: "#0C110E"
+**Slug**: `solarpunk`
+**分类**: 
+**类型**: visual
+**标签**: 
+**关键词**: 生态未来, 可持续, 绿色科技, 植物, 太阳能, 有机, 自然, 乐观, expressive, bold
 
-typography:
-  display:
-    fontFamily: "Fraunces, Georgia, Noto Serif SC, Songti SC, serif"
-    fontSize: 76px
-    fontWeight: 500
-    lineHeight: 1.05
-    letterSpacing: 0.01em
-  heading:
-    fontFamily: "Fraunces, Georgia, Noto Serif SC, Songti SC, serif"
-    fontSize: 47px
-    fontWeight: 600
-    lineHeight: 1.12
-    letterSpacing: 0.01em
-  title:
-    fontFamily: "Fraunces, Georgia, Noto Serif SC, Songti SC, serif"
-    fontSize: 30px
-    fontWeight: 600
-    lineHeight: 1.22
-    letterSpacing: 0.01em
-  body:
-    fontFamily: "Nunito Sans, system-ui, Noto Sans SC, PingFang SC, sans-serif"
-    fontSize: 17px
-    fontWeight: 400
-    lineHeight: 1.72
-    letterSpacing: 0.01em
-  ui:
-    fontFamily: "Nunito Sans, system-ui, Noto Sans SC, PingFang SC, sans-serif"
-    fontSize: 14px
-    fontWeight: 600
-    lineHeight: 1.2
-    letterSpacing: 0.08em
-  caption:
-    fontFamily: "Nunito Sans, system-ui, Noto Sans SC, PingFang SC, sans-serif"
-    fontSize: 12px
-    fontWeight: 400
-    lineHeight: 1.45
-    letterSpacing: 0.04em
-
-rounded:
-  xs: 4px
-  sm: 8px
-  md: 12px
-  lg: 16px
-  xl: 24px
-  card: 18px
-  full: 9999px
-
-spacing:
-  xxs: 6px
-  xs: 10px
-  sm: 16px
-  md: 24px
-  lg: 32px
-  xl: 48px
-  xxl: 64px
-  xxxl: 96px
-
-components:
-  button-primary:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.ui}"
-    rounded: "{rounded.full}"
-    padding: "16px 32px"
-    minHeight: 56px
-    minWidth: 56px
-  button-secondary:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.ui}"
-    rounded: "{rounded.full}"
-    padding: "16px 32px"
-    minHeight: 56px
-    minWidth: 56px
-  button-ghost:
-    backgroundColor: transparent
-    textColor: "{colors.ink}"
-    typography: "{typography.ui}"
-    rounded: "{rounded.full}"
-    padding: "16px 32px"
-    minHeight: 56px
-    minWidth: 56px
-  icon-button:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.full}"
-    size: 56px
-    minHeight: 56px
-    minWidth: 56px
-  nav-bar:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    typography: "{typography.ui}"
-    height: 64px
-    padding: "0 48px"
-  nav-link:
-    backgroundColor: transparent
-    textColor: "{colors.muted}"
-    typography: "{typography.ui}"
-    padding: "10px 16px"
-    minHeight: 56px
-    minWidth: 56px
-  section-header:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.heading}"
-    padding: "24px 0"
-    minHeight: 56px
-  accent-strip:
-    backgroundColor: "{colors.secondary}"
-    height: 4px
-    rounded: "{rounded.full}"
-  input-field:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    placeholderColor: "{colors.faint}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.body}"
-    rounded: "{rounded.md}"
-    padding: "16px 24px"
-    minHeight: 56px
-  badge:
-    backgroundColor: "{colors.primary}"
-    textColor: "{colors.on-primary}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.full}"
-    padding: "6px 10px"
-  tag:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.muted}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.caption}"
-    rounded: "{rounded.sm}"
-    padding: "6px 10px"
-  card-base:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.body}"
-    rounded: "{rounded.card}"
-    padding: 32px
-  card-feature:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    typography: "{typography.title}"
-    rounded: "{rounded.card}"
-    padding: 48px
-  hero-panel:
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    typography: "{typography.display}"
-    rounded: "{rounded.lg}"
-    padding: "96px 64px"
-  footer:
-    backgroundColor: "{colors.black}"
-    textColor: "{colors.canvas}"
-    typography: "{typography.caption}"
-    padding: "96px 48px"
-  divider:
-    backgroundColor: "{colors.hairline}"
-    height: 1px
-  # ─── Examples (illustrative) — kit-mirror surfaces ───
-  ex-hero-stage:
-    description: "首屏分栏：标题与主视觉并置。"
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.lg}"
-    padding: 64px
-  ex-gallery-card:
-    description: "画廊卡：图像、标题与元数据。"
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.card}"
-    padding: 32px
-  ex-editorial-spread:
-    description: "编辑长文块：窄栏正文与注释。"
-    backgroundColor: "{colors.canvas}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.md}"
-    padding: 48px
-  ex-control-strip:
-    description: "悬浮控制条：少量操作与主按钮。"
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.ink}"
-    borderColor: "{colors.hairline}"
-    rounded: "{rounded.full}"
-    padding: "24px 32px"
 ---
 
-# 太阳朋克 · 太阳朋克-design-analysis
+## 简介
 
-**定位**：强烈的世界观配色；材质纹理（金属/锈/霓虹/植物）；工业或复古符号
+乐观的生态未来主义风格，融合自然与科技的和谐美学。有机曲线、植物元素、温暖渐变、柔和圆角。适合环保、可持续发展、绿色科技产品。
 
-## 颜色
+## 设计理念
 
-| token | 值 | 用途 |
-| --- | --- | --- |
-| primary | #3F8F5A | #3F8F5A 是世界观的核心材质色，#D9A441… |
-| secondary | #D9A441 | 用于次级结构、强调条与对比块面，保持与主色同一温度体系；只作图形层，不承载正文 |
-| on-primary | #000000 | 用于主色底上的文字与图标；对比度 5.29:1，满足 WCAG 正文 4.5:1 阈值 |
-| canvas | #EAE7DB | #EAE7DB 是环境底，#FBF8EE 是仪表/面板；#82867C… |
-| surface | #FBF8EE | 抬起一层的卡片、面板与输入框底色；与 canvas 保持 1.17:1 的视觉分层 |
-| hairline | #82867C | 分隔线、边框与结构线；与 surface 对比度 3.50:1，满足 3:1 非文本边界要求 |
-| ink | #1F2A22 | #1F2A22 是主文字，#454D45 是说明，#636A60… |
-| muted | #454D45 | 次级说明、注释与导航非当前项；与 canvas 对比度 7.06:1 |
-| faint | #636A60 | 占位、元数据与不可用状态；与 surface 对比度 5.25:1 |
-| black | #0C110E | 最深色，用于页脚、深色区块或焦墨式文字 |
+Solarpunk 风格源自对未来的乐观想象，描绘人与自然和谐共存的世界。通过有机曲线、植物元素和温暖色调传递希望与生机。
 
-## 字体
+核心理念：
+- 自然融合：将植物与科技元素有机结合
+- 温暖色调：叶绿、金黄、天蓝构成温暖调色板
+- 有机曲线：使用柔和圆角和流动线条
+- 乐观情感：明亮、清新、充满生命力的视觉语言
 
-字体族：Fraunces, Georgia, Noto Serif SC, Songti SC, serif、Nunito Sans, system-ui, Noto Sans SC, PingFang SC, sans-serif
+设计原则：
+- 视觉一致性：所有组件必须遵循统一的视觉语言，从色彩到字体到间距保持谐调
+- 层次分明：通过颜色深浅、字号大小、留白空间建立清晰的信息层级
+- 交互反馈：每个可交互元素都必须有明确的 hover、active、focus 状态反馈
+- 响应式适配：设计必须在移动端、平板、桌面端上保持一致的体验
+- 无障碍性：确保色彩对比度符合 WCAG 2.1 AA 标准，所有交互元素可键盘访问
 
-| token | 字号 | 字重 | 行高 | 字距 | 用途 |
-| --- | --- | --- | --- | --- | --- |
-| display | 76px | 500 | 1.05 | 0.01em | 首屏/封面标题 |
-| heading | 47px | 600 | 1.12 | 0.01em | 章节标题 |
-| title | 30px | 600 | 1.22 | 0.01em | 卡片/区块标题 |
-| body | 17px | 400 | 1.72 | 0.01em | 正文段落 |
-| ui | 14px | 600 | 1.2 | 0.08em | 按钮、导航与标签 |
-| caption | 12px | 400 | 1.45 | 0.04em | 注释、图注与元数据 |
+## 配色方案
 
-自定义字体不可用时：标题用 Inter / Geist Sans，等宽用 JetBrains Mono。
+- **主色 (Primary)**: `#4ade80`
+- **次色 (Secondary)**: `#fbbf24`
+- **强调色 (Accent)**:
+  - Accent 1: `#38bdf8`
+  - Accent 2: `#a16207`
+  - Accent 3: `#fef3c7`
+  - Accent 4: `#b692ff`
 
-## 间距与布局
+## ✅ 应该做的 (Do's)
 
-间距阶梯：6px / 10px / 16px / 24px / 32px / 48px / 64px / 96px
+- 背景使用温暖浅色 bg-[#fef3c7] 或 bg-green-50
+- 主色调使用叶绿 text-green-400 或 bg-green-400
+- 强调色使用金黄 text-amber-400 或 bg-amber-400
+- 使用大圆角 rounded-2xl 或 rounded-3xl 体现有机感
+- 使用温暖渐变 bg-gradient-to-br from-green-400 to-amber-400
+- 卡片添加植物主题装饰元素
+- 使用柔和阴影 shadow-lg shadow-green-200/50
 
-## 圆角
+## ❌ 不应该做的 (Don'ts)
 
-| token | 值 | 用途 |
-| --- | --- | --- |
-| xs | 4px | 小标签 |
-| sm | 8px | 按钮 |
-| md | 12px | 输入框 |
-| lg | 16px | 面板 |
-| xl | 24px | 大面板 |
-| card | 18px | 标准卡片 |
-| full | 9999px | 圆形仪表按钮 |
+- 禁止使用纯黑背景或暗色主题
+- 禁止使用尖锐直角 rounded-none
+- 禁止使用冷酷工业风元素
+- 禁止使用高对比度霓虹发光效果
+- 禁止使用反乌托邦、废土元素
+- 禁止使用灰暗压抑的配色方案
 
-## 阴影与层级
+## AI 开发规则
 
-| Level | Treatment | Use |
-|---|---|---|
-| 0 | 平面 + 刻线 | 背景、仪表底 |
-| 1 | 内阴影 + 金属边 | 面板、按钮 |
-| Floating | 深阴影 + 局部发光 | 模态、警报 |
+```
+STYLE: Solarpunk
+TYPE: Eco-futurism organic interface
 
-## 组件
+## 必须遵守
 
-| 组件 | 背景 | 文字 | 字体 | 圆角 | 内边距/高度 | 边框 | 用途 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| button-primary | #3F8F5A | #000000 | 14px | 9999px | 16px 32px |  |  |
-| button-secondary | #FBF8EE | #1F2A22 | 14px | 9999px | 16px 32px |  |  |
-| button-ghost | transparent | #1F2A22 | 14px | 9999px | 16px 32px |  |  |
-| icon-button | #FBF8EE | #1F2A22 |  | 9999px |  |  |  |
-| nav-bar | #EAE7DB | #1F2A22 | 14px |  | 0 48px |  |  |
-| nav-link | transparent | #454D45 | 14px |  | 10px 16px |  |  |
-| section-header | #EAE7DB | #1F2A22 | 47px |  | 24px 0 |  |  |
-| accent-strip | #D9A441 |  |  | 9999px | 4px |  |  |
-| input-field | #FBF8EE | #1F2A22 | 17px | 12px | 16px 24px |  |  |
-| badge | #3F8F5A | #000000 | 12px | 9999px | 6px 10px |  |  |
-| tag | #FBF8EE | #454D45 | 12px | 8px | 6px 10px |  |  |
-| card-base | #FBF8EE | #1F2A22 | 17px | 18px | 32px |  |  |
-| card-feature | #EAE7DB | #1F2A22 | 30px | 18px | 48px |  |  |
-| hero-panel | #EAE7DB | #1F2A22 | 76px | 16px | 96px 64px |  |  |
-| footer | #0C110E | #EAE7DB | 12px |  | 96px 48px |  |  |
-| divider | #82867C |  |  |  | 1px |  |  |
-| ex-hero-stage | #EAE7DB | #1F2A22 |  | 16px | 64px |  |  |
-| ex-gallery-card | #FBF8EE | #1F2A22 |  | 18px | 32px |  |  |
-| ex-editorial-spread | #EAE7DB | #1F2A22 |  | 12px | 48px |  |  |
-| ex-control-strip | #FBF8EE | #1F2A22 |  | 9999px | 24px 32px |  |  |
+- 背景使用温暖浅色 bg-[#fef3c7] 或 bg-green-50
+- 主色调使用叶绿 text-green-400 或 bg-green-400
+- 强调色使用金黄 text-amber-400 或 bg-amber-400
+- 使用大圆角 rounded-2xl 或 rounded-3xl 体现有机感
+- 使用温暖渐变 bg-gradient-to-br from-green-400 to-amber-400
+- 卡片添加植物主题装饰元素
+- 使用柔和阴影 shadow-lg shadow-green-200/50
 
-## 必须
+## 绝对禁止
 
-- 用 #3F8F5A 建立世界观材质
-- 让纹理和做旧细节可见
-- 用等宽字体显示数据
-- 让发光只出现在关键状态
-- 保持仪表之间的机械间隙
-- 用铭牌式标签建立秩序
-- 可交互元素统一使用 56px 的最小高度与最小宽度
-- 用 #82867C 的 3:1 边界表达层级，再辅以 #FBF8EE 与 #EAE7DB 的轻微明度差
+- 禁止使用纯黑背景或暗色主题
+- 禁止使用尖锐直角 rounded-none
+- 禁止使用冷酷工业风元素
+- 禁止使用高对比度霓虹发光效果
+- 禁止使用反乌托邦、废土元素
+- 禁止使用灰暗压抑的配色方案
 
-## 禁止
+COLOR RULES:
+- Primary: Leaf Green (#4ade80)
+- Secondary: Solar Gold (#fbbf24)
+- Accent: Sky Blue (#38bdf8)
+- Background: Warm cream (#fef3c7) or green-50
+- Text: Dark green or gray-800
+- Borders: Green-200 with subtle tint
 
-- 不要让做旧纹理压过文字
-- 不要用过多发光色
-- 不要让所有面板都同样复杂
-- 不要用干净的科技渐变替代材质
-- 不要忽略移动端可读性
-- 不要把世界观细节做成无意义噪声
-- 不要把 9999px 换成与该风格形状体系冲突的胶囊或直角
-- 不要在 #D9A441 强调条上直接排正文；强调条只承担图形层
+SPECIAL EFFECTS:
+- Organic gradient decorations
+- Subtle backdrop blur for depth
+- Hover lift with shadow enhancement
+- Smooth transitions duration-300
 
-## 响应式
+## Animation & Interaction Rules
 
-| 断点 | 宽度 | 变化 |
-| --- | --- | --- |
-| Mobile | < 640px | 单列仪表，减少装饰，标题 32–40px |
-| Tablet | 640–1023px | 双栏面板，仪表简化 |
-| Laptop | 1024–1439px | 完整驾驶舱布局 |
-| Desktop | ≥ 1440px | 内容锁定 1440px |
+- Phototropic Lift: 元素悬停时以上浮加微倾斜模拟向光生长，幅度保持轻微避免失稳。
+- Solar Flare: 主按钮 hover 时从绿色向暖金提亮，并释放更大暖色光晕。
+- Organic Unfolding: 装饰斑块和叶形元素用较长时长展开，推荐 duration-700 与 ease-in-out。
+- Soft Glass Resonance: active 状态优先通过透明度和阴影密度变化反馈，不使用机械硬压感。
+```
 
-## 其他参数
+## 全局 CSS
 
-- Spacing base: 2px（由八个 spacing token 的最大公约数推导
-- 最大宽度 1440–1600px
+```css
+/* Solarpunk Global Styles */
+@layer base {
+  body {
+    @apply bg-[#f0fdf4] text-gray-800 antialiased;
+    background-image:
+      radial-gradient(circle at 20% 80%, rgba(74, 222, 128, 0.08) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, rgba(251, 191, 36, 0.06) 0%, transparent 50%);
+  }
+
+  h1, h2, h3 {
+    @apply text-green-800;
+  }
+
+  ::selection {
+    @apply bg-green-200 text-green-900;
+  }
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-1deg); }
+  50% { transform: rotate(1deg); }
+}
+/* Solarpunk Design Tokens */
+:root {
+  --solarpunk-primary: #4ade80;
+  --solarpunk-secondary: #fbbf24;
+  --solarpunk-accent: #38bdf8;
+  --solarpunk-glow: rgba(74, 222, 128, 0.3);
+}
+
+.solarpunk-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.solarpunk-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background: linear-gradient(135deg, rgba(74, 222, 128, 0.05), transparent);
+  pointer-events: none;
+}
+
+.solarpunk-card:hover::before {
+  opacity: 1;
+}
+
+.solarpunk-frosted {
+  backdrop-filter: blur(12px) saturate(180%);
+  -webkit-backdrop-filter: blur(12px) saturate(180%);
+  background: rgba(74, 222, 128, 0.08);
+}
+
+.solarpunk-accent-corner {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 2rem), calc(100% - 2rem) 100%, 0 100%);
+}
+
+.solarpunk-animate-in {
+  animation: solarpunk-fade-in 0.5s ease-out both;
+}
+
+.solarpunk-focus { outline: 2px solid var(--solarpunk-primary, currentColor); outline-offset: 2px; }
+```
+
+## 组件示例
+
+### 按钮
+
+Solarpunk 风格的有机自然按钮
+
+```jsx
+// Leaf Primary
+<button className="px-6 py-3 bg-gradient-to-r from-green-400 to-emerald-500 text-white rounded-2xl shadow-[0_8px_20px_rgba(52,211,153,0.3)] hover:from-amber-400 hover:to-yellow-500 hover:shadow-[0_12px_32px_rgba(251,191,36,0.4)] hover:-translate-y-1 hover:rotate-1 active:scale-95 active:opacity-95 transition-all duration-500 ease-out font-medium">
+  Grow Together
+</button>
+
+// Solar Gold
+<button className="px-6 py-3 bg-gradient-to-r from-amber-400 to-yellow-500 text-amber-900 rounded-2xl shadow-[0_8px_20px_rgba(251,191,36,0.3)] hover:from-yellow-300 hover:to-amber-400 hover:shadow-[0_14px_34px_rgba(251,191,36,0.45)] hover:-translate-y-1 hover:-rotate-1 active:scale-95 active:opacity-95 transition-all duration-500 ease-out font-medium">
+  Harvest Energy
+</button>
+
+// Outline Organic
+<button className="px-6 py-3 bg-white/50 backdrop-blur-sm border-2 border-green-400 text-green-600 rounded-2xl hover:bg-green-50/80 hover:shadow-[0_10px_24px_rgba(74,222,128,0.28)] hover:-translate-y-0.5 active:opacity-90 transition-all duration-500 ease-out font-medium">
+  Explore Nature
+</button>
+```
+
+### 卡片
+
+Solarpunk 风格的自然生态卡片
+
+```jsx
+<div className="group bg-white/80 backdrop-blur-sm border border-green-200 rounded-3xl p-6 shadow-lg shadow-green-100/50 hover:shadow-[0_20px_48px_rgba(52,211,153,0.24)] hover:-translate-y-2 hover:rotate-1 hover:scale-[1.01] transition-all duration-700 ease-in-out relative overflow-hidden">
+  {/* Organic decoration */}
+  <div className="absolute top-0 right-0 w-24 h-24 bg-gradient-to-bl from-green-100 to-transparent rounded-bl-full scale-100 group-hover:scale-150 group-hover:from-amber-200/70 transition-all duration-700 ease-in-out" />
+
+  <div className="relative">
+    <div className="flex items-center gap-3 mb-4">
+      <div className="w-8 h-8 rounded-full bg-gradient-to-br from-green-400 to-emerald-500 flex items-center justify-center group-hover:from-amber-400 group-hover:to-yellow-500 transition-colors duration-500">
+        <Leaf className="w-4 h-4 text-white" />
+      </div>
+      <h3 className="text-green-700 font-semibold text-sm uppercase tracking-wide group-hover:text-amber-700 transition-colors duration-500">Eco Module</h3>
+    </div>
+    <h4 className="text-gray-800 text-xl font-bold mb-3">
+      Solar Garden
+    </h4>
+    <p className="text-gray-600 leading-relaxed">
+      A harmonious blend of sustainable technology and living greenery.
+    </p>
+  </div>
+</div>
+```
+
+### 输入框
+
+Solarpunk 风格的输入框
+
+```jsx
+<div className="space-y-2">
+  <label className="block text-green-700 font-medium text-sm">Seed Name</label>
+  <div className="relative">
+    <input
+      type="text"
+      className="w-full px-4 py-3 bg-white/80 backdrop-blur-sm border border-green-200 rounded-2xl text-gray-800 placeholder:text-green-300 focus:outline-none focus:border-green-400 focus:shadow-lg focus:shadow-green-200/40 transition-all duration-300"
+      placeholder="Enter your seed name..."
+    />
+    <div className="absolute right-3 top-1/2 -translate-y-1/2">
+      <Sprout className="w-5 h-5 text-green-400" />
+    </div>
+  </div>
+</div>
+```
+
+## Design Tokens
+
+```json
+{
+  "border": {
+    "width": "border",
+    "color": "border-green-200",
+    "radius": "rounded-2xl",
+    "style": "border-solid"
+  },
+  "shadow": {
+    "sm": "shadow-md shadow-green-100/40",
+    "md": "shadow-lg shadow-green-200/40",
+    "lg": "shadow-xl shadow-green-200/50",
+    "none": "shadow-none",
+    "hover": "shadow-xl shadow-green-300/50",
+    "focus": "shadow-lg shadow-green-200/40",
+    "colored": {
+      "green": "shadow-lg shadow-green-300/50",
+      "amber": "shadow-lg shadow-amber-300/50",
+      "sky": "shadow-lg shadow-sky-300/50"
+    }
+  },
+  "interaction": {
+    "transition": "transition-all duration-300",
+    "active": "active:scale-95",
+    "hoverScale": "hover:scale-105"
+  },
+  "typography": {
+    "heading": "font-bold",
+    "body": "font-sans",
+    "mono": "font-mono",
+    "sizes": {
+      "hero": "text-4xl md:text-6xl lg:text-8xl",
+      "h1": "text-3xl md:text-5xl",
+      "h2": "text-2xl md:text-3xl",
+      "h3": "text-xl md:text-2xl",
+      "body": "text-sm md:text-base",
+      "small": "text-xs"
+    }
+  },
+  "spacing": {
+    "section": "py-16 md:py-24",
+    "container": "px-4 md:px-8",
+    "card": "p-6",
+    "gap": {
+      "sm": "gap-4",
+      "md": "gap-6",
+      "lg": "gap-8"
+    }
+  },
+  "colors": {
+    "background": {
+      "primary": "bg-[#f0fdf4]",
+      "secondary": "bg-[#fef3c7]",
+      "accent": [
+        "bg-green-400",
+        "bg-amber-400",
+        "bg-sky-400"
+      ]
+    },
+    "text": {
+      "primary": "text-gray-800",
+      "secondary": "text-green-700",
+      "muted": "text-gray-500"
+    },
+    "button": {
+      "primary": "bg-gradient-to-r from-green-400 to-emerald-500 text-white",
+      "secondary": "bg-transparent text-green-600 border-2 border-green-400",
+      "danger": "bg-red-400 text-white shadow-lg shadow-red-200/50"
+    }
+  },
+  "forbidden": {
+    "classes": [
+      "bg-black",
+      "bg-gray-950",
+      "bg-gray-900",
+      "bg-[#0a0a0f]",
+      "rounded-none",
+      "rounded-sm",
+      "text-cyan-400",
+      "shadow-[0_0_20px"
+    ],
+    "patterns": [
+      "^bg-gray-9",
+      "^bg-black",
+      "^rounded-none",
+      "^rounded-sm$",
+      "shadow-\\[0_0_\\d+px_rgba"
+    ],
+    "reasons": {
+      "bg-black": "Solarpunk uses warm, light backgrounds only",
+      "bg-gray-950": "Dark backgrounds violate the optimistic eco aesthetic",
+      "rounded-none": "Use organic rounded corners (rounded-2xl or rounded-3xl)",
+      "rounded-sm": "Corners too sharp for organic Solarpunk style"
+    }
+  },
+  "required": {
+    "button": [
+      "rounded-2xl",
+      "font-medium",
+      "transition-all",
+      "duration-300"
+    ],
+    "card": [
+      "bg-white/80",
+      "border",
+      "border-green-200",
+      "rounded-3xl"
+    ],
+    "input": [
+      "bg-white/80",
+      "border",
+      "border-green-200",
+      "rounded-2xl",
+      "text-gray-800",
+      "focus:border-green-400",
+      "focus:shadow-lg",
+      "focus:shadow-green-200/40"
+    ]
+  }
+}
+```
+
+## Component Recipes
+
+```json
+{
+  "button": {
+    "id": "button",
+    "name": "Button",
+    "nameZh": "按钮",
+    "description": "Organic button with warm gradients, large rounded corners and nature-inspired styling",
+    "skeleton": {
+      "element": "button",
+      "baseClasses": [
+        "font-medium",
+        "rounded-2xl",
+        "transition-all duration-300"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "size",
+        "label": "Size",
+        "labelZh": "尺寸",
+        "type": "select",
+        "options": [
+          {
+            "value": "sm",
+            "label": "Small",
+            "labelZh": "小",
+            "classes": "px-3 py-1.5 text-sm"
+          },
+          {
+            "value": "md",
+            "label": "Medium",
+            "labelZh": "中",
+            "classes": "px-4 py-2 md:px-6 md:py-3 text-sm md:text-base"
+          },
+          {
+            "value": "lg",
+            "label": "Large",
+            "labelZh": "大",
+            "classes": "px-6 py-3 md:px-8 md:py-4 text-base md:text-lg"
+          }
+        ],
+        "default": "md"
+      },
+      {
+        "id": "fullWidth",
+        "label": "Full Width",
+        "labelZh": "全宽",
+        "type": "boolean",
+        "default": false,
+        "trueClasses": "w-full"
+      }
+    ],
+    "variants": {
+      "primary": {
+        "id": "primary",
+        "label": "Primary",
+        "labelZh": "主要",
+        "classes": [
+          "bg-gradient-to-r from-green-400 to-emerald-500 text-white",
+          "shadow-lg shadow-green-300/40"
+        ]
+      },
+      "secondary": {
+        "id": "secondary",
+        "label": "Secondary",
+        "labelZh": "次要",
+        "classes": [
+          "bg-gradient-to-r from-amber-400 to-yellow-500 text-amber-900",
+          "shadow-lg shadow-amber-300/40"
+        ]
+      },
+      "outline": {
+        "id": "outline",
+        "label": "Outline",
+        "labelZh": "轮廓",
+        "classes": [
+          "bg-transparent text-green-600",
+          "border-2 border-green-400"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "icon",
+        "label": "Icon",
+        "labelZh": "图标",
+        "required": false,
+        "type": "icon"
+      },
+      {
+        "id": "label",
+        "label": "Label",
+        "labelZh": "文字",
+        "required": true,
+        "default": "Click Me",
+        "type": "text"
+      }
+    ],
+    "states": {
+      "hover": [
+        "hover:shadow-xl hover:shadow-green-300/50",
+        "hover:scale-105"
+      ],
+      "active": [
+        "active:scale-[0.98]"
+      ],
+      "disabled": [
+        "opacity-50 cursor-not-allowed"
+      ]
+    }
+  },
+  "card": {
+    "id": "card",
+    "name": "Card",
+    "nameZh": "卡片",
+    "description": "Organic card with warm background, plant-themed decorations and soft shadows",
+    "skeleton": {
+      "element": "div",
+      "baseClasses": [
+        "bg-white/80",
+        "backdrop-blur-sm",
+        "border border-green-200",
+        "rounded-3xl",
+        "transition-all duration-300"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "padding",
+        "label": "Padding",
+        "labelZh": "内边距",
+        "type": "select",
+        "options": [
+          {
+            "value": "sm",
+            "label": "Small",
+            "labelZh": "小",
+            "classes": "p-3 md:p-4"
+          },
+          {
+            "value": "md",
+            "label": "Medium",
+            "labelZh": "中",
+            "classes": "p-4 md:p-6"
+          },
+          {
+            "value": "lg",
+            "label": "Large",
+            "labelZh": "大",
+            "classes": "p-6 md:p-8"
+          }
+        ],
+        "default": "md"
+      },
+      {
+        "id": "interactive",
+        "label": "Interactive",
+        "labelZh": "可交互",
+        "type": "boolean",
+        "default": true,
+        "trueClasses": "hover:-translate-y-1 cursor-pointer"
+      }
+    ],
+    "variants": {
+      "default": {
+        "id": "default",
+        "label": "Default",
+        "labelZh": "默认",
+        "classes": [
+          "shadow-lg shadow-green-100/50"
+        ]
+      },
+      "golden": {
+        "id": "golden",
+        "label": "Golden",
+        "labelZh": "金色",
+        "classes": [
+          "border-amber-200",
+          "shadow-lg shadow-amber-100/50"
+        ]
+      },
+      "sky": {
+        "id": "sky",
+        "label": "Sky",
+        "labelZh": "天空",
+        "classes": [
+          "border-sky-200",
+          "shadow-lg shadow-sky-100/50"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "title",
+        "label": "Title",
+        "labelZh": "标题",
+        "required": false,
+        "default": "Card Title",
+        "type": "text"
+      },
+      {
+        "id": "children",
+        "label": "Content",
+        "labelZh": "内容",
+        "required": true,
+        "default": "Card content goes here",
+        "type": "children"
+      }
+    ],
+    "states": {
+      "hover": [
+        "hover:shadow-xl hover:shadow-green-200/40",
+        "hover:border-green-300"
+      ]
+    }
+  },
+  "input": {
+    "id": "input",
+    "name": "Input",
+    "nameZh": "输入框",
+    "description": "Organic input with warm background, green focus glow and nature-inspired styling",
+    "skeleton": {
+      "element": "input",
+      "baseClasses": [
+        "w-full",
+        "bg-white/80",
+        "backdrop-blur-sm",
+        "border border-green-200",
+        "rounded-2xl",
+        "text-gray-800",
+        "placeholder:text-green-300",
+        "focus:outline-none",
+        "transition-all duration-300"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "size",
+        "label": "Size",
+        "labelZh": "尺寸",
+        "type": "select",
+        "options": [
+          {
+            "value": "sm",
+            "label": "Small",
+            "labelZh": "小",
+            "classes": "px-2 py-1.5 text-sm"
+          },
+          {
+            "value": "md",
+            "label": "Medium",
+            "labelZh": "中",
+            "classes": "px-3 py-2 md:px-4 md:py-3 text-sm md:text-base"
+          },
+          {
+            "value": "lg",
+            "label": "Large",
+            "labelZh": "大",
+            "classes": "px-4 py-3 md:px-5 md:py-4 text-base md:text-lg"
+          }
+        ],
+        "default": "md"
+      }
+    ],
+    "variants": {
+      "default": {
+        "id": "default",
+        "label": "Default",
+        "labelZh": "默认",
+        "classes": []
+      },
+      "golden": {
+        "id": "golden",
+        "label": "Golden",
+        "labelZh": "金色",
+        "classes": [
+          "border-amber-200",
+          "text-amber-800",
+          "placeholder:text-amber-300"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "placeholder",
+        "label": "Placeholder",
+        "labelZh": "占位符",
+        "required": false,
+        "default": "Type here...",
+        "type": "text"
+      }
+    ],
+    "states": {
+      "focus": [
+        "focus:border-green-400",
+        "focus:shadow-lg focus:shadow-green-200/40"
+      ],
+      "disabled": [
+        "opacity-50 cursor-not-allowed bg-gray-100"
+      ]
+    }
+  },
+  "leafPanel": {
+    "id": "leafPanel",
+    "name": "Leaf Panel",
+    "nameZh": "叶片面板",
+    "description": "Panel with organic leaf-shaped border and nature-inspired styling",
+    "skeleton": {
+      "element": "div",
+      "baseClasses": [
+        "bg-white/80",
+        "backdrop-blur-sm",
+        "border border-green-300",
+        "rounded-[60%_40%_70%_30%/40%_60%_30%_70%]",
+        "bg-[linear-gradient(135deg,rgba(34,197,94,0.05)_0%,transparent_50%,rgba(34,197,94,0.03)_100%)]",
+        "transition-all duration-300"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "padding",
+        "label": "Padding",
+        "labelZh": "内边距",
+        "type": "select",
+        "options": [
+          {
+            "value": "sm",
+            "label": "Small",
+            "labelZh": "小",
+            "classes": "p-3 md:p-4"
+          },
+          {
+            "value": "md",
+            "label": "Medium",
+            "labelZh": "中",
+            "classes": "p-4 md:p-6"
+          },
+          {
+            "value": "lg",
+            "label": "Large",
+            "labelZh": "大",
+            "classes": "p-6 md:p-8"
+          }
+        ],
+        "default": "md"
+      }
+    ],
+    "variants": {
+      "default": {
+        "id": "default",
+        "label": "Default",
+        "labelZh": "默认",
+        "classes": [
+          "shadow-lg shadow-green-100/50"
+        ]
+      },
+      "lush": {
+        "id": "lush",
+        "label": "Lush",
+        "labelZh": "茂盛",
+        "classes": [
+          "bg-gradient-to-br from-green-50 to-emerald-50",
+          "border-emerald-400",
+          "shadow-lg shadow-emerald-100/50",
+          "rounded-[70%_30%_60%_40%/30%_70%_40%_60%]"
+        ]
+      },
+      "minimal": {
+        "id": "minimal",
+        "label": "Minimal",
+        "labelZh": "简约",
+        "classes": [
+          "bg-white/60",
+          "border-green-200",
+          "shadow-sm",
+          "rounded-[50%_50%_50%_50%/60%_60%_40%_40%]"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "title",
+        "label": "Title",
+        "labelZh": "标题",
+        "required": false,
+        "default": "Panel Title",
+        "type": "text"
+      },
+      {
+        "id": "children",
+        "label": "Content",
+        "labelZh": "内容",
+        "required": true,
+        "default": "Panel content goes here",
+        "type": "children"
+      }
+    ],
+    "states": {
+      "hover": [
+        "hover:shadow-xl hover:shadow-green-200/40",
+        "hover:border-green-400"
+      ]
+    }
+  },
+  "solarProgress": {
+    "id": "solarProgress",
+    "name": "Solar Progress",
+    "nameZh": "太阳能进度条",
+    "description": "Progress bar with solar energy aesthetic and warm gradients",
+    "skeleton": {
+      "element": "div",
+      "baseClasses": [
+        "w-full",
+        "h-4",
+        "rounded-full",
+        "bg-gray-200/60",
+        "overflow-hidden",
+        "border border-green-300/30",
+        "[&>div]:rounded-full",
+        "transition-all duration-500"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "value",
+        "label": "Value",
+        "labelZh": "进度值",
+        "type": "select",
+        "options": [
+          {
+            "value": "25",
+            "label": "25%",
+            "labelZh": "25%",
+            "classes": "[&>div]:w-1/4"
+          },
+          {
+            "value": "50",
+            "label": "50%",
+            "labelZh": "50%",
+            "classes": "[&>div]:w-1/2"
+          },
+          {
+            "value": "75",
+            "label": "75%",
+            "labelZh": "75%",
+            "classes": "[&>div]:w-3/4"
+          },
+          {
+            "value": "100",
+            "label": "100%",
+            "labelZh": "100%",
+            "classes": "[&>div]:w-full"
+          }
+        ],
+        "default": "50"
+      }
+    ],
+    "variants": {
+      "solar": {
+        "id": "solar",
+        "label": "Solar",
+        "labelZh": "太阳能",
+        "classes": [
+          "[&>div]:bg-[repeating-linear-gradient(90deg,#f59e0b_0px,#f59e0b_18px,#1a1a1a_18px,#1a1a1a_20px)]",
+          "shadow-inner shadow-amber-100"
+        ]
+      },
+      "wind": {
+        "id": "wind",
+        "label": "Wind",
+        "labelZh": "风能",
+        "classes": [
+          "[&>div]:bg-[repeating-linear-gradient(90deg,#38bdf8_0px,#38bdf8_18px,#1a1a1a_18px,#1a1a1a_20px)]",
+          "shadow-inner shadow-sky-100"
+        ]
+      },
+      "water": {
+        "id": "water",
+        "label": "Water",
+        "labelZh": "水能",
+        "classes": [
+          "[&>div]:bg-[repeating-linear-gradient(90deg,#22c55e_0px,#22c55e_18px,#1a1a1a_18px,#1a1a1a_20px)]",
+          "shadow-inner shadow-green-100"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "children",
+        "label": "Content",
+        "labelZh": "内容",
+        "required": false,
+        "type": "children"
+      }
+    ],
+    "states": {}
+  },
+  "ecoAlert": {
+    "id": "ecoAlert",
+    "name": "Eco Alert",
+    "nameZh": "生态提示",
+    "description": "Alert component with eco-friendly nature aesthetic",
+    "skeleton": {
+      "element": "div",
+      "baseClasses": [
+        "relative",
+        "bg-white/80",
+        "backdrop-blur-sm",
+        "border-l-0",
+        "rounded-r-2xl",
+        "pl-5",
+        "p-4 md:p-5",
+        "before:content-[''] before:absolute before:left-0 before:top-0 before:bottom-0 before:w-1 before:bg-gradient-to-b before:from-green-500 before:via-emerald-400 before:to-sky-400 before:rounded-full",
+        "transition-all duration-300"
+      ]
+    },
+    "parameters": [
+      {
+        "id": "visible",
+        "label": "Visible",
+        "labelZh": "可见",
+        "type": "boolean",
+        "default": true,
+        "trueClasses": "opacity-100",
+        "falseClasses": "opacity-0"
+      }
+    ],
+    "variants": {
+      "info": {
+        "id": "info",
+        "label": "Info",
+        "labelZh": "信息",
+        "classes": [
+          "border-sky-400",
+          "bg-sky-50/80",
+          "text-sky-800",
+          "before:from-sky-400 before:via-sky-500 before:to-blue-400"
+        ]
+      },
+      "growth": {
+        "id": "growth",
+        "label": "Growth",
+        "labelZh": "成长",
+        "classes": [
+          "border-green-500",
+          "bg-green-50/80",
+          "text-green-800",
+          "before:from-green-500 before:via-emerald-400 before:to-green-600"
+        ]
+      },
+      "warning": {
+        "id": "warning",
+        "label": "Warning",
+        "labelZh": "警告",
+        "classes": [
+          "border-amber-400",
+          "bg-amber-50/80",
+          "text-amber-800",
+          "before:from-amber-400 before:via-yellow-500 before:to-orange-400"
+        ]
+      }
+    },
+    "slots": [
+      {
+        "id": "title",
+        "label": "Title",
+        "labelZh": "标题",
+        "required": false,
+        "default": "Alert Title",
+        "type": "text"
+      },
+      {
+        "id": "message",
+        "label": "Message",
+        "labelZh": "消息",
+        "required": true,
+        "default": "Alert message goes here",
+        "type": "text"
+      }
+    ],
+    "states": {
+      "hover": [
+        "hover:shadow-md hover:shadow-green-100/30"
+      ]
+    }
+  }
+}
+```
+
+## 示例提示词
+
+### 生态仪表盘
+
+生成太阳朋克风格的绿色能源仪表盘
+
+```
+Create an eco dashboard using Solarpunk style:
+- Light warm background with organic gradient accents
+- Cards with rounded-3xl corners and green borders
+- Energy stats with leaf green and solar gold colors
+- Plant-themed icons (Leaf, Sun, Sprout) from Lucide
+- Progress bars with green-to-amber gradients
+- Hover effects with shadow enhancement
+```
+
+### SaaS 着陆页
+
+生成 太阳朋克风格的 SaaS 产品着陆页
+
+```
+Create a SaaS landing page using Solarpunk style with hero section, feature grid, testimonials, pricing table, and footer.
+```
+
+### 作品集展示
+
+生成 太阳朋克风格的作品集页面
+
+```
+Create a portfolio showcase page using Solarpunk style with project grid, about section, contact form, and consistent visual language.
+```
+
