@@ -26,7 +26,7 @@
 
 ```
 /
-├── SKILL.md                    # 路由表，先读这个
+├── WL-Design.md                # 路由表，先读这个
 ├── 2D视频/
 │   ├── 2D-Video-Design.md      # 基础方法论
 │   ├── 包豪斯/DESIGN.md
@@ -64,15 +64,15 @@
 
 双层：每个领域一份**基础方法论文档**（思维方式、工作流程、自我批判），每个风格一份 **`DESIGN.md`**（可执行参数）。
 
-前端多一级（四级）：`SKILL.md` → `前端/Frontend-design.md` → `前端/场景/<场景>.md` → `前端/<风格名>/DESIGN.md`。原 418 行的基础文档按场景拆开，做落地页不必读游戏手感，做后台不必读营销节奏。跨场景的工艺标准另放三份按需读的文档：`设计观念.md`（四种访客模式、工艺底线、拒绝清单、九个调整方向、评审与收尾）、`工艺规范.md`（节奏 token、排印、颜色、组件、表单、无障碍、门控清单）、`评审与概念.md`（概念法与美术方向、Awwwards 式评分与 `/jury` 盲评）。
+前端多一级（四级）：`WL-Design.md` → `前端/Frontend-design.md` → `前端/场景/<场景>.md` → `前端/<风格名>/DESIGN.md`。原 418 行的基础文档按场景拆开，做落地页不必读游戏手感，做后台不必读营销节奏。跨场景的工艺标准另放三份按需读的文档：`设计观念.md`（四种访客模式、工艺底线、拒绝清单、九个调整方向、评审与收尾）、`工艺规范.md`（节奏 token、排印、颜色、组件、表单、无障碍、门控清单）、`评审与概念.md`（概念法与美术方向、Awwwards 式评分与 `/jury` 盲评）。
 
-动效是另一套入口：`SKILL.md` → `动效/Animation_Effect_Design.MD` → `动效/<动效名>/DESIGN.md` + `example.html`。目录名用英文 slug（如 `Account_menu`、`Activity_rings_that_lap`），中英文混杂时可先按目录名、再按 `ID` / `Category` / `Tags` 正文反查。`DESIGN.md` 与 `example.html` 都没覆盖的决策（该不该动、工具、曲线、时长、退场、编排、手势）按需读 `动效/动效原则.md`。
+动效是另一套入口：`WL-Design.md` → `动效/Animation_Effect_Design.MD` → `动效/<动效名>/DESIGN.md` + `example.html`。目录名用英文 slug（如 `Account_menu`、`Activity_rings_that_lap`），中英文混杂时可先按目录名、再按 `ID` / `Category` / `Tags` 正文反查。`DESIGN.md` 与 `example.html` 都没覆盖的决策（该不该动、工具、曲线、时长、退场、编排、手势）按需读 `动效/动效原则.md`。
 
 ## 怎么用
 
-**人**：读 [SKILL.md](SKILL.md) 第一节的领域表，确定领域；读基础方法论拿到判断框架，再打开具体风格的 `DESIGN.md` 取参数。两者都要。
+**人**：读 [WL-Design.md](WL-Design.md) 第一节的领域表，确定领域；读基础方法论拿到判断框架，再打开具体风格的 `DESIGN.md` 取参数。两者都要。
 
-**AI**：把 `SKILL.md` 当入口。它规定了领域判定、风格定位命令、六类规格书各自的读法、冲突与缺失处理，以及交付前自查。不要跳过它直接读风格文档——同名风格跨领域重复，选错领域会套错整套参数。前端按四级走：先读 `Frontend-design.md` 的规范值，再按任务读一份 `场景/` 文档，最后只取 `DESIGN.md` 里该场景用得到的字段。动效按 `Animation_Effect_Design.MD` 走：先确认动效名、列目录定位，再同读 `DESIGN.md`（参数规格）与 `example.html`（结构与手感基准）。
+**AI**：把 `WL-Design.md` 当入口。它规定了领域判定、风格定位命令、六类规格书各自的读法、冲突与缺失处理，以及交付前自查。不要跳过它直接读风格文档——同名风格跨领域重复，选错领域会套错整套参数。前端按四级走：先读 `Frontend-design.md` 的规范值，再按任务读一份 `场景/` 文档，最后只取 `DESIGN.md` 里该场景用得到的字段。动效按 `Animation_Effect_Design.MD` 走：先确认动效名、列目录定位，再同读 `DESIGN.md`（参数规格）与 `example.html`（结构与手感基准）。
 
 两条通用规则：
 
@@ -123,7 +123,7 @@ for d in 2D视频 3D 3D视频 前端 写作 动效; do echo "$d $(find "$d" -min
 这些是现状，不是笔误，读的时候留个心：
 
 - **3D 视频有两代模板。** 200 份用 `ST-001`–`ST-200` 编号、带 `家族` 字段，章节是 `0. 概览` / `1. 风格定位` / `8. 拍摄与镜头语言` / `9. 分镜示例` / `10. 参数速查` / `12. 禁止事项`；另外 196 份用纯数字编号（如 `178`）、标注 `统一模板：3D-VIDEO-DESIGN-v1`，章节是 `0. 风格速览` / `1. 视觉风格` / `8. 分镜节奏模板（8 秒闭环）` / `9. AI 视频提示词模板` / `10. 质量验收清单` / `11. 禁忌与常见误区`。两代都是十四节，编号体系和章节名都不同，参数位置也随之变化，按编号找风格时两种都要能读。
-- **基础文档正文自引旧文件名。** `2D-Video-Design.md` 自称 `2D-video-design.md`，`3D-Design.md` 自称 `3D-design.md`，`3D-Video-Design.md` 自称 `Skill.md`。实际路径以 `SKILL.md` 的表为准。
+- **基础文档正文自引旧文件名。** `2D-Video-Design.md` 自称 `2D-video-design.md`，`3D-Design.md` 自称 `3D-design.md`，`3D-Video-Design.md` 自称 `Skill.md`。实际路径以 `WL-Design.md` 的表为准。
 - **前端 `version` 字段混用。** 832 份 `"alpha"`、470 份 `1.0`；`name` 字段现已全部补齐。
 - **同名风格跨领域并存。** `包豪斯`、`赛博朋克` 在 `2D视频/` 和 `前端/` 下各有一套，参数并不相同。`蒸汽波` 在前端还有 `蒸汽波（314）` 这样的编号后缀版本。
 - **动效规格书没有 YAML 参数表。** 它沿用 Lucian UX/UI Prompt 的原始 HTML 注释头，时长、缓动、幅度等数值只存在于 `DESIGN.md` / `example.html` 的 CSS 与 JS 里，且依赖 `--ux-*` 变量（`tokens.css`），直接拷贝前需先把变量映射到项目主题。
@@ -172,7 +172,7 @@ Ui-Ux-Pro-Max-Skill:[仓库链接](https://github.com/nextlevelbuilder/ui-ux-pro
 
 Lucian UX/UI Prompt:[仓库链接](https://github.com/Seokwoooo/lucian-uxui-prompt).（`动效/` 目录 480 套动效规格书与示例来源于此，MIT License，作者 Seokwoooo）
 
-Chris-Skills:[仓库链接](https://github.com/tinydesign-wq/chris-skills).（SKILL.md 四条通用设计理念的来源：统一间距、视觉降噪、图标与图表、字体与文案）
+Chris-Skills:[仓库链接](https://github.com/tinydesign-wq/chris-skills).（WL-Design.md 四条通用设计理念的来源：统一间距、视觉降噪、图标与图表、字体与文案）
 
 Impeccable:[仓库链接](https://github.com/pbakaus/impeccable).（`前端/设计观念.md` 的来源：四种访客模式、工艺底线、拒绝清单、九个调整方向、评审标准与收尾加固流程；Apache-2.0，作者 pbakaus）
 
