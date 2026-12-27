@@ -170,6 +170,8 @@ Ui-Ux-Pro-Max-Skill:[仓库链接](https://github.com/nextlevelbuilder/ui-ux-pro
 
 Lucian UX/UI Prompt:[仓库链接](https://github.com/Seokwoooo/lucian-uxui-prompt).（`动效/` 目录 480 套动效规格书与示例来源于此，MIT License，作者 Seokwoooo）
 
+Chris-Skills:[仓库链接](https://github.com/tinydesign-wq/chris-skills).（SKILL.md 四条通用设计理念的来源：统一间距、视觉降噪、图标与图表、字体与文案）
+
 ## 联系方式
 
 邮箱：3751385729@qq.com
