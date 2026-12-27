@@ -44,7 +44,7 @@ ls "$LIB/前端"
 
 `2D 视频` 与 `动效` 的边界：网页里的 2D 动态视频、动效排版、Canvas/SVG 动画走 `2D视频/`；界面里的微交互、组件状态变化、按钮/菜单/卡片/图表/滚动/文字动效走 `动效/`。拿不准时把需求里的关键词与两边目录各查一次，再定。
 
-前端比其他领域多一级：`前端/Frontend-design.md`（协议与唯一规范值）先按任务指向 `前端/场景/` 下四份之一（营销落地页 / 应用界面 / 内容与文档站 / 游戏界面），再进 `前端/<风格名>/DESIGN.md` 取参数。只读当前场景那一份，不要把四份都加载。
+前端比其他领域多一级：`前端/Frontend-design.md`（协议与唯一规范值）先按任务指向 `前端/场景/` 下四份之一（营销落地页 / 应用界面 / 内容与文档站 / 游戏界面），再进 `前端/<风格名>/DESIGN.md` 取参数。只读当前场景那一份，不要把四份都加载。跨场景的工艺底线、拒绝清单、评审与收尾规则在 `前端/设计观念.md`，做新页面、改稿、评审或收尾时按需读对应节。
 
 基础文档正文里有旧文件名（`Skill.md`、`2D-video-design.md`、`3D-design.md`），实际路径以上表为准。
 
@@ -90,7 +90,7 @@ cd "$LIB" && for d in 2D视频 3D 3D视频 前端 写作 动效; do echo "$d $(f
 | 2D 视频 | 中文 Markdown + 表格 | `文档信息` 表（编号 `2DV-xxx`、风格分组、关键词、基准帧率） | 色彩系统、动效时长、字体、间距各章 |
 | 3D 资产 | YAML front matter + 速读 | 文末 `速读`（中文摘要，7 行内看完） | `geometry` `materials` `dimensions` `animation` `export` `constraints` |
 | 3D 视频 | 中文规格书，十四节 | ST 组：`0. 概览` 表 + 一句话定位；纯数字组：`0. 风格速览` | ST 组汇总在 `10. 参数速查`、禁用项在 `12. 禁止事项`；纯数字组参数散在 `0. 风格速览` 与各章、禁用项在 `11. 禁忌与常见误区` |
-| 前端 | YAML design tokens + 正文表格 | 先读 `场景/` 对应文档，再看 front matter 的 `name` `description` 与正文 `定位` | front matter：`colors` `typography` `rounded` `spacing` `components`；正文表格已把 token 展开成具体值 |
+| 前端 | YAML design tokens + 正文表格 | 先读 `场景/` 对应文档，再看 front matter 的 `name` `description` 与正文 `定位`；工艺底线与拒绝清单见 `前端/设计观念.md` | front matter：`colors` `typography` `rounded` `spacing` `components`；正文表格已把 token 展开成具体值 |
 | 写作 | 中文规则卡 | `一句话内核` | 全文即规则：`必须` `禁止` `要点` `注意事项` `结构统一`，无量化参数 |
 | 动效 | HTML 注释头 + `<style>` / `<div>` / `<script>` 三段式 | 注释头 `Element` `ID` `Category` `Tags`；再读 CSS 的 `transition` / `animation` / `cubic-bezier` | 无独立参数表，时长、缓动、位移幅度、颜色、延迟和 JS 时序常数散在内联 CSS / JS；两份文件同读 |
 
@@ -124,6 +124,7 @@ cd "$LIB" && for d in 2D视频 3D 3D视频 前端 写作 动效; do echo "$d $(f
 - 禁用清单上的项全部清掉了？
 - 没有编造规范里不存在的编号、参数或风格名？
 - 四条通用理念（栅格间距 / 视觉降噪 / 无 emoji / 真实文案）落实了？
+- 前端任务改稿、评审或收尾时，按需读了 `前端/设计观念.md` 对应节？
 
 ## 七、通用设计理念（所有领域适用）
 
@@ -131,7 +132,8 @@ cd "$LIB" && for d in 2D视频 3D 3D视频 前端 写作 动效; do echo "$d $(f
 2. **视觉降噪**：减少页面中的颜色，去掉多余描边，用间距和卡片区分层级。
 3. **优化图标和图表**：不用 emoji，改用极简的单色线性图标和图形；图表细化呈现方式（坐标、标注、对比关系）。
 4. **优化字体和文案**：去掉 AI 生成的废话文案，换成真实业务文案与数据对比；字体指定干净的无衬线英文字体，数字用等宽字体。
+5. **工艺底线**：对比度、间距节奏、字体行宽、状态完整、动效克制、文案说人话；拒绝等大卡片网格、渐变文字、装饰玻璃、单边竖条、emoji 当图标等默认套路（完整清单与评审标准见 `前端/设计观念.md`）。
 
 ---
 
-致谢：四条通用设计理念来自 [tinydesign-wq/chris-skills](https://github.com/tinydesign-wq/chris-skills)。
+致谢：四条通用设计理念来自 [tinydesign-wq/chris-skills](https://github.com/tinydesign-wq/chris-skills)；前端工艺标准（访客模式、工艺底线、拒绝清单、评审与收尾）提炼自 [pbakaus/impeccable](https://github.com/pbakaus/impeccable)（Apache-2.0）。

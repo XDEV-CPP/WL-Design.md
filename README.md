@@ -16,7 +16,7 @@
 | 动效 | `动效/<动效英文slug>/DESIGN.md` + `example.html` | 480 | `ID: 001` – `ID: 480`（Lucian UX/UI Prompt 编号） | 43,802（不含示例） |
 | 合计 | | **2528** | | **499,892** |
 
-规格书本身约 20.4 MB；动效目录另含 480 份 `example.html` 参考实现（45,999 行），整个 `动效/` 约 7.8 MB。六份基础方法论文档不计入上表。
+规格书本身约 20.4 MB；动效目录另含 480 份 `example.html` 参考实现（45,999 行），整个 `动效/` 约 7.8 MB。各领域的基础方法论文档不计入上表。
 
 前五个领域的规格书结构统一，便于小模型直接读取：front matter 放全部 token（色值、字号、圆角、间距、组件），正文只保留表格、规则与禁用清单。正文放不下的零散数值收在末尾「其他参数」，3D 资产规格书在 YAML 之后附一节「速读」。
 
@@ -39,6 +39,7 @@
 │   └── DNA双螺旋/DESIGN.md
 ├── 前端/
 │   ├── Frontend-design.md      # 入口：协议 + 唯一规范值 + 场景路由
+│   ├── 设计观念.md              # 工艺底线、拒绝清单、评审与收尾（按需读）
 │   ├── 场景/
 │   │   ├── 营销落地页.md
 │   │   ├── 应用界面.md
@@ -60,7 +61,7 @@
 
 双层：每个领域一份**基础方法论文档**（思维方式、工作流程、自我批判），每个风格一份 **`DESIGN.md`**（可执行参数）。
 
-前端多一级（四级）：`SKILL.md` → `前端/Frontend-design.md` → `前端/场景/<场景>.md` → `前端/<风格名>/DESIGN.md`。原 418 行的基础文档按场景拆开，做落地页不必读游戏手感，做后台不必读营销节奏。
+前端多一级（四级）：`SKILL.md` → `前端/Frontend-design.md` → `前端/场景/<场景>.md` → `前端/<风格名>/DESIGN.md`。原 418 行的基础文档按场景拆开，做落地页不必读游戏手感，做后台不必读营销节奏。跨场景的工艺标准（四种访客模式、工艺底线、拒绝清单、九个调整方向、评审与收尾）另放 `前端/设计观念.md`，做新页面、改稿、评审或收尾时按需读对应节。
 
 动效是另一套入口：`SKILL.md` → `动效/Animation_Effect_Design.MD` → `动效/<动效名>/DESIGN.md` + `example.html`。目录名用英文 slug（如 `Account_menu`、`Activity_rings_that_lap`），中英文混杂时可先按目录名、再按 `ID` / `Category` / `Tags` 正文反查。
 
@@ -171,6 +172,8 @@ Ui-Ux-Pro-Max-Skill:[仓库链接](https://github.com/nextlevelbuilder/ui-ux-pro
 Lucian UX/UI Prompt:[仓库链接](https://github.com/Seokwoooo/lucian-uxui-prompt).（`动效/` 目录 480 套动效规格书与示例来源于此，MIT License，作者 Seokwoooo）
 
 Chris-Skills:[仓库链接](https://github.com/tinydesign-wq/chris-skills).（SKILL.md 四条通用设计理念的来源：统一间距、视觉降噪、图标与图表、字体与文案）
+
+Impeccable:[仓库链接](https://github.com/pbakaus/impeccable).（`前端/设计观念.md` 的来源：四种访客模式、工艺底线、拒绝清单、九个调整方向、评审标准与收尾加固流程；Apache-2.0，作者 pbakaus）
 
 ## 联系方式
 
