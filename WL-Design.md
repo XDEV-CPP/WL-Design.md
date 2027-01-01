@@ -19,7 +19,7 @@ description: 本仓库的文档路由表。任务涉及 2D 网页视频、3D 资
 | `前端/工艺规范.md` | Taste-Skill | 节奏 token、排印、颜色、圆角、按钮/导航/页脚/卡片/表单、无障碍、`<head>`、文案禁令、门控清单 | **所有前端任务**必读；交付前过 §12 门控清单 |
 | `前端/评审与概念.md` | juliobsz/skills | 五条信条、概念法、画板/字体/布局家族、动效编排、内容规则、QA、Awwwards 式评分与盲评 | 做品牌/作品集/发布页前必读 §2–§10；改稿评审必读 §1、§11、§12 |
 | `动效/动效原则.md` | emilkowalski/skills | 该不该动的频率门控、目的、工具阶梯、属性、缓动/时长 token、退场与中断、reduced motion、编排、手势、Never Ship | **所有动效任务**必读；前端任务凡涉及动效也必读 |
-| `WL-Design.md` §七 通用设计理念 | tinydesign-wq/chris-skills | 统一间距、视觉降噪、图标与图表、字体与文案、工艺底线、动效节制 | **所有领域、所有任务**必读并遵守 |
+| `前端/去AI味UI.md` | tinydesign-wq/chris-skills | 四步工作流（统一间距与栅格、视觉降噪、图标去 emoji 与图表精细化、文案提纯与排版）、六条禁用红线、交付自检 | **所有前端任务**必读；后台/图表/文案任务重点过对应 Step |
 
 执行规则：
 
@@ -155,7 +155,8 @@ cd "$LIB" && for d in 2D视频 3D 3D视频 前端 写作 动效; do echo "$d $(f
 - [ ] `工艺规范.md`：间距落刻度？行宽 ≤64ch？颜色 ≥90% 中性且只有一个强调色、无默认紫？每屏一个填充按钮？表单 ≤6 字段且提交时校验？文案无禁用词、无 em/en dash、无假数据？§12 门控清单全过？
 - [ ] `评审与概念.md`：静态帧单看成立？只有一个签名时刻？3 秒内知道「是什么、给谁、下一步」？手机 390 重新设计过？有设计的 404 与空/错/加载态？评审有证据、从 6 起给分？
 - [ ] `动效原则.md`：过了「该不该动」门控（键盘触发或 100+ 次/天的动作不动画）？能说出目的？用最便宜的工具？只动 `transform` / `opacity`？没有 `transition: all`、`scale(0)`、`ease-in`、无门控的 `:hover` 位移、超 300ms 的无理由 UI 时长？`prefers-reduced-motion` 与 hover 门控随动效一起写了？
-- [ ] `WL-Design.md` §七：栅格间距、视觉降噪、无 emoji、真实文案、动效节制六条全落实？
+- [ ] `去AI味UI.md`：8px 栅格与并列等宽？纯中性灰阶 + 单主色（90/8/2）？无多余描边、圆角 ≤24px？0 装饰 emoji、线性图标线宽统一、图表去默认皮肤？无 AI 废话与感叹号？现代无衬线 + `tabular-nums`？六条禁用红线一条不犯？
+- [ ] `WL-Design.md` §七：工艺底线与动效节制落实？
 
 **参数与交付**
 
@@ -165,15 +166,12 @@ cd "$LIB" && for d in 2D视频 3D 3D视频 前端 写作 动效; do echo "$d $(f
 
 ## 七、通用设计理念（所有领域适用，硬性）
 
-> 本节的六条来自 tinydesign-wq/chris-skills，与「必读前置」其余四份文档同级，违反即不合规。
+> 原「统一间距 / 视觉降噪 / 图标与图表 / 字体与文案」四条已升级为完整文档 `前端/去AI味UI.md`（chris-skills `SKILL.md` 正文，含四步流程、六条禁用红线、交付自检），与「必读前置」其余四份同级，违反即不合规。
 
-1. **统一间距**：用栅格规范页面布局和间距，间距取刻度值，不临时凑数。
-2. **视觉降噪**：减少页面中的颜色，去掉多余描边，用间距和卡片区分层级。
-3. **优化图标和图表**：不用 emoji，改用极简的单色线性图标和图形；图表细化呈现方式（坐标、标注、对比关系）。
-4. **优化字体和文案**：去掉 AI 生成的废话文案，换成真实业务文案与数据对比；字体指定干净的无衬线英文字体，数字用等宽字体。
-5. **工艺底线**：对比度、间距节奏、字体行宽、状态完整、动效克制、文案说人话；拒绝等大卡片网格、渐变文字、装饰玻璃、单边竖条、emoji 当图标等默认套路（完整清单与评审标准见 `前端/设计观念.md`）。
-6. **动效节制**：高频或键盘触发的动作不动画；动效必须能说出目的（反馈 / 空间一致 / 状态可读 / 防突兀 / 解释 / 惊喜）；只动 `transform` 与 `opacity`；UI 时长 <300ms，不用 `ease-in`、`scale(0)`、`transition: all`；`prefers-reduced-motion` 与 `hover` 门控随动效一起写（细则见 `动效/动效原则.md`）。
+1. **去 AI 味四步**：按 `前端/去AI味UI.md` 执行——Step 1 统一间距与栅格（8px 基准、由外向内递减、并列等宽）、Step 2 视觉降噪（中性灰阶、去多余描边、单主色 90/8/2、圆角阶梯）、Step 3 图标去 emoji 与图表精细化、Step 4 文案提纯与字体排版（现代无衬线 + `tabular-nums`）；六条禁用红线不可犯，交付前过其自检清单。
+2. **工艺底线**：对比度、间距节奏、字体行宽、状态完整、动效克制、文案说人话；拒绝等大卡片网格、渐变文字、装饰玻璃、单边竖条、emoji 当图标等默认套路（完整清单与评审标准见 `前端/设计观念.md`）。
+3. **动效节制**：高频或键盘触发的动作不动画；动效必须能说出目的（反馈 / 空间一致 / 状态可读 / 防突兀 / 解释 / 惊喜）；只动 `transform` 与 `opacity`；UI 时长 <300ms，不用 `ease-in`、`scale(0)`、`transition: all`；`prefers-reduced-motion` 与 `hover` 门控随动效一起写（细则见 `动效/动效原则.md`）。
 
 ---
 
-致谢：四条通用设计理念来自 [tinydesign-wq/chris-skills](https://github.com/tinydesign-wq/chris-skills)；后台布局范式（三套 Dashboard 骨架、双主题 token、图表质感）来自 [tinydesign-wq/dashboard-layout-skill](https://github.com/tinydesign-wq/dashboard-layout-skill)；前端工艺标准（访客模式、工艺底线、拒绝清单、评审与收尾）提炼自 [pbakaus/impeccable](https://github.com/pbakaus/impeccable)（Apache-2.0）；系统级工艺规范（节奏 token、组件、表单、门控）提炼自 [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)；概念法、美术方向与 Awwwards 式评分/盲评提炼自 [juliobsz/skills](https://github.com/juliobsz/skills)（MIT，作者 Julio）；动效决策链、曲线时长、编排与手势规则提炼自 [emilkowalski/skills](https://github.com/emilkowalski/skills)（MIT，作者 Emil Kowalski）。
+致谢：`前端/去AI味UI.md`（去 AI 味四步工作流、六条禁用红线、交付自检）原文收录自 [tinydesign-wq/chris-skills](https://github.com/tinydesign-wq/chris-skills)（作者吴哲轩Chris）；后台布局范式（三套 Dashboard 骨架、双主题 token、图表质感）来自 [tinydesign-wq/dashboard-layout-skill](https://github.com/tinydesign-wq/dashboard-layout-skill)；前端工艺标准（访客模式、工艺底线、拒绝清单、评审与收尾）提炼自 [pbakaus/impeccable](https://github.com/pbakaus/impeccable)（Apache-2.0）；系统级工艺规范（节奏 token、组件、表单、门控）提炼自 [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)；概念法、美术方向与 Awwwards 式评分/盲评提炼自 [juliobsz/skills](https://github.com/juliobsz/skills)（MIT，作者 Julio）；动效决策链、曲线时长、编排与手势规则提炼自 [emilkowalski/skills](https://github.com/emilkowalski/skills)（MIT，作者 Emil Kowalski）。
