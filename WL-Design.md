@@ -31,6 +31,8 @@ description: 本仓库的文档路由表。任务涉及 2D 网页视频、3D 资
 
 配色参考（非必读，需要渐变时查）：`前端/胶片渐变.md` 收录 10 组 35mm 电影胶片级渐变（4 停靠点色值 + CSS），用于首屏、封面、卡片底；不得用来做渐变文字。
 
+后台布局（Dashboard / 数据大盘 / 后台页面必读）：`前端/后台布局.md` 收录 3 套骨架（01 便当盒网格、02 总分明细、03 左右分屏）、暗/浅双主题 token、图表质感、响应式降级与自检清单；四条禁令不可违。
+
 ## 〇、路径基准（先看这条）
 
 本文所有路径都相对**本规范库根目录**，即 `WL-Design.md` 所在的那一层，例如：
@@ -174,4 +176,4 @@ cd "$LIB" && for d in 2D视频 3D 3D视频 前端 写作 动效; do echo "$d $(f
 
 ---
 
-致谢：四条通用设计理念来自 [tinydesign-wq/chris-skills](https://github.com/tinydesign-wq/chris-skills)；前端工艺标准（访客模式、工艺底线、拒绝清单、评审与收尾）提炼自 [pbakaus/impeccable](https://github.com/pbakaus/impeccable)（Apache-2.0）；系统级工艺规范（节奏 token、组件、表单、门控）提炼自 [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)；概念法、美术方向与 Awwwards 式评分/盲评提炼自 [juliobsz/skills](https://github.com/juliobsz/skills)（MIT，作者 Julio）；动效决策链、曲线时长、编排与手势规则提炼自 [emilkowalski/skills](https://github.com/emilkowalski/skills)（MIT，作者 Emil Kowalski）。
+致谢：四条通用设计理念来自 [tinydesign-wq/chris-skills](https://github.com/tinydesign-wq/chris-skills)；后台布局范式（三套 Dashboard 骨架、双主题 token、图表质感）来自 [tinydesign-wq/dashboard-layout-skill](https://github.com/tinydesign-wq/dashboard-layout-skill)；前端工艺标准（访客模式、工艺底线、拒绝清单、评审与收尾）提炼自 [pbakaus/impeccable](https://github.com/pbakaus/impeccable)（Apache-2.0）；系统级工艺规范（节奏 token、组件、表单、门控）提炼自 [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)；概念法、美术方向与 Awwwards 式评分/盲评提炼自 [juliobsz/skills](https://github.com/juliobsz/skills)（MIT，作者 Julio）；动效决策链、曲线时长、编排与手势规则提炼自 [emilkowalski/skills](https://github.com/emilkowalski/skills)（MIT，作者 Emil Kowalski）。

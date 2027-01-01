@@ -43,6 +43,7 @@
 │   ├── 工艺规范.md              # 必读：系统 token、组件、表单、门控清单
 │   ├── 评审与概念.md            # 必读：概念法、美术方向、评分与盲评
 │   ├── 胶片渐变.md              # 10 组 35mm 胶片级渐变参考（色值 + CSS）
+│   ├── 后台布局.md              # 必读（后台）：3 套 Dashboard 骨架 + 双主题 token
 │   ├── 场景/
 │   │   ├── 营销落地页.md
 │   │   ├── 应用界面.md
@@ -82,6 +83,8 @@
 | `WL-Design.md` §七 | tinydesign-wq/chris-skills | 所有领域、所有任务必读（统一间距、视觉降噪、图标与图表、字体与文案、工艺底线、动效节制） |
 
 配色参考：`前端/胶片渐变.md`（10 组 35mm 电影胶片级渐变，需渐变背景时查）。
+
+后台布局：`前端/后台布局.md`（Dashboard / 数据大盘 / 后台页面必读：便当盒网格、总分明细、左右分屏三套骨架 + 双主题 token + 自检清单）。
 
 ## 怎么用
 
@@ -189,6 +192,8 @@ Ui-Ux-Pro-Max-Skill:[仓库链接](https://github.com/nextlevelbuilder/ui-ux-pro
 Lucian UX/UI Prompt:[仓库链接](https://github.com/Seokwoooo/lucian-uxui-prompt).（`动效/` 目录 480 套动效规格书与示例来源于此，MIT License，作者 Seokwoooo）
 
 Chris-Skills:[仓库链接](https://github.com/tinydesign-wq/chris-skills).（WL-Design.md 四条通用设计理念的来源：统一间距、视觉降噪、图标与图表、字体与文案）
+
+Dashboard-Layout-Skill:[仓库链接](https://github.com/tinydesign-wq/dashboard-layout-skill).（`前端/后台布局.md` 的来源：三套 B 端后台布局范式、暗/浅双主题 token、图表质感细节、响应式降级与自检清单，作者吴哲轩Chris）
 
 Impeccable:[仓库链接](https://github.com/pbakaus/impeccable).（`前端/设计观念.md` 的来源：四种访客模式、工艺底线、拒绝清单、九个调整方向、评审标准与收尾加固流程；Apache-2.0，作者 pbakaus）
 
