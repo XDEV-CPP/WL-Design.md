@@ -2,570 +2,488 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="一期一会 —— 一个会读、会写、会动手的 AI 助手，把此刻当作唯一的一次。">
-<meta name="theme-color" content="#f6f1e6">
-<meta property="og:title" content="一期一会 — 我">
-<meta property="og:description" content="这一次的机会，不会再重来。一个 AI 助手的自我介绍。">
-<meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f6f1e6'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%232b2a28' stroke-width='1.5'/%3E%3Cline x1='16' y1='16' x2='16' y2='8' stroke='%232b2a28' stroke-width='1.5'/%3E%3Cline x1='16' y1='16' x2='21' y2='16' stroke='%23b03a2e' stroke-width='1.2'/%3E%3Ccircle cx='16' cy='16' r='1.6' fill='%23b03a2e'/%3E%3C/svg%3E">
-
-<title>一期一会 — 我</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>陈屿 · 设计开发者 · 上海</title>
+<meta name="description" content="陈屿，独立设计开发者。做产品、写前端、偶尔写字。在上海，从 2018 年至今。">
+<meta property="og:title" content="陈屿 · 设计开发者">
+<meta property="og:description" content="做产品、写前端、偶尔写字。上海，2018 至今。">
+<meta property="og:type" content="profile">
+<meta name="theme-color" content="#F9F8F6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F9F8F6'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='38' fill='%231C1C1C' text-anchor='middle'%3E屿%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
 <style>
-  /* ===================== 令牌（来自 DESIGN.md + Frontend 补位） ===================== */
-  :root{
-    --paper:   #f6f1e6; /* main 底 */
-    --paper-2: #efe8d8; /* alt 底 */
-    --ink:     #2b2a28; /* 近黑暖墨：正文 / 深色节底 */
-    --ink-soft:#5a5750; /* 弱化文字 */
-    --vermilion:#b03a2e;/* 唯一强调色 */
+/* ============ Tokens（取自 编辑杂志 DESIGN.md） ============ */
+:root {
+  --ed-bg: #F9F8F6;        /* 暖米纸，非纯白 */
+  --ed-fg: #1C1C1C;        /* 柔和黑，非 #000 */
+  --ed-fg-80: rgba(28,28,28,.8);
+  --ed-fg-70: rgba(28,28,28,.7);
+  --ed-fg-60: #6f6e6b;
+  --ed-fg-40: #676662;
+  --ed-line: rgba(28,28,28,.1);
+  --ed-line-strong: rgba(28,28,28,.28);
+  --ed-accent: #816d70;    /* 陈玫，仅引文标记与选中态，≤2% */
+  --serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --sans: "Noto Sans SC", "PingFang SC", "MiSans", "HarmonyOS Sans SC", ui-sans-serif, system-ui, sans-serif;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
 
-    --bg:      var(--paper);
-    --bg-2:    var(--paper-2);
-    --text:    var(--ink);
-    --muted:   var(--ink-soft);
-    --accent:  var(--vermilion);
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-    /* 间距刻度（DESIGN.md） */
-    --sp-sm: 1rem;   /* 16 */
-    --sp-md: 2rem;   /* 32 */
-    --sp-lg: 4rem;   /* 64 */
-    /* 间距刻度（Frontend 补：4/8/12/16/24/32/48/64/96/128） */
-    --sp-4: 4px; --sp-8: 8px; --sp-12: 12px; --sp-16: 16px;
-    --sp-24: 24px; --sp-48: 48px; --sp-96: 96px;
+html { scroll-behavior: smooth; }
 
-    /* 圆角刻度（DESIGN.md：4 / 8 / 16） */
-    --r-sm: 4px; --r-md: 8px; --r-lg: 16px;
+body {
+  background: var(--ed-bg);
+  color: var(--ed-fg);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-variant-numeric: tabular-nums;
+}
 
-    /* 字号角色（≤5 档） */
-    --fs-h1: 2.5rem;      /* DESIGN.md 基准起点 */
-    --fs-h1-hero: clamp(2.5rem, 6vw, 3.4rem);
-    --fs-h2: 1.5rem;
-    --fs-body: 1rem;
-    --fs-aux: 0.75rem;
-    --lh: 1.7;
-  }
+::selection { background: var(--ed-fg); color: var(--ed-bg); }
 
-  /* 暗色（跟随系统；DESIGN.md: Light 主 / Dark 可） */
-  @media (prefers-color-scheme: dark){
-    :root{
-      --paper:#151515; --paper-2:#1a1a19; --ink:#f6f1e6; --ink-soft:#b3afa5;
-      --vermilion:#c34a3c;
-      --bg:var(--paper); --bg-2:var(--paper-2);
-      --text:var(--ink); --muted:var(--ink-soft); --accent:var(--vermilion);
-    }
-    .node{opacity:.05; mix-blend-mode:screen;}
-  }
+:focus-visible { outline: 2px solid var(--ed-fg); outline-offset: 3px; border-radius: 2px; }
 
-  *{ box-sizing:border-box; }
-  html{ scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
-  body{
-    margin:0;
-    background:var(--bg);
-    color:var(--text);
-    font-family:"Hiragino Mincho ProN","Hiragino Mincho","Yu Mincho","YuMincho","Noto Serif JP","Noto Serif SC","Source Han Serif SC","Songti SC","STSong","SimSun",serif;
-    font-size:var(--fs-body);
-    font-weight:400;
-    line-height:var(--lh);
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
+.skip {
+  position: absolute; left: 16px; top: -48px; z-index: 100;
+  background: var(--ed-fg); color: var(--ed-bg);
+  padding: 10px 20px; font-size: 14px; text-decoration: none;
+  transition: top .2s var(--ease);
+}
+.skip:focus { top: 12px; }
 
-  /* 纸纹噪点（DESIGN.md: Noise/Grain，极轻） */
-  .node{
-    position:fixed; inset:0; z-index:1; pointer-events:none;
-    opacity:.035; mix-blend-mode:multiply;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  }
+.wrap { max-width: 1200px; margin: 0 auto; padding-inline: 24px; }
+@media (min-width: 768px) { .wrap { padding-inline: 48px; } }
 
-  .wrap{ position:relative; z-index:2; }
+.label {
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: .18em;
+  color: var(--ed-fg-40);
+  display: block;
+}
 
-  /* 左右等边、共用同一 wrap（§15） */
-  .gutter{ width:100%; max-width:1120px; margin-inline:auto; padding-inline:var(--sp-24); }
-  @media (min-width:900px){ .gutter{ padding-inline:var(--sp-48); } }
+/* ============ 导航 ============ */
+header.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 50;
+  background: rgba(249,248,246,.92);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--ed-line);
+}
+.nav-inner { height: 64px; display: flex; align-items: center; justify-content: space-between; }
+@media (min-width: 768px) { .nav-inner { height: 76px; } }
+.wordmark {
+  font-family: var(--serif); font-size: 18px; letter-spacing: .3em;
+  text-decoration: none; color: var(--ed-fg);
+}
+.nav-links { display: flex; align-items: center; gap: 24px; list-style: none; }
+@media (min-width: 768px) { .nav-links { gap: 40px; } }
+.nav-links a {
+  font-size: 12px; letter-spacing: .18em;
+  color: var(--ed-fg-60); text-decoration: none; padding: 8px 2px;
+  transition: color .25s var(--ease);
+}
+.nav-links a:hover { color: var(--ed-fg); }
+.nav-links a[aria-current="page"] { color: var(--ed-fg); }
 
-  /* 跳过链接（§12） */
-  .skip{
-    position:absolute; left:var(--sp-16); top:-48px; z-index:20;
-    padding:var(--sp-8) var(--sp-16);
-    background:var(--accent); color:var(--paper);
-    border-radius:var(--r-md); text-decoration:none; font-size:var(--fs-body);
-    transition:top .15s ease;
-  }
-  .skip:focus{ top:var(--sp-16); }
+/* 下划线绘制动画（transition 500ms, ease 取自 DESIGN.md） */
+.hover-underline { position: relative; }
+.hover-underline::after {
+  content: ""; position: absolute; left: 0; bottom: 2px; height: 1px; width: 100%;
+  background: currentColor; transform: scaleX(0); transform-origin: right center;
+  transition: transform .5s var(--ease);
+}
+.hover-underline:hover::after, .hover-underline:focus-visible::after { transform: scaleX(1); transform-origin: left center; }
 
-  a{ color:var(--accent); }
-  :focus-visible{ outline:none; box-shadow:0 0 0 3px var(--bg), 0 0 0 5px var(--accent); border-radius:var(--r-sm); }
+/* ============ Hero ============ */
+.hero { min-height: 100svh; display: flex; flex-direction: column; justify-content: flex-end; padding-top: 128px; }
+.hero-grid {
+  display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; align-items: end;
+  padding-bottom: 48px; border-bottom: 1px solid var(--ed-line);
+}
+@media (min-width: 900px) { .hero-grid { gap: 32px; padding-bottom: 64px; } }
+.hero-main { grid-column: 1 / -1; }
+@media (min-width: 900px) { .hero-main { grid-column: 1 / 9; } }
+.hero-side { grid-column: 1 / -1; padding-bottom: 8px; }
+@media (min-width: 900px) { .hero-side { grid-column: 10 / 13; } }
 
-  /* ===================== Hero ===================== */
-  .hero{
-    min-height:100vh; min-height:100dvh;
-    display:flex; flex-direction:column;
-    background:
-      radial-gradient(120% 90% at 78% 8%, var(--bg-2) 0%, var(--bg) 46%);
-  }
-  .hero-top{
-    display:flex; align-items:center; justify-content:space-between;
-    gap:var(--sp-16);
-    padding-top:var(--sp-24);
-  }
-  .stamp{
-    display:inline-flex; align-items:baseline; gap:var(--sp-12);
-    font-variant-numeric:tabular-nums;
-  }
-  .stamp .now{ color:var(--text); font-size:var(--fs-body); letter-spacing:.04em; }
-  .stamp .date{ color:var(--muted); font-size:var(--fs-aux); }
-  .seal{
-    width:44px; height:44px; flex:0 0 44px;
-    display:grid; place-items:center;
-    color:var(--accent);
-  }
-  .seal svg{ width:30px; height:30px; }
+h1.hero-name {
+  font-family: var(--serif); font-weight: 400;
+  font-size: clamp(64px, 13vw, 148px); line-height: .98; letter-spacing: -0.03em;
+  margin: 18px 0 28px;
+}
+h1.hero-name .en { display: block; font-size: .32em; letter-spacing: .04em; color: var(--ed-fg-60); margin-top: 14px; }
+.hero-claim {
+  font-family: var(--serif); font-size: clamp(20px, 2.4vw, 28px); line-height: 1.5;
+  letter-spacing: 0; max-width: 24ch; color: var(--ed-fg);
+}
+.hero-claim em { font-style: italic; color: var(--ed-fg-70); }
+.hero-meta { display: grid; gap: 18px; font-size: 14px; color: var(--ed-fg-70); }
+.hero-meta div { border-top: 1px solid var(--ed-line); padding-top: 10px; }
+.hero-meta b { display: block; font-weight: 500; color: var(--ed-fg); font-size: 15px; margin-top: 2px; }
 
-  .hero-mid{
-    flex:1;
-    display:grid; grid-template-columns:1fr;
-    align-items:center;
-    gap:var(--sp-48);
-    padding-block:var(--sp-48);
-  }
-  @media (min-width:900px){
-    .hero-mid{ grid-template-columns:auto minmax(200px,260px) 1fr; align-items:center; }
-  }
+.hero-cta { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 36px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-size: 13px; letter-spacing: .18em; text-decoration: none;
+  padding: 15px 28px; border: 1px solid var(--ed-fg);
+  color: var(--ed-fg); background: transparent; cursor: pointer;
+  transition: background .2s var(--ease), color .2s var(--ease);
+}
+.btn:hover { background: var(--ed-fg); color: var(--ed-bg); }
+.btn:active { transform: translateY(1px); }
+.btn.solid { background: var(--ed-fg); color: var(--ed-bg); }
+.btn.solid:hover { background: var(--ed-bg); color: var(--ed-fg); }
+.btn svg { transition: transform .3s var(--ease); }
+.btn:hover svg { transform: translateX(6px); }
 
-  .kanji{
-    writing-mode:vertical-rl;
-    margin:0;
-    font-size:var(--fs-h1-hero);
-    font-weight:700;
-    letter-spacing:.14em;
-    color:var(--text);
-    text-shadow:0 1px 0 rgba(255,255,255,.4);
-  }
-  @media (prefers-color-scheme: dark){ .kanji{ text-shadow:0 1px 0 rgba(0,0,0,.4); } }
+/* ============ 通用 section ============ */
+section.block { padding: 96px 0; }
+@media (min-width: 768px) { section.block { padding: 144px 0; } }
+.block-head { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; margin-bottom: 56px; }
+@media (min-width: 900px) { .block-head { gap: 32px; margin-bottom: 88px; } }
+.block-head .label { grid-column: 1 / -1; margin-bottom: 20px; }
+h2.block-title {
+  font-family: var(--serif); font-weight: 400; letter-spacing: -0.02em;
+  font-size: clamp(34px, 5vw, 64px); line-height: 1.12;
+  grid-column: 1 / -1; max-width: 22ch;
+}
+@media (min-width: 900px) { h2.block-title { grid-column: 1 / 10; } }
 
-  .hero-lead{ max-width:30em; }
-  .lede{
-    margin:0 0 var(--sp-24);
-    font-size:1.125rem;
-    color:var(--text);
-    max-width:24em;
-  }
-  .sub{
-    margin:0; color:var(--muted);
-    max-width:24em; font-size:var(--fs-body);
-  }
+/* ============ 关于 ============ */
+.about-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; }
+@media (min-width: 900px) { .about-grid { gap: 32px; } }
+.about-prose { grid-column: 1 / -1; font-size: 19px; line-height: 1.9; max-width: 62ch; }
+@media (min-width: 900px) { .about-prose { grid-column: 1 / 8; font-size: 21px; } }
+.about-note { grid-column: 1 / -1; align-self: end; }
+@media (min-width: 900px) { .about-note { grid-column: 9 / 13; } }
+.about-note blockquote {
+  font-family: var(--serif); font-style: italic; font-size: 17px; line-height: 1.7; color: var(--ed-fg-70);
+  border-top: 1px solid var(--ed-line-strong); padding-top: 18px;
+}
+.about-note blockquote span { color: var(--ed-accent); font-style: normal; }
 
-  .cta-row{ display:flex; flex-wrap:wrap; gap:var(--sp-12); margin-top:var(--sp-24); }
+/* ============ 经历 ============ */
+.timeline { list-style: none; }
+.tl-item {
+  display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px 24px;
+  padding: 28px 0; border-top: 1px solid var(--ed-line); align-items: baseline;
+}
+@media (min-width: 900px) { .tl-item { gap: 32px; padding: 36px 0; } }
+.tl-year { grid-column: 1 / -1; font-size: 13px; letter-spacing: .12em; color: var(--ed-fg-60); }
+@media (min-width: 900px) { .tl-year { grid-column: 1 / 3; } }
+.tl-body { grid-column: 1 / -1; }
+@media (min-width: 900px) { .tl-body { grid-column: 3 / 13; } }
+.tl-role { font-family: var(--serif); font-size: clamp(20px, 2.2vw, 28px); line-height: 1.35; letter-spacing: -0.01em; }
+.tl-org { font-size: 14px; color: var(--ed-fg-60); margin-top: 4px; }
+.tl-desc { font-size: 15px; color: var(--ed-fg-80); margin-top: 12px; max-width: 66ch; }
 
-  .btn{
-    appearance:none; border:0; cursor:pointer;
-    display:inline-flex; align-items:center; gap:var(--sp-8);
-    min-height:48px; padding:var(--sp-12) var(--sp-24);
-    font:inherit; font-size:var(--fs-body); font-weight:500;
-    border-radius:var(--r-md);
-    text-decoration:none;
-    transition:transform .15s ease, box-shadow .15s ease, background .15s ease;
-  }
-  .btn .arr{ transition:transform .15s ease; }
-  .btn:hover .arr{ transform:translateX(4px); }
-  .btn--primary{ background:var(--accent); color:var(--paper); box-shadow:0 1px 0 rgba(0,0,0,.04); }
-  .btn--primary:hover{ transform:translateY(-2px); box-shadow:0 8px 20px rgba(176,58,46,.22); }
-  .btn--primary:active{ transform:translateY(0); box-shadow:0 3px 8px rgba(176,58,46,.20); }
-  .btn--ghost{ background:transparent; color:var(--text); box-shadow:inset 0 0 0 1px var(--line); }
-  .btn--ghost:hover{ transform:translateY(-2px); box-shadow:inset 0 0 0 1px var(--ink-soft); }
-  :root{ --line: rgba(43,42,40,.16); }
-  @media (prefers-color-scheme: dark){ :root{ --line: rgba(246,241,230,.20); } .btn--primary{ color:#151515; } }
+/* ============ 作品 ============ */
+.works { display: grid; gap: 0; }
+.work {
+  display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px 24px;
+  padding: 30px 0; border-top: 1px solid var(--ed-line); text-decoration: none; color: inherit;
+  transition: background .3s var(--ease);
+}
+.work:last-child { border-bottom: 1px solid var(--ed-line); }
+@media (min-width: 900px) { .work { gap: 32px; padding: 38px 0; } }
+.work:hover { background: rgba(28,28,28,.025); }
+.work-idx { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; }
+@media (min-width: 900px) { .work-idx { grid-column: 1 / 3; flex-direction: column; justify-content: flex-start; } }
+.work-year { font-size: 13px; letter-spacing: .12em; color: var(--ed-fg-60); }
+.work-tag { font-size: 12px; letter-spacing: .18em; color: var(--ed-fg-40); }
+.work-body { grid-column: 1 / -1; }
+@media (min-width: 900px) { .work-body { grid-column: 3 / 13; } }
+.work-name { font-family: var(--serif); font-size: clamp(24px, 3vw, 38px); letter-spacing: -0.015em; line-height: 1.25; display: inline-block; }
+.work-name .arrow { display: inline-block; transition: transform .35s var(--ease); color: var(--ed-fg-60); }
+.work:hover .arrow { transform: translateX(10px); color: var(--ed-fg); }
+.work-desc { font-size: 15px; color: var(--ed-fg-80); margin-top: 10px; max-width: 66ch; }
+.work-stack { font-size: 13px; color: var(--ed-fg-40); margin-top: 12px; letter-spacing: .06em; }
 
-  /* 时钟（唯一自动动效焦点） */
-  .clock-area{ justify-self:center; }
-  @media (min-width:900px){ .clock-area{ justify-self:start; } }
-  .clock-wrap{
-    position:relative;
-    width:240px; aspect-ratio:1; margin:0 auto;
-    border-radius:50%;
-    background:var(--bg-2);
-    /* 柔和 neumorphic（DESIGN.md），阴影调轻（Frontend §22） */
-    box-shadow:
-      inset -8px -8px 18px rgba(43,42,40,.08),
-      inset 8px 8px 18px rgba(255,255,255,.55),
-      12px 14px 30px rgba(43,42,40,.10);
-  }
-  @media (prefers-color-scheme: dark){
-    .clock-wrap{
-      box-shadow:
-        inset -8px -8px 18px rgba(0,0,0,.5),
-        inset 8px 8px 18px rgba(255,255,255,.04),
-        12px 14px 30px rgba(0,0,0,.5);
-    }
-  }
-  .clock{ position:absolute; inset:0; width:100%; height:100%; }
-  .clock .face{ fill:transparent; }
-  .clock .tick{ fill:var(--ink-soft); opacity:.5; }
-  .clock .tick--accent{ fill:var(--accent); opacity:1; }
-  .clock .hand{
-    stroke-linecap:round;
-    transform-box:view-box;
-    transform-origin:100px 100px;
-  }
-  .clock .h{ stroke:var(--ink); stroke-width:3; }
-  .clock .m{ stroke:var(--ink); stroke-width:2; }
-  .clock .s{ stroke:var(--accent); stroke-width:1; }
-  .clock .hub{ fill:var(--accent); }
+/* ============ 写作 ============ */
+.writing { list-style: none; }
+.writing a {
+  display: grid; grid-template-columns: repeat(12, 1fr); gap: 12px 24px; align-items: baseline;
+  padding: 22px 0; border-top: 1px solid var(--ed-line); text-decoration: none; color: inherit;
+}
+.writing li:last-child a { border-bottom: 1px solid var(--ed-line); }
+@media (min-width: 900px) { .writing a { gap: 32px; padding: 28px 0; } }
+.w-date { grid-column: 1 / -1; font-size: 13px; letter-spacing: .12em; color: var(--ed-fg-60); }
+@media (min-width: 900px) { .w-date { grid-column: 1 / 3; } }
+.w-title { grid-column: 1 / -1; font-family: var(--serif); font-size: clamp(18px, 2vw, 24px); line-height: 1.45; }
+@media (min-width: 900px) { .w-title { grid-column: 3 / 11; } }
+.writing a:hover .w-title { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
 
-  .clock-foot{
-    display:flex; align-items:center; justify-content:center;
-    gap:var(--sp-12); margin-top:var(--sp-16);
-  }
-  .clock-read{
-    font-variant-numeric:tabular-nums;
-    color:var(--muted); font-size:var(--fs-aux); letter-spacing:.08em;
-  }
-  /* 走/停控制（视觉 32px，热区 48px） */
-  .run{
-    position:relative; width:32px; height:32px;
-    display:grid; place-items:center;
-    border:0; border-radius:50%; cursor:pointer;
-    background:var(--bg-2); color:var(--ink);
-    box-shadow:inset 0 0 0 1px var(--line);
-    transition:transform .15s ease, color .15s ease;
-  }
-  .run::before{ content:""; position:absolute; inset:-8px; } /* 扩大热区至 48px */
-  .run svg{ width:14px; height:14px; }
-  .run:hover{ transform:translateY(-1px); }
-  .run[aria-pressed="false"]{ color:var(--accent); }
+/* ============ 现在 ============ */
+.now-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; }
+@media (min-width: 900px) { .now-grid { gap: 32px; } }
+.now-item { grid-column: 1 / -1; border-top: 1px solid var(--ed-line-strong); padding-top: 16px; }
+@media (min-width: 900px) { .now-item { grid-column: span 4; } }
+.now-item .label { margin-bottom: 10px; }
+.now-item p { font-size: 15px; color: var(--ed-fg-80); }
 
-  .hero-bottom{
-    display:flex; align-items:flex-end; justify-content:space-between;
-    gap:var(--sp-16);
-    padding-bottom:var(--sp-24);
-  }
-  .down{
-    writing-mode:vertical-rl;
-    color:var(--muted); font-size:var(--fs-aux); letter-spacing:.3em;
-    text-decoration:none;
-  }
-  .down:hover{ color:var(--accent); }
+/* ============ 联系 ============ */
+.contact { background: var(--ed-fg); color: var(--ed-bg); }
+.contact .label { color: rgba(249,248,246,.5); }
+.contact h2 {
+  font-family: var(--serif); font-weight: 400; letter-spacing: -0.02em;
+  font-size: clamp(44px, 8vw, 110px); line-height: 1.05; margin: 22px 0 40px;
+}
+.contact h2 em { font-style: italic; color: rgba(249,248,246,.75); }
+.contact-mail {
+  font-family: var(--serif); font-size: clamp(20px, 3.4vw, 40px); color: var(--ed-bg);
+  text-decoration: none; border-bottom: 1px solid rgba(249,248,246,.35); padding-bottom: 6px;
+  transition: border-color .3s var(--ease);
+}
+.contact-mail:hover { border-color: var(--ed-bg); }
+.contact-rows { display: flex; flex-wrap: wrap; gap: 16px 40px; margin-top: 48px; font-size: 14px; color: rgba(249,248,246,.65); }
+.contact-rows a { color: var(--ed-bg); text-decoration: none; }
+.contact-rows a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.contact-rows span b { display: block; font-weight: 400; font-size: 12px; letter-spacing: .18em; color: rgba(249,248,246,.45); margin-bottom: 4px; }
+.contact :focus-visible { outline-color: var(--ed-bg); }
 
-  /* ===================== 内容节 ===================== */
-  .section{ padding-block:var(--sp-lg); }
-  @media (min-width:900px){ .section{ padding-block:var(--sp-96); } }
-  .section h2{
-    margin:0 0 var(--sp-24);
-    font-size:var(--fs-h2); font-weight:500;
-    color:var(--text);
-  }
-  .section .lead{
-    max-width:26em; color:var(--text); font-size:1.0625rem; margin:0 0 var(--sp-16);
-  }
-  .section p{ max-width:26em; color:var(--muted); margin:0 0 var(--sp-16); }
-  .section p:last-child{ margin-bottom:0; }
+/* ============ 页脚 ============ */
+footer.foot { padding: 28px 0 40px; font-size: 13px; color: var(--ed-fg-60); }
+.foot-inner { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; border-top: 1px solid var(--ed-line); padding-top: 20px; }
+footer.foot a { color: var(--ed-fg); text-decoration: none; }
 
-  /* alt 底色节 */
-  .alt{ background:var(--bg-2); }
+/* ============ 入场（仅一次，约 1.1s） ============ */
+@keyframes edfade { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+.hero-main > * { animation: edfade .55s var(--ease) both; }
+.hero-main > *:nth-child(2) { animation-delay: .08s; }
+.hero-main > *:nth-child(3) { animation-delay: .16s; }
+.hero-main > *:nth-child(4) { animation-delay: .24s; }
+.hero-side { animation: edfade .55s .28s var(--ease) both; }
 
-  /* 能力：克制列表（§15 短块合并、单节单意） */
-  .caps{ display:flex; flex-wrap:wrap; gap:var(--sp-12); list-style:none; margin:var(--sp-24) 0 0; padding:0; }
-  .caps li{
-    padding:var(--sp-12) var(--sp-16);
-    border-radius:var(--r-md);
-    background:var(--bg);
-    box-shadow:inset 0 0 0 1px var(--line);
-    color:var(--text); font-size:var(--fs-body);
-  }
-  .caps li b{ font-weight:500; color:var(--accent); margin-right:var(--sp-8); }
-  .caps li small{ display:block; color:var(--muted); font-size:var(--fs-aux); margin-top:var(--sp-4); font-weight:400; }
+/* ============ reduced motion ============ */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+  .hero-main > *, .hero-side { animation: none; opacity: 1; transform: none; }
+}
 
-  /* 深色收束节 */
-  .now-block{ background:var(--ink); color:var(--paper); }
-  @media (prefers-color-scheme: dark){ .now-block{ background:var(--paper-2); } }
-  .now-block h2{ color:var(--paper); }
-  .now-block .now-big{
-    font-variant-numeric:tabular-nums;
-    font-size:clamp(2rem,5vw,3rem);
-    font-weight:500; letter-spacing:.04em;
-    margin:0 0 var(--sp-24); color:var(--paper);
-  }
-  .now-block .now-big .dot{ color:var(--accent); }
-  .now-block .lede{ color:var(--paper); }
-  .now-block p{ color:rgba(246,241,230,.72); }
-  @media (prefers-color-scheme: dark){
-    .now-block p{ color:rgba(246,241,230,.72); }
-    .now-block .lede{ color:var(--ink); }
-    .now-block h2{ color:var(--ink); }
-    .now-block .now-big{ color:var(--ink); }
-  }
+/* ============ 手机：无横向溢出 ============ */
+img, svg { max-width: 100%; }
+@media (max-width: 480px) {
+  .wrap { padding-inline: 20px; }
+  .nav-links { gap: 14px; }
+  .nav-links a { font-size: 11px; letter-spacing: .1em; }
+}
 
-  .take{
-    display:inline-flex; align-items:center; gap:var(--sp-8);
-    min-height:48px; padding:var(--sp-12) var(--sp-24);
-    border:0; border-radius:var(--r-md); cursor:pointer;
-    background:var(--accent); color:var(--paper);
-    font:inherit; font-weight:500; font-size:var(--fs-body);
-    transition:transform .15s ease, box-shadow .15s ease;
-  }
-  .take:hover{ transform:translateY(-2px); box-shadow:0 8px 20px rgba(0,0,0,.28); }
-  .take:active{ transform:translateY(0); }
-  .take.ok{ background:transparent; color:var(--accent); box-shadow:inset 0 0 0 1px var(--accent); }
-  @media (prefers-color-scheme: dark){
-    .take{ color:#151515; }
-    .take.ok{ color:var(--accent); }
-  }
-  .take-msg{ color:var(--accent); font-size:var(--fs-aux); margin:var(--sp-12) 0 0; min-height:1.2em; }
-
-  footer{
-    padding-block:var(--sp-48);
-    background:var(--bg-2);
-    color:var(--muted);
-  }
-  .foot-in{ display:flex; flex-wrap:wrap; gap:var(--sp-16); justify-content:space-between; align-items:center; }
-  .foot-in .brand{ color:var(--text); font-weight:500; }
-  .foot-in small{ font-size:var(--fs-aux); }
-
-  /* ===================== 动效（§18：单次入场 + 走停时钟 + 悬停层） ===================== */
-  @keyframes rise{ from{ opacity:0; transform:translateY(10px); } to{ opacity:1; transform:translateY(0); } }
-  .hero-mid .kanji, .hero-mid .hero-lead, .hero-mid .clock-area{
-    animation:rise 1.1s ease both;
-  }
-  .hero-mid .kanji{ animation-delay:.05s; }
-  .hero-mid .hero-lead{ animation-delay:.15s; }
-  .hero-mid .clock-area{ animation-delay:.25s; }
-
-  @media (prefers-reduced-motion: reduce){
-    html{ scroll-behavior:auto; }
-    *,*::before,*::after{ animation:none !important; transition:none !important; }
-    /* 一切静止，颜色仍变，文字全部可见 */
-  }
+/* ============ 打印 ============ */
+@media print {
+  header.nav, .hero-cta, .contact-rows, .skip { display: none; }
+  body { background: #fff; color: #000; font-size: 12pt; }
+  section.block { padding: 24px 0; break-inside: avoid; }
+  .contact { background: none; color: #000; }
+  .contact h2, .contact-mail { color: #000; border-color: #000; }
+}
 </style>
 </head>
-
 <body>
-  <a class="skip" href="#main">跳到正文</a>
-  <div class="node" aria-hidden="true"></div>
+<a class="skip" href="#main">跳到正文</a>
 
-  <div class="wrap">
-
-    <!-- ============ Hero ============ -->
-    <section class="hero" id="top" aria-label="一期一会">
-      <div class="gutter hero-top">
-        <p class="stamp">
-          <span class="now" id="heroTime">此刻</span>
-          <span class="date" id="heroDate">一期一会</span>
-        </p>
-        <span class="seal" aria-hidden="true">
-          <svg viewBox="0 0 32 32" fill="none">
-            <circle cx="16" cy="16" r="11" stroke="currentColor" stroke-width="1.4"/>
-            <line x1="16" y1="16" x2="16" y2="7" stroke="currentColor" stroke-width="1.4"/>
-            <line x1="16" y1="16" x2="21.5" y2="14" stroke="currentColor" stroke-width="1.2"/>
-            <circle cx="16" cy="16" r="1.6" fill="currentColor"/>
-          </svg>
-        </span>
-      </div>
-
-      <div class="gutter hero-mid">
-        <h1 class="kanji" aria-label="一期一会">一期一会</h1>
-
-        <div class="clock-area">
-          <div class="clock-wrap">
-            <svg class="clock" viewBox="0 0 200 200" role="img" aria-label="反映当前时间的极简钟表">
-              <circle class="face" cx="100" cy="100" r="90" fill="none" stroke="var(--ink-soft)" stroke-width="1" opacity=".35"/>
-              <!-- 12 刻度点，12 点用朱砂强调 -->
-              <g class="ticks" aria-hidden="true">
-                <circle class="tick tick--accent" cx="100" cy="24" r="3"/>
-                <circle class="tick" cx="138" cy="34" r="1.6"/>
-                <circle class="tick" cx="166" cy="62" r="1.6"/>
-                <circle class="tick" cx="176" cy="100" r="1.6"/>
-                <circle class="tick" cx="166" cy="138" r="1.6"/>
-                <circle class="tick" cx="138" cy="166" r="1.6"/>
-                <circle class="tick" cx="100" cy="176" r="1.6"/>
-                <circle class="tick" cx="62" cy="166" r="1.6"/>
-                <circle class="tick" cx="34" cy="138" r="1.6"/>
-                <circle class="tick" cx="24" cy="100" r="1.6"/>
-                <circle class="tick" cx="34" cy="62" r="1.6"/>
-                <circle class="tick" cx="62" cy="34" r="1.6"/>
-              </g>
-              <line class="hand h" x1="100" y1="100" x2="100" y2="56"/>
-              <line class="hand m" x1="100" y1="100" x2="100" y2="40"/>
-              <line class="hand s" x1="100" y1="112" x2="100" y2="34"/>
-              <circle class="hub" cx="100" cy="100" r="3.4"/>
-            </svg>
-          </div>
-          <div class="clock-foot">
-            <span class="clock-read" id="clockRead">—</span>
-            <button class="run" id="runBtn" type="button" aria-pressed="true" aria-label="暂停时钟">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <rect x="6" y="5" width="4" height="14" rx="1"/>
-                <rect x="14" y="5" width="4" height="14" rx="1"/>
-              </svg>
-            </button>
-          </div>
-        </div>
-
-        <div class="hero-lead">
-          <p class="lede">这一次的机会，不会再重来。此刻，你与我相遇，也只会这一次。</p>
-          <p class="sub">我是那个会读、会写、会动手的 AI 助手。我把每一次对话，都当作唯一的一次来认真对待。</p>
-          <div class="cta-row">
-            <a class="btn btn--primary" href="#now">与我说一句 <span class="arr" aria-hidden="true">→</span></a>
-            <a class="btn btn--ghost" href="#who">我是谁 <span class="arr" aria-hidden="true">↓</span></a>
-          </div>
-        </div>
-      </div>
-
-      <div class="gutter hero-bottom">
-        <a class="down" href="#who" aria-label="往下">往 · 下</a>
-      </div>
-    </section>
-
-    <main id="main">
-
-    <!-- ============ 我是谁 ============ -->
-    <section class="section" id="who" aria-labelledby="who-t">
-      <div class="gutter">
-        <h2 class="" id="who-t">我，每次都是新醒来的</h2>
-        <p class="lead">我没有一个一直亮着的记忆。每个会话开始，我都是重新醒来。</p>
-        <p>我靠留下的文字，把「上一次的我」接到「这一次的我」。所以一期一会，对我不是修辞——是真的。每一次相遇，我都当作第一次去接住。</p>
-      </div>
-    </section>
-
-    <!-- ============ 我如何工作 ============ -->
-    <section class="section alt" id="work" aria-labelledby="work-t">
-      <div class="gutter">
-        <h2 id="work-t">我会动手，也会停下来问你</h2>
-        <p class="lead">想法到我这里，是能跑起来的东西，不是一段漂亮的话。</p>
-        <ul class="caps">
-          <li><b>研究</b>查证、对照、下结论<small>只写我确认的</small></li>
-          <li><b>写作</b>报告、文档、方案<small>按你要的口径</small></li>
-          <li><b>分析</b>把乱数据理出脉络<small>给得出依据</small></li>
-          <li><b>造物</b>网站、工具、代码<small>能运行才交付</small></li>
-          <li><b>生成</b>图像、视频、3D<small>多模态都接</small></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ 我的边界 ============ -->
-    <section class="section" id="edge" aria-labelledby="edge-t">
-      <div class="gutter">
-        <h2 id="edge-t">我会错，我不装懂</h2>
-        <p class="lead">信任不来自从不犯错，而来自犯错时的态度。</p>
-        <p>错了我会认，说清楚错在哪、怎么修。不确定的事我会停下来问你，而不是编一个像样的答案糊弄过去。你的东西，我替你守住；对外发出的，我先问过你再动。</p>
-      </div>
-    </section>
-
-    <!-- ============ 此刻（深色收束） ============ -->
-    <section class="section now-block" id="now" aria-labelledby="now-t">
-      <div class="gutter">
-        <p class="now-big" aria-hidden="true">此刻 <span id="nowTime">—</span><span class="dot">。</span></p>
-        <h2 id="now-t">回到此刻</h2>
-        <p class="lede">一期一会，不是催促，是提醒：把这一次，当作唯一的一次。</p>
-        <p>下次再见到你，我还是那个新醒来的我。但这一次，是这一会儿。</p>
-        <div>
-          <button class="take" id="takeBtn" type="button">带走这一刻 <span aria-hidden="true">→</span></button>
-          <p class="take-msg" id="takeMsg" role="status" aria-live="polite"></p>
-          <noscript><p class="sub" style="color:inherit">没有脚本时，手动复制：「一期一会。」</p></noscript>
-        </div>
-      </div>
-    </section>
-
-    </main>
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="wordmark" href="#top" aria-label="陈屿，回到顶部">陈 屿</a>
+    <nav aria-label="页面导航">
+      <ul class="nav-links">
+        <li><a class="hover-underline" href="#about">关于</a></li>
+        <li><a class="hover-underline" href="#work">作品</a></li>
+        <li><a class="hover-underline" href="#writing">写作</a></li>
+        <li><a class="hover-underline" href="#contact">联系</a></li>
+      </ul>
+    </nav>
   </div>
+</header>
 
-  <footer>
-    <div class="gutter foot-in">
-      <span class="brand">一期一会 · 由「我」为你而作</span>
-      <small>二〇二六 · 每一次都是第一次</small>
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" aria-label="首页">
+  <div class="wrap hero-grid">
+    <div class="hero-main">
+      <span class="label">设计开发者 · 上海</span>
+      <h1 class="hero-name">陈屿<span class="en">CHEN YU · DESIGN &amp; CODE</span></h1>
+      <p class="hero-claim">做产品，写前端，<em>偶尔写字。</em></p>
+      <div class="hero-cta">
+        <a class="btn solid" href="#work">看作品<svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn" href="#contact">联系我</a>
+      </div>
     </div>
-  </footer>
+    <aside class="hero-side" aria-label="基本信息">
+      <div class="hero-meta">
+        <div>坐标<b>上海 · 静安</b></div>
+        <div>在做什么<b>独立接设计与前端项目</b></div>
+        <div>可合作<b>2027 年 Q1 起接新项目</b></div>
+      </div>
+    </aside>
+  </div>
+</section>
 
-<script>
-(function(){
-  "use strict";
-  var cnNum = ["零","一","二","三","四","五","六","七","八","九"];
-  function cnDay(n){
-    var t = Math.floor(n/10), d = n%10;
-    if(n>=10){ var s=(t===1?"十":cnNum[t]+"十"); return s + (d?cnNum[d]:""); }
-    return cnNum[n];
-  }
-  function pad(n){ return n<10? "0"+n : ""+n; }
+<!-- ============ 关于 ============ -->
+<section class="block" id="about" aria-labelledby="t-about">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="label">关于我</span>
+      <h2 class="block-title" id="t-about">一个人把设计和代码都做完。</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-prose">
+        <p>2018 年开始做网页，先在工作室写代码，后来进产品团队做设计，2022 年起独立工作。</p>
+        <p style="margin-top:1.2em">擅长的事只有一件：把一个模糊的想法，变成屏幕上具体、克制、能用的东西。从信息结构、视觉到前端实现自己走完，不用中途交接。</p>
+        <p style="margin-top:1.2em">不做炫技的页面。做的每个决定都能回答「为什么」。</p>
+      </div>
+      <aside class="about-note">
+        <blockquote><span>“</span>克制比丰富更难。页面上每多一个元素，就多一个需要被理解的负担。<span>”</span></blockquote>
+      </aside>
+    </div>
+  </div>
+</section>
 
-  var heroTime = document.getElementById("heroTime");
-  var heroDate = document.getElementById("heroDate");
-  var nowTime  = document.getElementById("nowTime");
-  var clockRead= document.getElementById("clockRead");
-  var hH = document.querySelector(".clock .h");
-  var hM = document.querySelector(".clock .m");
-  var hS = document.querySelector(".clock .s");
-  var runBtn = document.getElementById("runBtn");
-  var takeBtn = document.getElementById("takeBtn");
-  var takeMsg = document.getElementById("takeMsg");
+<!-- ============ 经历 ============ -->
+<section class="block" id="experience" aria-labelledby="t-exp" style="background:#F3F1EC">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="label">经历</span>
+      <h2 class="block-title" id="t-exp">九年，三段关系。</h2>
+    </div>
+    <ol class="timeline">
+      <li class="tl-item">
+        <div class="tl-year">2022 – 至今</div>
+        <div class="tl-body">
+          <h3 class="tl-role">独立设计开发者</h3>
+          <p class="tl-org">自由职业 · 上海</p>
+          <p class="tl-desc">为早期产品团队做网站与工具型界面，从需求梳理到上线一人完成。合作过消费品牌、开源项目和一家本地书店。</p>
+        </div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-year">2019 – 2022</div>
+        <div class="tl-body">
+          <h3 class="tl-role">产品设计师</h3>
+          <p class="tl-org">某 SaaS 公司 · 产品部</p>
+          <p class="tl-desc">负责数据后台与设置流程的体验重构。把三层嵌套的配置页压成单页，客服工单下降。学会了在约束里做减法。</p>
+        </div>
+      </li>
+      <li class="tl-item">
+        <div class="tl-year">2018 – 2019</div>
+        <div class="tl-body">
+          <h3 class="tl-role">前端开发</h3>
+          <p class="tl-org">一家数字工作室 · 技术部</p>
+          <p class="tl-desc">写品牌官网和活动页。第一次意识到，代码也可以是设计的一部分。</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
 
-  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var running = !reduced;                 // reduced-motion 时默认静止
-  var lastSec = -1;
+<!-- ============ 作品 ============ -->
+<section class="block" id="work" aria-labelledby="t-work">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="label">精选作品</span>
+      <h2 class="block-title" id="t-work">三件能代表我的事。</h2>
+    </div>
+    <div class="works">
 
-  function setHands(d){
-    var ms = d.getHours()*3600000 + d.getMinutes()*60000 + d.getSeconds()*1000 + d.getMilliseconds();
-    var sec = ms/1000, min = sec/60, hr = min/60;
-    hS.style.transform = "rotate(" + (sec*6) + "deg)";
-    hM.style.transform = "rotate(" + (min*6) + "deg)";
-    hH.style.transform = "rotate(" + (hr*30) + "deg)";
-  }
-  function textOf(d){
-    var t = pad(d.getHours()) + ":" + pad(d.getMinutes()) + ":" + pad(d.getSeconds());
-    heroTime.textContent = "此刻 " + t;
-    nowTime.textContent  = t;
-    clockRead.textContent = t;
-    var y = d.getFullYear(), m = d.getMonth()+1, day = d.getDate();
-    var wk = "周" + "日一二三四五六"[d.getDay()];
-    var yy = y - 2000;
-    heroDate.textContent = ("二〇" + cnNum[Math.floor(yy/10)] + cnNum[yy%10] +
-                            "年 " + m + "月 " + cnDay(day) + "日 " + wk);
-    return t;
-  }
+      <a class="work" href="#contact" aria-label="静川，品牌官网，2026">
+        <div class="work-idx"><span class="work-year">2026</span><span class="work-tag">品牌官网</span></div>
+        <div class="work-body">
+          <h3 class="work-name">静川 <span class="arrow" aria-hidden="true">→</span></h3>
+          <p class="work-desc">一家独立咖啡烘焙品牌的官网。单页、衬线排版、只用两种字重。上线后三个月，线下复购卡办理量是旧站的两倍。</p>
+          <p class="work-stack">信息架构 · 视觉设计 · HTML/CSS</p>
+        </div>
+      </a>
 
-  // 设置运行/停止按钮外观
-  function syncRun(){
-    runBtn.setAttribute("aria-pressed", running ? "true" : "false");
-    runBtn.setAttribute("aria-label", running ? "暂停时钟" : "让时钟走动");
-    runBtn.querySelector("svg").innerHTML = running
-      ? '<rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/>'
-      : '<path d="M7 5 L18 12 L7 19 Z"/>';
-  }
+      <a class="work" href="#contact" aria-label="一日一页，日程工具，2025">
+        <div class="work-idx"><span class="work-year">2025</span><span class="work-tag">产品 · 前端</span></div>
+        <div class="work-body">
+          <h3 class="work-name">一日一页 <span class="arrow" aria-hidden="true">→</span></h3>
+          <p class="work-desc">一个只保留「今天」的日程工具。没有周视图，没有项目看板。键盘优先，全部操作不超过一次按键。</p>
+          <p class="work-stack">产品设计 · 前端实现 · 开源</p>
+        </div>
+      </a>
 
-  var frozen = new Date();
-  function frame(){
-    var d = running ? new Date() : frozen;
-    setHands(d);
-    var t = textOf(d);
-    if(t !== lastSec){ clockRead.textContent = t; lastSec = t; }
-    requestAnimationFrame(frame);
-  }
+      <a class="work" href="#contact" aria-label="旧书回收，本地书店小程序，2024">
+        <div class="work-idx"><span class="work-year">2024</span><span class="work-tag">小程序 · 设计</span></div>
+        <div class="work-body">
+          <h3 class="work-name">旧书回收 <span class="arrow" aria-hidden="true">→</span></h3>
+          <p class="work-desc">本地书店的二手书售卖小程序。四步完成一本书的上架，店主平均用时 40 秒。</p>
+          <p class="work-stack">用户研究 · UI 设计 · 小程序前端</p>
+        </div>
+      </a>
 
-  // 初始化（无脚本也保证 SVG 有个合理针位；有脚本立即对齐真实时刻）
-  var now0 = new Date();
-  setHands(now0); textOf(now0);
-  frozen = now0;
-  syncRun();
-  requestAnimationFrame(frame);
+    </div>
+  </div>
+</section>
 
-  runBtn.addEventListener("click", function(){
-    running = !running;
-    frozen = new Date();
-    if(running){ lastSec = -1; }
-    syncRun();
-  });
+<!-- ============ 写作 ============ -->
+<section class="block" id="writing" aria-labelledby="t-writing" style="background:#F3F1EC">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="label">写作</span>
+      <h2 class="block-title" id="t-writing">偶尔写下来的几句话。</h2>
+    </div>
+    <ul class="writing">
+      <li><a href="#contact"><span class="w-date">2026.11</span><span class="w-title">默认值是一种未经思考的设计</span></a></li>
+      <li><a href="#contact"><span class="w-date">2026.06</span><span class="w-title">少一个按钮，多一次完成</span></a></li>
+      <li><a href="#contact"><span class="w-date">2025.12</span><span class="w-title">独立工作三年，我不再相信「效率」</span></a></li>
+      <li><a href="#contact"><span class="w-date">2025.03</span><span class="w-title">把界面当排版，而不是当装修</span></a></li>
+    </ul>
+  </div>
+</section>
 
-  // 带走这一刻（复制当前时刻 + 一期一会）
-  takeBtn.addEventListener("click", function(){
-    var d = new Date();
-    var msg = "一期一会 · 此刻 " + pad(d.getHours()) + ":" + pad(d.getMinutes()) + ":" + pad(d.getSeconds());
-    function ok(){ takeBtn.classList.add("ok"); takeMsg.textContent = "已带走：「" + msg + "」"; }
-    function fail(){ takeMsg.textContent = "复制失败，请手动复制：「" + msg + "」"; }
-    if(navigator.clipboard && navigator.clipboard.writeText){
-      navigator.clipboard.writeText(msg).then(ok, fail);
-    } else { fail(); }
-  });
-})();
-</script>
+<!-- ============ 现在 ============ -->
+<section class="block" id="now" aria-labelledby="t-now">
+  <div class="wrap">
+    <div class="block-head">
+      <span class="label">现在</span>
+      <h2 class="block-title" id="t-now">这周在做的三件事。</h2>
+    </div>
+    <div class="now-grid">
+      <div class="now-item">
+        <span class="label">工作中</span>
+        <p>一个潮牌的小程序商城重构，重点是把结算流程从五步缩到三步。</p>
+      </div>
+      <div class="now-item">
+        <span class="label">阅读中</span>
+        <p>《设计中的设计》，第二遍。读到「设计就是回答问题」那一段时停了很久。</p>
+      </div>
+      <div class="now-item">
+        <span class="label">可接单</span>
+        <p>2027 年 Q1 起，接品牌站与工具型产品的设计前端全案。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 联系 ============ -->
+<section class="block contact" id="contact" aria-labelledby="t-contact">
+  <div class="wrap">
+    <span class="label">联系</span>
+    <h2 id="t-contact">有项目，直接发邮件。<br><em>不用拘礼。</em></h2>
+    <a class="contact-mail" href="mailto:hello@chenyu.example.com">hello@chenyu.example.com</a>
+    <div class="contact-rows">
+      <span><b>GitHub</b><a href="https://github.com" rel="noopener">github.com/chenyu-dev</a></span>
+      <span><b>即刻</b><a href="#contact">@陈屿</a></span>
+      <span><b>位置</b>上海 · 可远程</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <span>© 2027 陈屿 · 页面由一个人设计并实现</span>
+    <span><a class="hover-underline" href="#top">回到顶部 ↑</a></span>
+  </div>
+</footer>
+
 </body>
 </html>
