@@ -167,7 +167,7 @@ for d in 2D视频 3D 3D视频 前端 写作 动效; do echo "$d $(find "$d" -min
 
 ## 效果截图
 
-**测试环境：WorkBuddy+Agnes 3.0 Flash**
+**测试环境：WorkBuddy+Qwen3.8 Flash Next**
 
 ### 使用前
 
